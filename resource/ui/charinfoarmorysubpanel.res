@@ -1,4 +1,4 @@
-"Resource/UI/CharInfoArmorySubPanel.res"
+"resource/ui/charinfoarmorysubpanel.res"
 {
 	"armory_panel"
 	{
@@ -163,12 +163,17 @@
 			"highlight_color"		"ColorCyan"
 			"itemset_color"			"216 244 9 255"
 			"link_color"			"ColorPurple"
-			"image_up_arrow"				"scroll_up_off"
-			"image_up_arrow_mouseover"		"scroll_up_on"
-			"image_down_arrow"				"scroll_down_off"
-			"image_down_arrow_mouseover"	"scroll_down_on"
+			"image_up_arrow"				""
+			"image_up_arrow_mouseover"		""
+			"image_down_arrow"				""
+			"image_down_arrow_mouseover"	""
 			"image_line"					"ArmoryScrollbarWell"
 			"image_box"						"ArmoryScrollbarBox"
+
+			"Scrollbar"
+			{
+				"wide"			"11"
+			}
 		}
 	}
 
@@ -267,8 +272,8 @@
 		"xpos"					"c-300"
 		"ypos"					"290"
 		"zpos"					"5"
-		"wide"					"20"
-		"tall"					"20"
+		"wide"					"30"
+		"tall"					"30"
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -288,14 +293,14 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"CurPageLabel"
-		"font"					"HudFontSmall"
+		"font"					"HudFontSmallishBold"
 		"labelText"				"%thumbnailpage%"
 		"textAlignment"			"center"
-		"xpos"					"c-278"
+		"xpos"					"c-270"
 		"ypos"					"290"
 		"zpos"					"5"
-		"wide"					"45"
-		"tall"					"20"
+		"wide"					"50"
+		"tall"					"30"
 		"autoResize"			"1"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -307,11 +312,11 @@
 	{
 		"ControlName"			"CExButton"
 		"fieldName"				"NextPageButton"
-		"xpos"					"c-233"
+		"xpos"					"c-220"
 		"ypos"					"290"
 		"zpos"					"5"
-		"wide"					"20"
-		"tall"					"20"
+		"wide"					"30"
+		"tall"					"30"
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -335,7 +340,7 @@
 		"ypos"					"290"
 		"zpos"					"20"
 		"wide"					"160"
-		"tall"					"20"
+		"tall"					"30"
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -359,7 +364,7 @@
 		"ypos"					"290"
 		"zpos"					"20"
 		"wide"					"100"
-		"tall"					"20"
+		"tall"					"30"
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -379,11 +384,11 @@
 	{
 		"ControlName"			"CExButton"
 		"fieldName"				"StoreButton"
-		"xpos"					"c-197"
+		"xpos"					"c-185"
 		"ypos"					"290"
 		"zpos"					"20"
-		"wide"					"200"
-		"tall"					"20"
+		"wide"					"180"
+		"tall"					"30"
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"0"
@@ -398,21 +403,5 @@
 
 		"sound_depressed"		"UI/buttonclick.wav"
 		"sound_released"		"UI/buttonclickrelease.wav"
-	}
-	
-	"raysfox"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"raysfox"
-		"xpos"			"c-150"
-		"ypos"			"r65"
-		"zpos"			"99"
-		"wide"			"30"
-		"tall"			"30"
-		"visible"		"1"
-		"enabled"		"1"
-		"image"			"replay\thumbnails\raysfox\hmm"
-		"scaleImage"	"1"
-		"proportionaltoparent" "1"
 	}
 }

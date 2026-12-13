@@ -1,4 +1,4 @@
-"Resource/training/main.res"
+"resource/training/main.res"
 {
 	"TrainingDialog"
 	{
@@ -13,7 +13,7 @@
 		"visible"			"1"
 		"enabled"			"1"
 		"tabPosition"		"0"
-		"bgcolor_override"	"Transparent"
+		"bgcolor_override"	"TransparentBlack"
 	}
 
 	"Container"
@@ -64,7 +64,7 @@
 			"visible"			"1"
 			"enabled"			"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"DarkerGrey"
+			"bgcolor_override"	"TransparentBlack"
 		}
 
 		"TitleLabel"

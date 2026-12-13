@@ -1,4 +1,6 @@
-"Resource/UI/TeamMenu.res"
+// mysthud option (on by default): team selection in the centre of the screen.
+// Move this file out of #customizations/_enabled to get rayshud layout back.
+"resource/ui/teammenu.res"
 {
 	"SidePanelBG"
 	{
@@ -10,7 +12,7 @@
 		"xpos"			"0"
 		"wide"			"f0"
 	}
-	
+
 	"teambutton0"
 	{
 		"xpos"			"0"
@@ -19,7 +21,7 @@
 		"tall"			"30"
 		"textAlignment"	"east"
 		"textinsetx"	"15"
-		
+
 		"pin_to_sibling"			"teambutton2"
 		"pin_corner_to_sibling"		"PIN_TOPLEFT"
 		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
@@ -33,7 +35,7 @@
 		"tall"			"30"
 		"textAlignment"	"west"
 		"textinsetx"	"15"
-		
+
 		"pin_to_sibling"			"teambutton2"
 		"pin_corner_to_sibling"		"PIN_TOPRIGHT"
 		"pin_to_sibling_corner"		"PIN_BOTTOMRIGHT"
@@ -46,7 +48,7 @@
 		"wide"			"255"
 		"tall"			"30"
 		"textAlignment"	"center"
-		
+
 		"pin_to_sibling"			"SelectTeamLabel"
 		"pin_corner_to_sibling"		"PIN_CENTER_TOP"
 		"pin_to_sibling_corner"		"PIN_CENTER_BOTTOM"
@@ -60,7 +62,7 @@
 		"wide"			"255"
 		"tall"			"30"
 		"textAlignment"	"center"
-		
+
 		"pin_to_sibling"			"teambutton0"
 		"pin_corner_to_sibling"		"PIN_TOPLEFT"
 		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
@@ -72,7 +74,6 @@
 		"fieldName"		"BlueCount"
 		"xpos"			"0"
 		"ypos"			"0"
-		"zpos"			"2"
 		"zpos"			"3"
 		"wide"			"20"
 		"tall"			"30"
@@ -82,7 +83,7 @@
 		"enabled"		"1"
 		"labelText"		"%bluecount%"
 		"textAlignment"	"east"
-		
+
 		"pin_to_sibling"		"teambutton0"
 		"pin_corner_to_sibling"	"PIN_TOPLEFT"
 		"pin_to_sibling_corner"	"PIN_TOPLEFT"
@@ -103,7 +104,7 @@
 		"enabled"		"1"
 		"labelText"		"%redcount%"
 		"textAlignment"	"west"
-		
+
 		"pin_to_sibling"		"teambutton1"
 		"pin_corner_to_sibling"	"PIN_TOPRIGHT"
 		"pin_to_sibling_corner"	"PIN_TOPRIGHT"

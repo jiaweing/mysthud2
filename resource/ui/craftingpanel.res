@@ -1,4 +1,4 @@
-"Resource/UI/CraftingPanel.res"
+"resource/ui/craftingpanel.res"
 {
 	"crafting_panel"
 	{
@@ -177,20 +177,21 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"RecipeTitle"
-			"font"			"HudFontSmall"
+			"font"			"HudFontMediumSmall"
 			"labelText"		"%recipetitle%"
 			"textAlignment"	"west"
 			"xpos"			"0"
 			"ypos"			"10"
 			"zpos"			"1"
-			"wide"			"280"
+			"wide"			"f0"
 			"tall"			"30"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor"		"200 187 161 255"
+			"fgcolor"		"TanLight"
 			"wrap"			"1"
+			"allcaps"		"1"
 		}
 
 		"RecipeInputStringLabel"
@@ -209,7 +210,7 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor"		"153 204 255 255"
+			"fgcolor"		"ColorCyan"
 			"wrap"			"1"
 		}
 
@@ -266,12 +267,13 @@
 			"enabled"		"0"
 			"tabPosition"	"0"
 			"labelText"		"#CraftConfirm"
-			"font"			"HudFontMedium"
+			"font"			"HudFontMediumSmall"
 			"textAlignment"	"center"
 			"textinsetx"	"50"
 			"dulltext"		"0"
 			"brighttext"	"0"
 			"Command"		"craft"
+			"allcaps"		"1"
 
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
@@ -294,7 +296,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"wrap"			"1"
-			"fgcolor"		"178 82 22 255"
+			"fgcolor"		"ColorRed"
 		}
 
 		"UpgradeButton"
@@ -305,14 +307,14 @@
 			"ypos"			"318"
 			"zpos"			"20"
 			"wide"			"100"
-			"tall"			"25"
+			"tall"			"30"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"	"0"
 			"labelText"		"#TF_Trial_Upgrade"
-			"font"			"HudFontSmall"
+			"font"			"HudFontMedium"
 			"textAlignment"	"center"
 			"textinsetx"	"50"
 			"dulltext"		"0"
@@ -337,7 +339,7 @@
 		"ypos"					"70"
 		"zpos"					"5"
 		"wide"					"280"
-		"tall"					"240"
+		"tall"					"280"
 		"PaintBackgroundType"	"2"
 		"fgcolor_override"		"59 54 48 255"
 		"bgcolor_override"		"200 187 161 0"
@@ -352,7 +354,7 @@
 		"ypos"					"0"
 		"zpos"					"5"
 		"wide"					"280"
-		"tall"					"240"
+		"tall"					"280"
 		"PaintBackgroundType"	"2"
 		"bgcolor_override"		"200 187 161 0"
 	}

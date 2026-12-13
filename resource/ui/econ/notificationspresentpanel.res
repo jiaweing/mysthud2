@@ -1,4 +1,4 @@
-"Resource/UI/NotificationsPresentPanel.res"
+"resource/ui/notificationspresentpanel.res"
 {
 	"NotificationsPresentPanel"
 	{
@@ -31,7 +31,7 @@
 		"wrap"			"0"
 		"labelText"		"#Notifications_Present"
 		"textAlignment"	"center"
-		"font"			"Cerbetica10"
+		"font"			"HudFontSmallest"
 		"proportionaltoparent"	"1"
 	}
 }

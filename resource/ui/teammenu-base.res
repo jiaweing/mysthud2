@@ -1,4 +1,4 @@
-"Resource/UI/TeamMenu.res"
+"resource/ui/teammenu.res"
 {
 	"team"
 	{
@@ -71,7 +71,7 @@
 		"tall"			"25"
 		"labelText"		"#TF_SelectATeam"
 		"textAlignment"	"center"
-		"font"			"Cerbetica32"
+		"font"			"HudFontBig"
 		"visible"		"1"
 		"enabled"		"1"
 		"fgcolor_override"	"TanLight"
@@ -82,9 +82,9 @@
 		"ControlName"	"CTFTeamButton"
 		"fieldName"		"teambutton0"
 		"xpos"			"0"
-		"ypos"			"15"
+		"ypos"			"5"
 		"zpos"			"1"
-		"wide"			"255"
+		"wide"			"127"
 		"tall"			"30"
 		"autoResize"	"0"
 		"pinCorner"		"2"
@@ -97,7 +97,7 @@
 		"brighttext"	"0"
 		"command"		"jointeam blue"
 		"team"			"3"		// Blue Team
-		"font"			"Cerbetica20"
+		"font"			"HudFontMedium"
 		
 		"defaultBgColor_override" 	"Blue"
 		"armedBgColor_override"		"BlueSolid"
@@ -112,7 +112,7 @@
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
 		
-		"pin_to_sibling"			"SelectTeamLabel"
+		"pin_to_sibling"			"teambutton2"
 		"pin_corner_to_sibling"		"PIN_TOPLEFT"
 		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
 	}
@@ -124,7 +124,7 @@
 		"xpos"			"0"
 		"ypos"			"5"
 		"zpos"			"1"
-		"wide"			"255"
+		"wide"			"127"
 		"tall"			"30"
 		"autoResize"	"0"
 		"pinCorner"		"2"
@@ -137,7 +137,7 @@
 		"brighttext"	"0"
 		"command"		"jointeam red"
 		"team"			"4"		// Red Team
-		"font"			"Cerbetica20"
+		"font"			"HudFontMedium"
 		
 		"defaultBgColor_override" 	"Red"
 		"armedBgColor_override"		"RedSolid"
@@ -152,9 +152,9 @@
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
 		
-		"pin_to_sibling"			"teambutton0"
-		"pin_corner_to_sibling"		"PIN_TOPLEFT"
-		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+		"pin_to_sibling"			"teambutton2"
+		"pin_corner_to_sibling"		"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"		"PIN_BOTTOMRIGHT"
 	}
 
 	"teambutton2"
@@ -162,7 +162,7 @@
 		"ControlName"	"CTFTeamButton"
 		"fieldName"		"teambutton2"
 		"xpos"			"0"
-		"ypos"			"5"
+		"ypos"			"15"
 		"zpos"			"1"
 		"wide"			"255"
 		"tall"			"30"
@@ -177,24 +177,24 @@
 		"brighttext"	"0"
 		"paintborder"	"0"
 		"command"		"jointeam auto"
-		"font"			"Cerbetica20"
-		
+		"font"			"HudFontMediumSmall"
+
 		"defaultBgColor_override" 	"TransparentBlack"
-		"armedBgColor_override"		"ColorWhite"
+		"armedBgColor_override"		"HudBlack"
 		"depressedBgColor_override" "TransparentBlack"
-		"selectedBgColor_override" 	"ColorWhite"
-		
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanLight"
-		"selectedFgColor_override" 	"TanDark"
+		"selectedBgColor_override" 	"HudBlack"
+
+		"defaultFgColor_override" 	"TanDark"
+		"armedFgColor_override"		"TanLight"
+		"depressedFgColor_override" "TanDark"
+		"selectedFgColor_override" 	"TanLight"
 		
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
 		
-		"pin_to_sibling"			"teambutton1"
-		"pin_corner_to_sibling"		"PIN_TOPLEFT"
-		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+		"pin_to_sibling"			"SelectTeamLabel"
+		"pin_corner_to_sibling"		"PIN_CENTER_TOP"
+		"pin_to_sibling_corner"		"PIN_CENTER_BOTTOM"
 	}
 
 	"teambutton3"
@@ -217,22 +217,22 @@
 		"brighttext"	"0"
 		"paintborder"	"0"
 		"command"		"jointeam spectate"
-		"font"			"Cerbetica20"
-		
+		"font"			"HudFontMediumSmall"
+
 		"defaultBgColor_override" 	"TransparentBlack"
-		"armedBgColor_override"		"ColorWhite"
+		"armedBgColor_override"		"HudBlack"
 		"depressedBgColor_override" "TransparentBlack"
-		"selectedBgColor_override" 	"ColorWhite"
-		
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanLight"
-		"selectedFgColor_override" 	"TanDark"
+		"selectedBgColor_override" 	"HudBlack"
+
+		"defaultFgColor_override" 	"TanDark"
+		"armedFgColor_override"		"TanLight"
+		"depressedFgColor_override" "TanDark"
+		"selectedFgColor_override" 	"TanLight"
 		
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
 		
-		"pin_to_sibling"			"teambutton2"
+		"pin_to_sibling"			"teambutton0"
 		"pin_corner_to_sibling"		"PIN_TOPLEFT"
 		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
 	}
@@ -259,7 +259,6 @@
 		"xpos"			"0"
 		"ypos"			"0"
 		"zpos"			"2"
-		"zpos"			"3"
 		"wide"			"20"
 		"tall"			"30"
 		"autoResize"	"0"
@@ -267,15 +266,15 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"%bluecount%"
-		"textAlignment"	"east"
+		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"1"
 		"font"			"Cerbetica20"
 		"fgcolor"		"255 255 255 128"
 		
 		"pin_to_sibling"		"teambutton0"
-		"pin_corner_to_sibling"	"PIN_TOPLEFT"
-		"pin_to_sibling_corner"	"PIN_TOPLEFT"
+		"pin_corner_to_sibling"	"PIN_TOPRIGHT"
+		"pin_to_sibling_corner"	"PIN_TOPRIGHT"
 	}
 
 	"RedCount"
@@ -292,7 +291,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"%redcount%"
-		"textAlignment"	"east"
+		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"1"
 		"font"			"Cerbetica20"
@@ -367,7 +366,8 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"&1"
-		"command"		"jointeam auto"
+		"command"		"jointeam blue"
+		"team"			"3"
 	}
 
 	"teambutton1SC"
@@ -379,7 +379,8 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"&2"
-		"command"		"jointeam spectate"
+		"command"		"jointeam red"
+		"team"			"4"
 	}
 
 	"teambutton2SC"
@@ -391,8 +392,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"&3"
-		"command"		"jointeam blue"
-		"team"			"3"
+		"command"		"jointeam auto"
 	}
 
 	"teambutton3SC"
@@ -404,7 +404,6 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"&4"
-		"command"		"jointeam red"
-		"team"			"4"
+		"command"		"jointeam spectate"
 	}
 }

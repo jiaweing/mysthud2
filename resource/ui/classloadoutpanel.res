@@ -1,4 +1,4 @@
-"Resource/UI/FullLoadoutPanel.res"
+"resource/ui/fullloadoutpanel.res"
 {
 	"class_loadout_panel"
 	{
@@ -54,7 +54,6 @@
 			"text_forcesize"		"2"
 			"text_center"			"0"
 			"text_yoffset"			"2"
-			"inset_eq_y"			"55"
 			"name_only"				"1"
 
 			"attriblabel"
@@ -69,6 +68,7 @@
 				"allow_rot"				"0"
 				"inventory_image_type"	"1"
 			}
+			"inset_eq_y"			"55"
 		}
 
 		"itemoptionpanels_kv"
@@ -107,10 +107,10 @@
 		"labelText"			">>"
 		"textAlignment"		"west"
 		"xpos"				"c-290"
-		"ypos"				"26"
+		"ypos"				"15"
 		"zpos"				"1"
 		"wide"				"20"
-		"tall"				"16"
+		"tall"				"40"
 		"autoResize"		"1"
 		"pinCorner"			"0"
 		"visible"			"1"
@@ -303,64 +303,6 @@
 		"xpos"				"9999"
 	}
 
-	"RedButton"
-	{
-		"ControlName"		"CExImageButton"
-		"fieldName"			"RedButton"
-		"xpos"				"c-166"
-		"ypos"				"c-126"
-		"zpos"				"12"
-		"wide"				"25"
-		"tall"				"25"
-		"autoResize"		"0"
-		"pinCorner"			"0"
-		"visible"			"1"
-		"enabled"			"1"
-		"tabPosition"		"0"
-		"labelText"			"R"
-		"textAlignment"		"center"
-		"font"				"Cerbetica28"
-		"scaleImage"		"1"
-		"command"			"sv_cheats 1;r_skin 0"
-		"paintbackground"	"1"
-
-		"defaultFgColor_override"	"180 92 77 127"
-		"armedFgColor_override"		"180 92 77 127"
-
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
-		"sound_armed"		"UI/buttonrollover.wav"
-	}
-
-	"BlueButton"
-	{
-		"ControlName"		"CExImageButton"
-		"fieldName"			"BlueButton"
-		"xpos"				"c-166"
-		"ypos"				"c-99"
-		"zpos"				"12"
-		"wide"				"25"
-		"tall"				"25"
-		"autoResize"		"0"
-		"pinCorner"			"0"
-		"visible"			"1"
-		"enabled"			"1"
-		"tabPosition"		"0"
-		"labelText"			"B"
-		"textAlignment"		"center"
-		"font"				"Cerbetica28"
-		"scaleImage"		"1"
-		"command"			"sv_cheats 1;r_skin 1"
-		"paintbackground"	"1"
-
-		"defaultFgColor_override"	"104 124 155 127"
-		"armedFgColor_override"		"104 124 155 127"
-
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
-		"sound_armed"		"UI/buttonrollover.wav"
-	}
-
 	"CharacterLoadoutButton"
 	{
 		"ControlName"		"CExImageButton"
@@ -424,11 +366,69 @@
 		"defaultBgColor_override"		"ColorCyan"
 		"depressedBgColor_override" 	"ColorCyan"
 	}
-
+	
 	"TauntsExplanation"
 	{
 		"ControlName"	"CExplanationPopup"
 		"fieldName"		"TauntsExplanation"
 		"xpos"			"9999"
+	}
+	
+	"RedButton"
+	{
+		"ControlName"		"CExImageButton"
+		"fieldName"			"RedButton"
+		"xpos"				"c-166"
+		"ypos"				"c-126"
+		"zpos"				"12"
+		"wide"				"25"
+		"tall"				"25"
+		"autoResize"		"0"
+		"pinCorner"			"0"
+		"visible"			"1"
+		"enabled"			"1"
+		"tabPosition"		"0"
+		"labelText"			"R"
+		"textAlignment"		"center"
+		"font"				"Cerbetica24"
+		"scaleImage"		"1"
+		"command"			"sv_cheats 1;r_skin 0"
+		"paintbackground"	"1"
+
+		"defaultFgColor_override"	"RedSolid"
+		"armedFgColor_override"		"Red"
+
+		"sound_depressed"	"UI/buttonclick.wav"
+		"sound_released"	"UI/buttonclickrelease.wav"
+		"sound_armed"		"UI/buttonrollover.wav"
+	}
+
+	"BlueButton"
+	{
+		"ControlName"		"CExImageButton"
+		"fieldName"			"BlueButton"
+		"xpos"				"c-166"
+		"ypos"				"c-99"
+		"zpos"				"12"
+		"wide"				"25"
+		"tall"				"25"
+		"autoResize"		"0"
+		"pinCorner"			"0"
+		"visible"			"1"
+		"enabled"			"1"
+		"tabPosition"		"0"
+		"labelText"			"B"
+		"textAlignment"		"center"
+		"font"				"Cerbetica24"
+		"scaleImage"		"1"
+		"command"			"sv_cheats 1;r_skin 1"
+		"paintbackground"	"1"
+
+		"defaultFgColor_override"	"BlueSolid"
+		"armedFgColor_override"		"Blue"
+
+		"sound_depressed"	"UI/buttonclick.wav"
+		"sound_released"	"UI/buttonclickrelease.wav"
+		"sound_armed"		"UI/buttonrollover.wav"
 	}
 }

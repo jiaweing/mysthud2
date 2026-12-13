@@ -1,4 +1,4 @@
-"Resource/UI/HudAchievementTrackerItem.res"
+"resource/ui/hudachievementtrackeritem.res"
 {
 	"ItemAttributeTracker"
 	{
@@ -25,7 +25,7 @@
 		"proportionaltoparent"	"1"
 
 		"border"	"NoBorder"
-		"paintborder"	"2"
+		"paintborder"	"0"
 
 		"Header"
 		{
@@ -38,6 +38,7 @@
 			"tall"			"18"
 			"zpos"			"4"
 			"textinsetx"	"5"
+			"use_proportional_insets" "1"
 			"fgcolor_override"		"255 255 255 255"
 			"font"			"AchievementTracker_Name"
 			//"wrap"			"1"
@@ -56,6 +57,7 @@
 			"tall"			"f0"
 			"zpos"			"4"
 			"textinsetx"	"5"
+			"use_proportional_insets" "1"
 			"fgcolor_override"		"255 255 255 255"
 			"font"			"QuestObjectiveTracker_Desc"
 			//"wrap"			"1"

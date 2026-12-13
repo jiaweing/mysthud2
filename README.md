@@ -42,6 +42,7 @@ I like rayshud, so most of it is left alone. I only changed the parts that looke
    └── custom
        └── mysthud2-master
            ├── #customizations
+           ├── cfg
            ├── materials
            ├── resource
            ├── scripts
@@ -78,12 +79,17 @@ Options are small files in the `#customizations` folder. Move a file into `#cust
 | `classselection-center` | Class selection menu in the middle of the screen | on |
 | `teammenu-center` | Team selection menu in the middle of the screen | on |
 | `hudplayerclass-left` | 3D player model in the bottom left corner | on |
-| `hudplayerhealth-cross` | A cross next to the health number | off |
+| `hudplayerclass-alternate` | 3D player model in rayshud's alternate spot | off |
+| `hudplayerhealth-cross` | Team coloured cross next to the health number | off |
 | `hudplayerhealth-broesel` | Health as a broesel style cross | off |
+| `huddamageaccount-overhealth` | Last damage number above your health | off |
 | `scoreboard-minimal` | Smaller scoreboard, good for 6v6 or Prolander | off |
 | `mainmenuoverride-classic` | rayshud's classic main menu | off |
+| `*-alternate` (three files) | rayshud's alternate game mode picker, enable all three together | off |
 
-Use only one of the two health options at a time. The same list is in [`#customizations/_enabled/readme.txt`](%23customizations/_enabled/readme.txt).
+Use only one of the two health options at a time. The full list, and how to write your own option, is in [`#customizations/readme.txt`](%23customizations/readme.txt).
+
+The old streamer mode is gone, because rayshud removed the files it was built on.
 
 ## Colours
 
@@ -109,7 +115,20 @@ Every colour is one line in [`resource/scheme/clientscheme_colors.res`](resource
 - **White theme.** rayshud's cyan is white here, and HUD elements use pure white instead of TF2's dull white.
 - **Options as drop-in files.** You switch them on by moving one file, not by overwriting HUD files.
 - **Boss health bar and match timer gradient** from ToonHUD.
+- **Mann vs. Machine.** The cash box sits above the ammo with the missed money right under it. The balance is bigger, has a shadow and is drawn above other HUD parts. If the game ever leaves you on a black end of game screen, a Done button behind it gets you out (the same fix budhud uses).
+- **Casual and competitive countdown.** The number and its shadow move together.
+- **Scoreboard header and info window** from the older mysthud.
 - **Main menu music.** Rock versions of four TF2 menu themes. Delete the `gamestartup` files in `sound/ui` to get the stock music back.
+
+## For maintainers
+
+rayshud is the upstream of this HUD. To pull its newest version, run this.
+
+```
+tools/update-from-rayshud.sh
+```
+
+The script merges rayshud, carries its changes into the `*-base.res` files, and rebuilds the options with `tools/customizations.py` (Python 3.10 or newer). It stops before the commit, so the result can be checked in game first. The folders under `resource/ui/#customizations` are rayshud's own copy-over variants. They stay in the repo only as the source for the options.
 
 ## Credits
 
@@ -117,6 +136,7 @@ Every colour is one line in [`resource/scheme/clientscheme_colors.res`](resource
 
 - [rayshud](https://github.com/raysfire/rayshud) by raysfire, maintained by CriticalFlaw (the original HUD)
 - [ToonHUD](http://toonhud.com/) (boss health bar, match timer gradient)
+- budhud, flawhud and m0rehud (reference for fixes)
 - and a few other HUDs
 
 **Others**

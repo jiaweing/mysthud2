@@ -1,4 +1,4 @@
-"Resource/UI/TextWindow.res"
+"resource/ui/textwindow.res"
 {
 	"info"
 	{
@@ -142,13 +142,6 @@
 		"ControlName"		"ImagePanel"
 		"fieldName"			"ShadedBar"
 		"xpos"				"9999"
-	}
-
-	"TextMessage"
-	{
-		"ControlName"	"TextEntry"
-		"fieldName"		"TextMessage"
-		"xpos"			"9999"
 	}
 
 	"MessageTitle"

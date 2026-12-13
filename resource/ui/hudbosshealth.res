@@ -1,9 +1,9 @@
-"Resource/UI/HudBossHealth.res"
+"resource/ui/hudbosshealth.res"
 {
 	"BorderImage"
 	{
 		"ControlName"	"ImagePanel"
-		"fieldName"		"BorderImage"	
+		"fieldName"		"BorderImage"
 		"xpos"			"0"
 		"ypos"			"0"
 		"zpos"			"5"
@@ -17,7 +17,7 @@
 		"image"			"../hud/halloween_bar_surround"
 		"scaleImage"	"1"					
 	}
-	
+
 	"Background"
 	{
 		"ControlName"	"EditablePanel"
@@ -34,7 +34,7 @@
 		"paintbackground"	"1"
 		"bgcolor_override"	"0 0 0 180"	
 	}
-	
+
 	"Gradient"
 	{
 		"ControlName"		"CTFImagePanel"
@@ -49,7 +49,7 @@
 		"image"				"replay/thumbnails/gradient"
 		"scaleImage"		"1"
 	}
-	
+
 	"Border"
 	{
 		"ControlName"	"EditablePanel"
@@ -66,24 +66,24 @@
 		"paintborder"	"1"
 		"border"		"G_TargetBorder"		
 	}
-	
+
 	"HealthBarPanel"
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"			"HealthBarPanel"
-		"xpos"			"15"
-		"ypos"			"16"
-		"zpos"			"4"
-		"wide"			"168"
-		"tall"			"10"
+		"xpos"				"15"
+		"ypos"				"16"
+		"zpos"				"4"
+		"wide"				"168"
+		"tall"				"10"
 		"visible"			"1"
 		"enabled"			"1"
 		"Alpha"	"255"
-		
+
 		"BarImage"
 		{
 			"ControlName"	"ImagePanel"
-			"fieldName"		"BarImage"	
+			"fieldName"		"BarImage"
 			"xpos"			"0"
 			"ypos"			"0"
 			"zpos"			"5"
@@ -95,13 +95,13 @@
 			"enabled"		"1"
 			"tabPosition"	"0"
 			"image"			"../hud/halloween_bar"
-			"scaleImage"	"1"		
+			"scaleImage"	"1"
 			"drawcolor"		"200 0 200 255"
 		}
-	}				
+	}
 
 	"StunMeter"
-	{	
+	{
 		"ControlName"	"ContinuousProgressBar"
 		"fieldName"		"StunMeter"
 		"font"			"Default"
@@ -109,15 +109,15 @@
 		"ypos"			"29"
 		"zpos"			"2"
 		"wide"			"100"
-		"tall"			"8"				
+		"tall"			"8"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"textAlignment"	"Left"
+		"textAlignment"	"west"
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"fgcolor_override"	"255 255 0 255"
 		"bgcolor_override"	"50 0 0 255"
-	}					
+	}
 }

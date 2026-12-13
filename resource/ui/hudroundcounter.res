@@ -1,4 +1,4 @@
-"Resource/UI/HudRoundCounter.res"
+"resource/ui/hudroundcounter.res"
 {
 	"RoundCounter"
 	{
@@ -11,11 +11,10 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"proportionaltoparent"	"1"
-
 		"starting_width"	"20"
 		"width_per_round"	"24"
-		"indicator_start_offset"	"4"
 		"indicator_max_wide"	"20"
+		"indicator_start_offset"	"4"
 
 		"RoundIndicatorPanel_kv"
 		{
@@ -83,7 +82,7 @@
 			"visible"	"0"
 		}
 	}
-	
+
 	"BlueTeamBackground"
 	{
 		"ControlName"	"ImagePanel"

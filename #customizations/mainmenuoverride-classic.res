@@ -1,212 +1,216 @@
-"Resource/UI/MainMenuOverride.res"
+// mysthud option: rayshud's classic main menu.
+// Built by tools/customizations.py from rayshud's "Classic Main Menu" variant, as the keys that
+// differ from mainmenuoverride-base.res. Do not edit by hand: it is rebuilt on every update.
+// To switch it on, move this file into #customizations/_enabled (and back out to switch it off).
+"resource/ui/mainmenuoverride.res"
 {
-	"HudName"
+	"Background"
 	{
-		"xpos"			"9999"
+		"if_fullmoon"
+		{
+			"image"		""
+		}
 	}
 
 	"TFLogoImage"
 	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"TFLogoImage"
-		"xpos"			"86"
-		"ypos"			"35"
-		"wide"			"180"
-		"tall"			"46"
 		"visible"		"1"
-		"enabled"		"1"
-		"image"			"../logo/tf2_logo_black"
-		"scaleImage"	"1"
-		"command"		"engine play vo/heavy_battlecry02.mp3"
+	}
+
+	"TFCharacterImage"
+	{
+		"ypos"		"-80"
+	}
+
+	"HudName"
+	{
+		"wide"			"56"
+		"visible"		"0"
+		"labelText"		"rayshud"
 	}
 
 	"RankModelPanel"
 	{
-		"xpos"			"150"
-		"ypos"			"c-135"
+		"ypos"		"cs-0.47"
 	}
 
 	"CycleRankTypeButton"
 	{
-		"xpos"			"250"
-		"ypos"			"cs-0.4-10"
-		"zpos"			"1"
+		"xpos"		"250"
+		"ypos"		"cs-0.4-05"
 	}
 
 	"RankPanel"
 	{
-		"xpos"			"50"
-		"ypos"			"250"
-		"tall"			"56"
+		"xpos"		"50"
+		"ypos"		"250"
 	}
 
 	"NoGCMessage"
 	{
-		"xpos"			"75"
-		"ypos"			"240"
-		"wide"			"200"
-		"textinsetx"	"15"
-		"textinsety"	"5"
-		//"font"				"HudFontSmallestBold"
+		"xpos"		"75"
+		"ypos"		"240"
+		"wide"		"200"
 	}
 
 	"NoGCImage"
 	{
-		"xpos"			"210"
-		"ypos"			"260"
+		"xpos"		"210"
+		"ypos"		"260"
+		"image"		"replay\thumbnails\raysfox\shock"
+	}
+
+	"TooltipPanel"
+	{
+		"TipLabel"
+		{
+			"allcaps"		"1"
+		}
+	}
+
+	"Notifications_Panel"
+	{
+		"xpos"		"r250"
 	}
 
 	"FriendsContainer"
 	{
-		"xpos"			"80"
-		"ypos"			"285"
-		"wide"			"190"
-		"tall"			"180"
-
-		"InnerShadow"
-		{
-			"xpos"			"cs-0.5"
-			"ypos"			"30"
-			"wide"			"180"
-			"tall"			"180"
-		}
+		"xpos"		"80"
+		"ypos"		"310"
+		"wide"		"210"
 
 		"SteamFriendsList"
 		{
-			"xpos"			"cs-0.5"
-			"ypos"			"30"
-			"zpos"			"500"
-			"wide"			"180"
-			"tall"			"180"
-			"visible"		"1"
-			"columns_count"	"2"
-			"inset_x"		"10"
-			"inset_y"		"5"
-			"row_gap"		"5"
-			"column_gap"	"20"
-			"restrict_width"	"0"
+			"wide"		"f20"
 
 			"friendpanel_kv"
 			{
-				"wide"			"70"
-				"tall"			"20"
+				"wide"		"85"
 			}
-		}
-
-		"BelowDarken"
-		{
-			"xpos"			"cs-0.5"
-			"ypos"			"30"
-			"wide"			"180"
-			"tall"			"180"
 		}
 	}
 
 	"CharacterSetupButton"
 	{
-		"xpos"			"90"
-		"ypos"			"85"
-		"wide"			"50"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"xpos"				"90"
+		"ypos"				"85"
+		"wide"				"150"
+		"labeltext"			"#MMenu_CharacterSetup"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
 	"GeneralStoreButton"
 	{
-		"xpos"			"90"
-		"ypos"			"105"
-		"wide"			"100"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"wide"				"150"
+		"labeltext"			"#StoreTitle"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
 	"SteamWorkshopButton"
 	{
-		"xpos"			"90"
-		"ypos"			"125"
-		"wide"			"70"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"wide"				"150"
+		"AllCaps"			"1"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
 	"SettingButton"
 	{
-		"xpos"			"90"
-		"ypos"			"145"
-		"wide"			"50"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"wide"				"150"
+		"AllCaps"			"1"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
-	"TF2SettingsButton"
+	"AdvSettingsButton"
 	{
-		"xpos"			"90"
-		"ypos"			"165"
-		"wide"			"120"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"wide"				"150"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
 	"MinmodeToggle"
 	{
-		"xpos"			"90"
-		"ypos"			"185"
-		"wide"			"100"
-		"tall"			"16"
-		"textinsetx"	"0"
-
-		"border_default"	"NoBorder"
+		"wide"				"150"
+		"AllCaps"			"1"
+		"textinsetx"		"0"
 		"border_armed"		"NoBorder"
 	}
 
 	"AchievementsButton"
 	{
-		"xpos"			"90"
-		"ypos"			"205"
+		"xpos"		"90"
+		"ypos"		"210"
 	}
-	
+
+	"CallVoteButton"
+	{
+		"xpos"						"0"
+		"ypos"						"20"
+		"pin_to_sibling"			"HomeServerButton"
+		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
+		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+	}
+
+	"MutePlayersButton"
+	{
+		"xpos"						"0"
+		"ypos"						"20"
+		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
+		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+	}
+
+	"ReportPlayerButton"
+	{
+		"xpos"						"0"
+		"ypos"						"20"
+		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
+		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+	}
+
 	"BGPanel1"
 	{
-		"ControlName"	"EditablePanel"
-		"fieldName"		"BGPanel1"
-		"xpos"			"75"
-		"ypos"			"0"
-		"zpos"			"-1"
-		"wide"			"200"
-		"tall"			"f0"
-		"visible"		"1"
-		"enabled"		"1"
+		"xpos"					"75"
+		"ypos"					"0"
+		"wide"					"200"
+		"tall"					"f0"
 		"bgcolor_override"		"DarkGrey"
-		"PaintBackgroundType"	"2"
 	}
 
 	"BGPanel2"
 	{
-		"ControlName"	"EditablePanel"
-		"fieldName"		"BGPanel2"
-		"xpos"			"72"
-		"ypos"			"0"
-		"zpos"			"-2"
-		"wide"			"205"
-		"tall"			"f0"
 		"visible"		"1"
-		"enabled"		"1"
-		"bgcolor_override"		"ColorCyan"
-		"PaintBackgroundType"	"2"
+	}
+
+	"HomeServerButton1"
+	{
+		"visible"		"0"
+		"enabled"		"0"
+	}
+
+	"HomeServerButton2"
+	{
+		"visible"		"0"
+		"enabled"		"0"
+	}
+
+	"HomeServerButton3"
+	{
+		"visible"		"0"
+		"enabled"		"0"
+	}
+
+	"HomeServerButton4"
+	{
+		"visible"		"0"
+		"enabled"		"0"
+	}
+
+	"HomeServerButton5"
+	{
+		"visible"		"0"
+		"enabled"		"0"
 	}
 }

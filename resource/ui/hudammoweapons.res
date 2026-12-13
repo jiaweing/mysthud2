@@ -1,4 +1,4 @@
-"Resource/UI/HudAmmoWeapons.res"
+"resource/ui/hudammoweapons.res"
 {
 	"HudWeaponAmmoBG"
 	{
@@ -81,6 +81,8 @@
 		"fgcolor"			"TransparentBlack"
 		"xpos"				"-2"
 		"ypos"				"-2"
+		"xpos_minmode"		"-1"
+		"ypos_minmode"		"-1"
 		"zpos"				"7"
 		"wide"				"f0"
 		"tall"				"50"

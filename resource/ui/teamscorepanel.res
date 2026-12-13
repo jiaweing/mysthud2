@@ -1,7 +1,7 @@
 /////////////////////////////////////////////////
 // Contributed by https://github.com/Wiethoofd //
 /////////////////////////////////////////////////
-"Resource/UI/TeamScorePanel.res"
+"resource/ui/teamscorepanel.res"
 {
 	"TeamScorePanel"
 	{
@@ -22,7 +22,7 @@
 	"TeamNameBluBG"
 	{
 		"ControlName"			"ImagePanel"
-		"fieldName"				"TeamNameBG"
+		"fieldName"				"TeamNameBluBG"
 		"xpos"					"0"
 		"ypos"					"0"
 		"zpos"					"0"
@@ -36,7 +36,7 @@
 	"TeamNameRedBG"
 	{
 		"ControlName"			"ImagePanel"
-		"fieldName"				"TeamNameBG"
+		"fieldName"				"TeamNameRedBG"
 		"xpos"					"c33"
 		"ypos"					"0"
 		"zpos"					"0"
@@ -49,7 +49,7 @@
 
 	"TeamNameBlu"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamNameBlu"
 		"xpos"					"0"
 		"ypos"					"-3"
@@ -62,7 +62,7 @@
 		"textAlignment"			"east"
 		"visible"				"1"
 		"auto_wide_tocontents"	"1"
-		"fgcolor_override"		"BlueSolid"
+		"fgcolor_override"		"Blue"
 
 		"pin_to_sibling"		"TeamScoreBluBG"
 		"pin_corner_to_sibling"	"PIN_TOPRIGHT"
@@ -71,7 +71,7 @@
 
 	"TeamNameBluShadow"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamNameBluShadow"
 		"xpos"					"-2"
 		"ypos"					"-2"
@@ -99,7 +99,7 @@
 		"zpos"					"0"
 		"wide"					"25"
 		"tall"					"25"
-		"fillcolor"				"BlueSolid"
+		"fillcolor"				"Blue"
 
 		"pin_to_sibling"		"CenterAnchor"
 		"pin_corner_to_sibling"	"PIN_TOPRIGHT"
@@ -108,7 +108,7 @@
 
 	"TeamScoreBlu"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamScoreBlu"
 		"xpos"					"0"
 		"ypos"					"0"
@@ -119,7 +119,7 @@
 		"labelText"				"%blueteamscore%"
 		"textAlignment"			"center"
 		"visible"				"1"
-		"fgcolor_override"		"White"
+		"fgcolor_override"		"TanLight"
 
 		"pin_to_sibling"		"TeamScoreBluBG"
 		"pin_corner_to_sibling"	"PIN_CENTER_TOP"
@@ -128,7 +128,7 @@
 
 	"TeamScoreBluShadow"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamScoreBluShadow"
 		"xpos"					"-2"
 		"ypos"					"-2"
@@ -158,7 +158,7 @@
 
 	"TeamScoreRed"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamScoreRed"
 		"xpos"					"0"
 		"ypos"					"0"
@@ -169,7 +169,7 @@
 		"labelText"				"%redteamscore%"
 		"textAlignment"			"center"
 		"visible"				"1"
-		"fgcolor_override"		"White"
+		"fgcolor_override"		"TanLight"
 
 		"pin_to_sibling"		"TeamScoreRedBG"
 		"pin_corner_to_sibling"	"PIN_CENTER_TOP"
@@ -178,7 +178,7 @@
 
 	"TeamScoreRedShadow"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamScoreRedShadow"
 		"xpos"					"-2"
 		"ypos"					"-2"
@@ -198,7 +198,7 @@
 
 	"TeamNameRed"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamNameRed"
 		"xpos"					"0"
 		"ypos"					"-3"
@@ -210,7 +210,7 @@
 		"textinsetx"			"20"
 		"textAlignment"			"west"
 		"visible"				"1"
-		"fgcolor_override"		"RedSolid"
+		"fgcolor_override"		"Red"
 		"auto_wide_tocontents"	"1"
 
 		"pin_to_sibling"		"TeamScoreRedBG"
@@ -220,7 +220,7 @@
 
 	"TeamNameRedShadow"
 	{
-		"ControlName"			"VariableLabel"
+		"ControlName"			"Label"
 		"fieldName"				"TeamNameRedShadow"
 		"xpos"					"-2"
 		"ypos"					"-2"
@@ -248,7 +248,7 @@
 		"zpos"					"0"
 		"wide"					"25"
 		"tall"					"25"
-		"fillcolor"				"RedSolid"
+		"fillcolor"				"Red"
 		"pin_to_sibling"		"CenterAnchor"
 		"pin_corner_to_sibling"	"PIN_TOPLEFT"
 		"pin_to_sibling_corner"	"PIN_TOPLEFT"

@@ -1,4 +1,4 @@
-"Resource/UI/GenericWaitingDialog.res"
+"resource/ui/genericwaitingdialog.res"
 {
 	"GenericWaitingDialog"
 	{
@@ -19,11 +19,11 @@
 	{
 		"ControlName"			"Label"
 		"fieldName"				"TitleLabel"
-		"font"					"HudFontMedium"
-		"xpos"					"0"
+		"font"					"HudFontMediumSmall"
+		"xpos"					"5"
 		"ypos"					"8"
 		"zpos"					"0"
-		"wide"					"200"
+		"wide"					"195"
 		"tall"					"42"
 		"autoResize"			"0"
 		"pinCorner"				"0"
@@ -39,7 +39,7 @@
 	{
 		"ControlName"			"Label"
 		"fieldName"				"EllipsesLabel"
-		"font"					"HudFontSmall"
+		"font"					"HudFontMediumSmall"
 		"xpos"					"0"
 		"ypos"					"42"
 		"zpos"					"0"
@@ -59,7 +59,7 @@
 	{
 		"ControlName"			"Label"
 		"fieldName"				"DurationLabel"
-		"font"					"HudFontSmall"
+		"font"					"HudFontMediumSmall"
 		"xpos"					"0"
 		"ypos"					"52"
 		"zpos"					"0"

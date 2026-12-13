@@ -1,0 +1,1 @@
+#base "hudobjectiveplayerdestruction.res"

@@ -1,6 +1,6 @@
-"Resource/UI/HudItemEffectMeter_Demoman.res"
+"resource/ui/huditemeffectmeter_demoman.res"
 {
-	HudItemEffectMeter
+	"HudItemEffectMeter"
 	{
 		"fieldName"				"HudItemEffectMeter"
 		"visible"				"1"
@@ -11,7 +11,7 @@
 		"ypos_minmode"			"c75"
 		"wide"					"40"
 		"tall"					"40"
-		"MeterFG"				"White"
+		"MeterFG"				"TanLight"
 		"MeterBG"				"TransparentBlack"
 	}
 

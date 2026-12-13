@@ -1,4 +1,4 @@
-"Resource/UI/ClassSelection.res"
+"resource/ui/classselection.res"
 {
 	"class"
 	{
@@ -54,19 +54,19 @@
 
 	"SelectClassLabel"
 	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"SelectTeamLabel"
+		"ControlName"	"Label"
+		"fieldName"		"SelectClassLabel"
 		"xpos"			"0"
 		"ypos"			"15"
-		"zpos"			"6"
-		"wide"			"255"
-		"tall"			"30"
+		"zpos"			"1"
+		"wide"			"f0"
+		"tall"			"25"
 		"labelText"		"#TF_SelectAClass"
 		"textAlignment"	"center"
-		"font"			"Cerbetica32"
+		"font"			"HudFontBig"
 		"visible"		"0"
-		"enabled"		"0"
-		"fgcolor"		"TanLight"
+		"enabled"		"1"
+		"fgcolor_override"	"TanLight"
 	}
 
 	"scout"
@@ -87,12 +87,12 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass scout"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
-		"defaultFgColor_override"	"TanLight"
+		
+		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override" "TanLight"
 		"selectedFgColor_override" 	"ColorCyan"
@@ -124,11 +124,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass soldier"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -165,11 +165,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass pyro"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -206,11 +206,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass demoman"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -247,11 +247,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass heavyweapons"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -288,11 +288,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass engineer"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -329,11 +329,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass medic"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -370,11 +370,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass sniper"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -411,11 +411,11 @@
 		"textAlignment"		"west"
 		"Command"			"joinclass spy"
 		"Default"			"0"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"0"
-
 		"fgcolor"					"TanLight"
+		
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
 		"depressedFgColor_override"	"TanLight"
@@ -459,7 +459,7 @@
 		"labelText"			"(&R)  Random"
 		"textAlignment"		"west"
 		"Command"			"joinclass random"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
 		"allcaps"			"1"
 		"Default"			"1"
@@ -495,9 +495,9 @@
 		"labelText"			"(&E)  Edit Loadout"
 		"textAlignment"		"west"
 		"Command"			"openloadout"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
-		"allcaps"			"0"
+		"allcaps"			"1"
 		
 		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
@@ -530,9 +530,9 @@
 		"labelText"			"(&Q)  Cancel"
 		"textAlignment"		"west"
 		"Command"			"vguicancel"
-		"font"				"Cerbetica16"
+		"font"				"HudFontSmall"
 		"paintbackground"	"0"
-		"allcaps"			"0"
+		"allcaps"			"1"
 		
 		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"ColorCyan"
@@ -599,534 +599,7 @@
 		"PaintBackgroundType"	"0"
 		"fillcolor"		"0 0 0 50"
 	}
-
-	"countImage0" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage0"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage1" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage1"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage2" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage2"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage3" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage3"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage4" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage4"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage5" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage5"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage6" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage6"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage7" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage7"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage8" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage8"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage9" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage9"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"countImage10" [$WIN32]
-	{
-		"ControlName"	"CTFImagePanel"
-		"fieldName"		"countImage10"
-		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"9"
-		"wide"			"30"
-		"tall"			"60"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			""
-		"scaleImage"	"1"
-	}
-
-	"numScout"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numScout"
-		"xpos"			"175"
-		"ypos"			"275"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numScout%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numSoldier"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numSoldier"
-		"xpos"			"175"
-		"ypos"			"291"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numSoldier%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numPyro"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numPyro"
-		"xpos"			"175"
-		"ypos"			"307"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numPyro%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numDemoman"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numDemoman"
-		"xpos"			"175"
-		"ypos"			"327"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numDemoman%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numHeavy"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numHeavy"
-		"xpos"			"175"
-		"ypos"			"343"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numHeavy%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numEngineer"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numEngineer"
-		"xpos"			"175"
-		"ypos"			"359"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numEngineer%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numMedic"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numMedic"
-		"xpos"			"175"
-		"ypos"			"379"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numMedic%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numSniper"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numSniper"
-		"xpos"			"175"
-		"ypos"			"395"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numSniper%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"numSpy"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"numMedic"
-		"xpos"			"175"
-		"ypos"			"411"
-		"zpos"			"5"
-		"wide"			"80"
-		"tall"			"16"
-		"autoResize"	"1"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
-		"labelText"		"%numSpy%"
-		"textAlignment"	"west"
-		"font"			"Cerbetica16"
-		"fgcolor"		"TanLight"
-	}
-
-	"MvMUpgradeImageScout"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageScout"
-		"xpos"			"190"
-		"ypos"			"279"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageSolider"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageSolider"
-		"xpos"			"190"
-		"ypos"			"295"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImagePyro"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImagePyro"
-		"xpos"			"190"
-		"ypos"			"311"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageDemoman"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageDemoman"
-		"xpos"			"190"
-		"ypos"			"331"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageHeavy"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageHeavy"
-		"xpos"			"190"
-		"ypos"			"347"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageEngineer"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageEngineer"
-		"xpos"			"190"
-		"ypos"			"363"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageMedic"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageMedic"
-		"xpos"			"190"
-		"ypos"			"383"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageSniper"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageSniper"
-		"xpos"			"190"
-		"ypos"			"399"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"MvMUpgradeImageSpy"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MvMUpgradeImageSpy"
-		"xpos"			"190"
-		"ypos"			"415"
-		"zpos"			"10"
-		"wide"			"10"
-		"tall"			"10"
-		"visible"		"0"
-		"enabled"		"1"
-		"image"			"mvm/class_upgraded"
-		"scaleImage"	"1"
-	}
-
-	"TFPlayerModel"
-	{
-		"ControlName"	"CTFPlayerModelPanel"
-		"fieldName"		"TFPlayerModel"
-		
-		"xpos"			"c-360"
-		"ypos"			"0"
-		"zpos"			"6"		
-		"wide"			"480"
-		"tall"			"480"
-		
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"render_texture" "0"
-		"fov"			"25"
-		"allow_rot"		"1"
-		"paintbackground" "1"	
-			
-		"paintbackgroundenabled" "1"
-		"bgcolor_override" "255 255 255 0"
-
-		"model"
-		{
-			"force_pos"	"1"
-			"angles_x" "0"
-			"angles_y" "180"
-			"angles_z" "0"
-			"origin_x" "320"
-			"origin_y" "10"
-			"origin_z" "-49"
-			"frame_origin_x"	"0"
-			"frame_origin_y"	"0"
-			"frame_origin_z"	"0"
-			"spotlight" "1"
-			"modelname"		""
-		}
-	}
-
-	"ClassTipsPanel"
-	{
-		"ControlName"	"CTFClassTipsPanel"
-		"fieldName"		"ClassTipsPanel"
-		"xpos"			"9999"
-	}
-
+	
 	"localPlayerImage" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
@@ -1140,67 +613,77 @@
 		"fieldName"		"localPlayerBG"
 		"xpos"			"9999"
 	}
-	
+
 	"countImage0" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage0"
 		"xpos"			"9999"
 	}
+
 	"countImage1" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage1"
 		"xpos"			"9999"
 	}
+
 	"countImage2" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage2"
 		"xpos"			"9999"
 	}
+
 	"countImage3" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage3"
 		"xpos"			"9999"
 	}
+
 	"countImage4" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage4"
 		"xpos"			"9999"
 	}
+
 	"countImage5" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage5"
 		"xpos"			"9999"
 	}
+
 	"countImage6" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage6"
 		"xpos"			"9999"
 	}
+
 	"countImage7" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage7"
 		"xpos"			"9999"
 	}
+
 	"countImage8" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage8"
 		"xpos"			"9999"
 	}
+
 	"countImage9" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
 		"fieldName"		"countImage9"
 		"xpos"			"9999"
 	}
+
 	"countImage10" [$WIN32]
 	{
 		"ControlName"	"CTFImagePanel"
@@ -1656,7 +1139,7 @@
 		"fieldName"		"ClassTipsPanel"
 		"xpos"			"9999"
 	}
-
+	
 	"ClassHighlightPanel"
 	{
 		"ControlName"	"CExplanationPopup"

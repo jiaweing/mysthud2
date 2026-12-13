@@ -1,6 +1,10 @@
-#base "../build_menu/HudMenuEurekaEffect.res"
+#base "../build_menu/hudmenueurekaeffect.res"
 
-"Resource/UI/build_menu/HudMenuEurekaEffect.res"
+"resource/ui/build_menu/hudmenueurekaeffect.res"
 {
+	"CancelLabel"
+	{
+		"visible"			"0"
+	}
 
 }

@@ -1,6 +1,4 @@
-#base "hudinspectpanel.res"
-
-"Resource/UI/SpectatorCoach.res"
+"resource/ui/spectatorcoach.res"
 {
 	"Spectator"
 	{
@@ -19,7 +17,7 @@
 	"topbar"
 	{
 		"ControlName"		"Panel"
-		"fieldName"			"TopBar"
+		"fieldName"			"topbar"
 		"xpos"				"0"
 		"ypos"				"0"
 		"tall"				"70"
@@ -72,22 +70,7 @@
 		"wide"				"250"
 		"tall"				"120"
 	}
-	
-	"Crosshair"
-	{
-		"ControlName"		"ImagePanel"
-		"fieldName"			"Crosshair"
-		"xpos"				"c-8"
-		"ypos"				"c-8"
-		"zpos"				"-100"
-		"wide"				"16"
-		"tall"				"16"
-		"visible"			"1"
-		"enabled"			"1"
-		"image"				"crosshairs/default"
-		"scaleImage"		"1"
-	}
-	
+
 	"CoachingLabel"
 	{
 		"ControlName"		"CExLabel"

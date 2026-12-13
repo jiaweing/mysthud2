@@ -1,4 +1,4 @@
-"Resource/UI/MapInfoMenu.res"
+"resource/ui/mapinfomenu.res"
 {
 	"mapinfo"
 	{
@@ -6,178 +6,155 @@
 		"fieldName"		"mapinfo"
 		"xpos"			"0"
 		"ypos"			"0"
-		"zpos"			"0"
 		"wide"			"f0"
 		"tall"			"480"
-		"autoResize"	"1"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-	}
-	
-		"MainBG"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"MainBG"
-		"xpos"			"c-180"
-		"ypos"			"c-120"
-		"zpos"			"-1"
-		"wide"			"360"
-		"tall"			"250"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"fillcolor"		"0 0 0 100"
 	}
-	
+
+	"MainBG"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"MainBG"
+		"xpos"			"0"
+		"ypos"			"0"
+		"wide"			"f0"
+		"tall"			"f0"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"0"
+		"enabled"		"0"
+		"fillcolor"		"TransparentBlack"
+	}
+
 	"MapInfoTitle"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"MapInfoTitle"
-		"xpos"			"c-180"
-		"ypos"			"c-116"
+		"xpos"			"0"
+		"ypos"			"20"
 		"zpos"			"1"
-		"wide"			"360"
-		"tall"			"26"
+		"wide"			"f0"
+		"tall"			"25"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"%mapname%"
 		"textAlignment"	"center"
-		"font"			"Cerbetica24"
+		"font"			"HudFontBig"
 		"fgcolor"		"TanLight"
+		"allcaps"		"1"
 	}
-	
+
 	"MapInfoType"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"MapInfoType"
-		"xpos"			"c-180"
-		"ypos"			"c-92"
+		"xpos"			"0"
+		"ypos"			"0"
 		"zpos"			"1"
-		"wide"			"360"
-		"tall"			"16"
+		"wide"			"f0"
+		"tall"			"25"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
 		"labelText"		"%gamemode%"
 		"textAlignment"	"center"
-		"font"			"Cerbetica16"
+		"font"			"HudFontSmallishBold"
 		"fgcolor"		"TanLight"
-	}	
-	
+		
+		"pin_to_sibling"			"MapInfoTitle"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
+	}
+
 	"MapInfoText"
 	{
 		"ControlName"	"CExRichText"
 		"fieldName"		"MapInfoText"
-		"font"			"Cerbetica12"
-		"xpos"			"c-170"
-		"ypos"			"c-66" 
-		"zpos"			"3"
-		"wide"			"340"
-		"tall"			"155"
-		"autoResize"	"3"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"1"
+		"wide"			"330"
+		"tall"			"300"
+		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"paintborder"	"0"
-		"textAlignment"	"east"
+		"textAlignment"	"center"
+		"font"			"HudFontSmall"
 		"fgcolor"		"TanLight"
+		"bgcolor_override"	"Transparent"
+		
+		"pin_to_sibling"			"MapImage"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_TOPRIGHT"
 	}
-	
+
 	"MapImage"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"MapImage"
-		"xpos"			"9999"
-		"xpos_lodef"			"c35"
-		"xpos_hidef"			"c35"
-		"ypos"			"9999"
-		"ypos_lodef"			"100"
-		"ypos_hidef"			"100"
+		"xpos"			"120"
+		"ypos"			"c-140"
 		"zpos"			"2"
-		"wide"			"275"
-		"wide_hidef"			"225"
-		"wide_lodef"	"225"
-		"tall"			"275"
-		"tall_hidef"			"225"
-		"tall_lodef"	"225"
+		"wide"			"270"
+		"tall"			"270"
 		"visible"		"0"
 		"enabled"		"1"
 		"image"			""
-		"scaleImage"	"1"		
+		"scaleImage"	"1"
 	}
 
-	"MapInfoContinue" [$WIN32]
+	"MapInfoContinue"
 	{
 		"ControlName"	"CExButton"
 		"fieldName"		"MapInfoContinue"
-		"xpos"			"99999"
-		"ypos"			"9999"
-		"zpos"			"6"
-		"wide"			"120"
-		"tall"			"30"
+		"xpos"			"r225"
+		"ypos"			"r50"
+		"zpos"			"2"
+		"wide"			"200"
+		"tall"			"40"
 		"autoResize"	"0"
 		"pinCorner"		"2"
 		"visible"		"1"
 		"enabled"		"1"
-		"labelText"		""
-		"textAlignment"	"center"
-		"dulltext"		"1"
-		"brighttext"	"1"
-		"command"		"continue"
-		"default"		"1"
-		"font"			"Blank"
-		"paintbackground"	"0"
-		
-		"fgcolor"					"TanLight"
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanDark"
-		"selectedFgColor_override" 	"TanDark"
-	}
-	
-	"MapInfoContinue2" [$WIN32]
-	{
-		"ControlName"	"CExButton"
-		"fieldName"		"MapInfoContinue2"
-		"xpos"			"c-60"
-		"ypos"			"c96"
-		"zpos"			"6"
-		"wide"			"120"
-		"tall"			"30"
-		"autoResize"	"0"
-		"pinCorner"		"2"
-		"visible"		"1"
-		"enabled"		"1"
-		"labelText"		"CONTINUE (&E)"
+		"labelText"		"#TF_Continue"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"command"		"continue"
 		"default"		"1"
-		"font"			"Cerbetica24"
-		"paintbackground"	"0"
-		
-		"fgcolor"					"TanLight"
+		"font"			"HudFontMedium"
+		"paintbackground"	"1"
+
+		"defaultBgColor_override" 	"TransparentBlack"
+		"armedBgColor_override"		"HudBlack"
+		"depressedBgColor_override" "TransparentBlack"
+		"selectedBgColor_override" 	"HudBlack"
+
 		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanDark"
+		"depressedFgColor_override" "TanLight"
 		"selectedFgColor_override" 	"TanDark"
+		
+		"sound_depressed"	"UI/buttonclick.wav"
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
-	"MapInfoWatchIntro" [$WIN32]
+
+	"MapInfoWatchIntro"
 	{
 		"ControlName"	"CExButton"
 		"fieldName"		"MapInfoWatchIntro"
-		"xpos"			"c60"
-		"ypos"			"c96"
-		"zpos"			"6"
-		"wide"			"120"
-		"tall"			"30"
+		"xpos"			"c-100"
+		"ypos"			"r50"
+		"zpos"			"2"
+		"wide"			"200"
+		"tall"			"40"
 		"autoResize"	"0"
 		"pinCorner"		"2"
 		"visible"		"1"
@@ -188,25 +165,32 @@
 		"brighttext"	"0"
 		"command"		"intro"
 		"default"		"1"
-		"font"			"Cerbetica20"
-		"paintbackground"	"0"
+		"font"			"HudFontMedium"
+		"paintbackground"	"1"
 
-		"fgcolor"					"TanLight"
+		"defaultBgColor_override" 	"TransparentBlack"
+		"armedBgColor_override"		"HudBlack"
+		"depressedBgColor_override" "TransparentBlack"
+		"selectedBgColor_override" 	"HudBlack"
+
 		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanDark"
+		"depressedFgColor_override" "TanLight"
 		"selectedFgColor_override" 	"TanDark"
+		
+		"sound_depressed"	"UI/buttonclick.wav"
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
-	"MapInfoBack" [$WIN32]
+
+	"MapInfoBack"
 	{
 		"ControlName"	"CExButton"
 		"fieldName"		"MapInfoBack"
-		"xpos"			"c-180"
-		"ypos"			"c96"
-		"zpos"			"6"
-		"wide"			"120"
-		"tall"			"30"
+		"xpos"			"30"
+		"ypos"			"r50"
+		"zpos"			"2"
+		"wide"			"200"
+		"tall"			"40"
 		"autoResize"	"0"
 		"pinCorner"		"2"
 		"visible"		"1"
@@ -216,98 +200,58 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"command"		"back"
-		"font"			"Cerbetica20"
-		"paintbackground"	"0"
-		
-		"fgcolor"					"TanLight"
+		"font"			"HudFontMedium"
+		"paintbackground"	"1"
+
+		"defaultBgColor_override" 	"TransparentBlack"
+		"armedBgColor_override"		"HudBlack"
+		"depressedBgColor_override" "TransparentBlack"
+		"selectedBgColor_override" 	"HudBlack"
+
 		"defaultFgColor_override" 	"TanLight"
 		"armedFgColor_override"		"TanDark"
-		"depressedFgColor_override" "TanDark"
+		"depressedFgColor_override" "TanLight"
 		"selectedFgColor_override" 	"TanDark"
+		
+		"sound_depressed"	"UI/buttonclick.wav"
+		"sound_released"	"UI/buttonclickrelease.wav"
 	}
-	
+
 	"MenuBG"
 	{
-		"ControlName"	"CModelPanel"
+		"ControlName"	"CTFImagePanel"
 		"fieldName"		"MenuBG"
 		"xpos"			"9999"
-		"ypos"			"9999"
-		"zpos"			"0"		
-		"wide"			"f0"
-		"tall"			"480"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"fov"			"20"
-		
-		"model"
-		{
-			"modelname"	"models/vgui/UI_welcome01_screen.mdl"
-			"skin"		"0"
-			"angles_x" "0"
-			"angles_y" "180"
-			"angles_z" "0"
-			"origin_x" "290"
-			"origin_x_lodef" "320"
-			"origin_x_hidef" "310"
-			"origin_y" "0"
-			"origin_z" "-39"
-		}
-	}					
+	}
 
 	"ShadedBar"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"ShadedBar"
 		"xpos"			"9999"
-		"ypos"			"9999"
-		"ypos_lodef"			"r74"
-		"ypos_hidef"			"r65"
-		"zpos"			"5"
-		"wide"			"f0"
-		"tall"			"50"
-		"tall_lodef"			"74"
-		"tall_hidef"			"65"
-		"autoResize"	"0"
-		"pinCorner"		"0"
+	}
+
+	"teambutton0SC"
+	{
+		"ControlName"	"CExButton"
+		"fieldName"		"teambutton0SC"
+		"wide"			"0"
+		"tall"			"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"tabPosition"	"0"	
-		"image"			"loadout_bottom_gradient"
-		"tileImage"		"1"
-		"PaintBackgroundType"	"0"
-	}	
+		"labelText"		"&E"
+		"command"		"continue"
+	}
 
-	"Footer" [$X360]
+	"teambutton1SC"
 	{
-		"ControlName"		"CTFFooter"
-		"fieldName"			"Footer"
-		"zpos"				"6"
-		"tall"				"80"
-		"button_separator"	"10"
-		"button_separator_lodef"	"5"
-		"buttongap"			"50"
-		"textadjust"		"3"
-		"buttonoffsety"		"20"
-		"buttonoffsety_hidef"		"0"
-		"buttonoffsety_lodef"		"18"
-		"fonttext"			"MatchmakingDialogMenuLarge"
-		"fonttext_lodef"			"MatchmakingDialogMenuSmall"
-		"fgcolor"			"HudOffWhite" 	
-		
-		"button"
-		{
-			"name"		"intro"
-			"text"		"#TF_WatchIntro_360"
-			"icon"		"#GameUI_Icons_Y_BUTTON"	
-		}
-		
-		"button"
-		{
-			"name"		"continue"
-			"text"		"#TF_Continue_360"
-			"icon"		"#GameUI_Icons_A_BUTTON"	
-		}
-	}	
+		"ControlName"	"CExButton"
+		"fieldName"		"teambutton1SC"
+		"wide"			"0"
+		"tall"			"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"&Q"
+		"command"		"back"
+	}
 }

@@ -1,4 +1,4 @@
-"Resource/UI/HudUpgradePanel.res"
+"resource/ui/hudupgradepanel.res"
 {
 	"HudUpgradePanel"
 	{
@@ -37,6 +37,8 @@
 
 			"model_ypos"		"5"
 			"model_tall"		"32"
+			"model_wide"        "48"
+			"model_center_x"    "1"
 			"text_ypos"			"60"
 			"text_center"		"1"
 			"name_only"			"1"
@@ -60,11 +62,6 @@
 		"wide"			"f0"
 		"tall"			"480"
 		"zpos"			"-1"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"tabPosition"	"0"
 		"bgcolor_override"	"HudBlack"
 	}
 
@@ -115,10 +112,6 @@
 			"zpos"			"-8"
 			"wide"			"480"
 			"tall"			"310"
-			"autoResize"	"0"
-			"pinCorner"		"0"
-			"visible"		"1"
-			"enabled"		"1"
 			"fillcolor"		"HudBlack"
 		}
 		"BetweenBG"
@@ -130,10 +123,6 @@
 			"zpos"			"-8"
 			"wide"			"480"
 			"tall"			"38"
-			"autoResize"	"0"
-			"pinCorner"		"0"
-			"visible"		"1"
-			"enabled"		"1"
 			"fillcolor"		"DarkGrey"
 		}
 
@@ -148,17 +137,13 @@
 			"ControlName"	"Panel"
 			"fieldName"		"TopBorder"
 			"xpos"			"10"
-			"ypos"			"50"
+			"ypos"			"53"
 			"zpos"			"-1"
 			"wide"			"480"
-			"tall"			"5"
-			"autoResize"	"0"
-			"pinCorner"		"0"
-			"visible"		"1"
-			"enabled"		"1"
+			"tall"			"2"
 
 			"PaintBackgroundType" "0"
-			"bgcolor_override"	"White"
+			"bgcolor_override"	"TanLight"
 		}
 		"BottomBorder"
 		{
@@ -175,7 +160,7 @@
 			"enabled"		"0"
 
 			"PaintBackgroundType" "0"
-			"bgcolor_override"	"White"
+			"bgcolor_override"	"TanLight"
 		}
 		"LeftBorder"
 		{
@@ -192,12 +177,12 @@
 			"enabled"		"0"
 
 			"PaintBackgroundType" "0"
-			"bgcolor_override"	"White"
+			"bgcolor_override"	"TanLight"
 		}
 		"RightBorder"
 		{
 			"ControlName"	"Panel"
-			"fieldName"		"LeftBorder"
+			"fieldName"		"RightBorder"
 			"xpos"			"485"
 			"ypos"			"50"
 			"zpos"			"-1"
@@ -209,7 +194,7 @@
 			"enabled"		"0"
 
 			"PaintBackgroundType" "0"
-			"bgcolor_override"	"White"
+			"bgcolor_override"	"TanLight"
 		}
 
 		"InnerBGPanel"
@@ -223,7 +208,7 @@
 			"tall"			"220"
 			"visible"		"0"
 			"PaintBackgroundType"	"0"
-			"border"			"DarkGrey"
+			"border"			"NoBorder"
 			"bgcolor_override"	"DarkerGrey"
 		}
 
@@ -280,9 +265,7 @@
 			"zpos"			"-2"
 			"visible"		"1"
 			"enabled"		"1"
-
 			"scaleImage"	"1"
-
 			"image"			"../hud/eng_build_sentry"
 		}
 
@@ -300,7 +283,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"White"
+			"bgcolor_override"	"TanLight"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -312,7 +295,7 @@
 			"ypos"			"9"
 			"zpos"			"-6"
 			"wide"			"72"
-			"tall"			"45"
+			"tall"			"47"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"0"
@@ -329,8 +312,8 @@
 			"xpos"			"0"
 			"ypos"			"0"
 			"zpos"			"10"
-			"wide"			"157"
-			"tall"			"45"
+			"wide"			"158"
+			"tall"			"48"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"0"
@@ -546,16 +529,16 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"UpgradeItemsDescriptionLabel"
-			"font"			"ItemFontAttribLarge"
+			"font"			"Cerbetica10"
 			"labelText"		"%upgrade_description%"
 			"textAlignment"	"center"
 			"wrap"			"1"
 			"centerwrap"	"1"
-			"xpos"			"30"
-			"ypos"			"65"
+			"xpos"			"14"
+			"ypos"			"89"
 			"zpos"			"2"
-			"wide"			"120"
-			"tall"			"65"
+			"wide"			"144"
+			"tall"			"36"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
@@ -603,29 +586,31 @@
 			"font"			"HudFontSmall"
 			"labelText"		"%upgrade_label%"
 			"textAlignment"	"center"
-			"xpos"			"25"
-			"ypos"			"135"
+			"xpos"			"14"
+			"ypos"			"56"
 			"zpos"			"2"
-			"wide"			"130"
-			"tall"			"20"
+			"wide"			"144"
+			"tall"			"33"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
+			"wrap"			"1"
+			"centerwrap"	"1"
 		}
 
 		"UpgradeItemStatsLabel"
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"UpgradeItemStatsLabel"
-			"font"			"HudFontSmallest"
+			"font"			"Cerbetica10"
 			"labelText"		""
 			"textAlignment"	"north-west"
-			"xpos"			"30"
-			"ypos"			"160"
+			"xpos"			"16"
+			"ypos"			"127"
 			"zpos"			"2"
-			"wide"			"120"
-			"tall"			"105"
+			"wide"			"138"
+			"tall"			"147"
 			"autoResize"	"0"
 			"pinCorner"		"0"
 			"visible"		"1"
@@ -637,7 +622,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"CreditsLabel"
-			"font"			"HudFontMedium"
+			"font"			"Cerbetica24"
 			"labelText"		"%credits%"
 			"textAlignment"	"east"
 			"xpos"			"0"
@@ -683,7 +668,7 @@
 			"enabled"		"1"
 			"tabPosition"	"0"
 			"labelText"		"#TF_PVE_UpgradeCancel"
-			"font"			"HudFontSmallest"
+			"font"			"HudFontSmall"
 			"textAlignment"	"center"
 			"textinsetx"	"50"
 			"dulltext"		"0"
@@ -708,7 +693,7 @@
 			"enabled"		"0"
 			"tabPosition"	"0"
 			"labelText"		"#TF_PVE_UpgradeDone"
-			"font"			"HudFontSmallest"
+			"font"			"HudFontSmall"
 			"textAlignment"	"center"
 			"textinsetx"	"50"
 			"dulltext"		"0"
@@ -733,7 +718,7 @@
 			"enabled"		"0"
 			"tabPosition"	"0"
 			"labelText"		"#TF_PVE_UpgradeRespec"
-			"font"			"HudFontSmallest"
+			"font"			"HudFontSmall"
 			"textAlignment"	"center"
 			"textinsetx"	"50"
 			"dulltext"		"0"

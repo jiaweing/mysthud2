@@ -16,6 +16,7 @@ Scheme
 				"antialias"		"1"
 			}
 		}
+
 		"Cerbetica48"
 		{
 			"1"
@@ -77,12 +78,32 @@ Scheme
 				"outline"		"1"
 			}
 		}
+		"Cerbetica22"
+		{
+			"1"
+			{
+				"name"			"Cerbetica-Bold"
+				"tall"			"22"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
 		"Cerbetica20"
 		{
 			"1"
 			{
 				"name"			"Cerbetica-Bold"
 				"tall"			"20"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		"MvMCash"
+		{
+			"1"
+			{
+				"name"			"Cerbetica"
+				"tall"			"18"
 				"additive"		"0"
 				"antialias"		"1"
 			}
@@ -224,10 +245,9 @@ Scheme
 			"5"
 			{
 				"name"			"Cerbetica"
-				"tall"			"22"
+				"tall"			"9"
 				"weight"		"0"
 				"range"			"0x0000 0x017F"
-				"yres"			"1200 6000"
 				"antialias"		"1"
 			}
 			"6"
@@ -277,10 +297,9 @@ Scheme
 			"5"
 			{
 				"name"			"Cerbetica"
-				"tall"			"16"
+				"tall"			"9"
 				"weight"		"0"
 				"range"			"0x0000 0x017F"
-				"yres"			"1200 6000"
 				"antialias"		"1"
 			}
 		}
@@ -323,10 +342,9 @@ Scheme
 			"5"
 			{
 				"name"			"Cerbetica"
-				"tall"			"30"
+				"tall"			"18"
 				"weight"		"900"
 				"range"			"0x0000 0x017F"
-				"yres"			"1200 6000"
 				"antialias"		"1"
 			}
 			"6"
@@ -374,8 +392,8 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 	"Cerbetica"
-				"tall" 			"12"
+				"name"			"Cerbetica"
+				"tall"			"12"
 				"additive"		"0"
 				"antialias"	 	"1"
 			}
@@ -387,6 +405,7 @@ Scheme
 			{
 				"name"			"Cerbetica"
 				"tall"			"24"
+				"tall_lodef"	"80"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias"		"1"
@@ -396,6 +415,7 @@ Scheme
 			{
 				"name"			"Cerbetica"
 				"tall"			"32"
+				"tall_hidef"	"120"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias"		"1"
@@ -422,46 +442,52 @@ Scheme
 			"5"
 			{
 				"name"			"Cerbetica"
-				"tall"			"52"
+				"tall"			"24"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
-				"yres"			"1200 10000"
 			}
 		}
+		
 		"HudFontGiantBold"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"44"
+				"tall_lodef"	"52"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontBiggerBold"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"35"
+				"tall_lodef"	"40"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias"		"1"
 			}
 		}
+		
 		"HudFontBig"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"35"
+				"tall"			"36"
+				"tall_hidef"	"48"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontMediumBig"
 		{
 			"1"
@@ -473,6 +499,7 @@ Scheme
 				"antialias"		"1"
 			}
 		}
+		
 		"HudFontMediumBigBold"
 		{
 			"1"
@@ -484,28 +511,41 @@ Scheme
 				"antialias"		"1"
 			}
 		}
+		
 		"HudFontMedium"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"24"
+				"tall_lodef"	"28"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias"		"1"
 			}
 		}
+		
 		"HudFontMediumSecondary"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"20"
+				"tall"			"24"
+				"weight"		"500"
+				"yres"			"1 1199"
+				"additive"		"0"
+				"antialias" 	"1"
+			}
+			"2"
+			{
+				"name"			"Cerbetica"
+				"tall"			"10"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontMediumBold"
 		{
 			"1"
@@ -517,6 +557,7 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontMediumSmallBold"
 		{
 			"1"
@@ -528,39 +569,48 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontMediumSmall"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"18"
+				"tall_hidef"	"24"
+				"tall_lodef"	"18"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontMediumSmallSecondary"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"18"
+				"tall_hidef"	"24"
+				"tall_lodef"	"20"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontSmall"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
 				"tall"			"14"
+				"tall_lodef"	"16"
 				"weight"		"500"
 				"additive"		"0"
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontSmallishBold"
 		{
 			"1"
@@ -572,6 +622,7 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontSmallBold"
 		{
 			"1"
@@ -583,6 +634,7 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontSmallBoldShadow"
 		{
 			"1"
@@ -595,6 +647,7 @@ Scheme
 				"dropshadow"	"1"
 			}
 		}
+		
 		"HudFontSmallest"
 		{
 			"1"
@@ -606,6 +659,7 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+		
 		"HudFontSmallestShadow"
 		{
 			"1"
@@ -618,6 +672,7 @@ Scheme
 				"dropshadow"	"1"
 			}
 		}
+		
 		"HudFontSmallestBold"
 		{
 			"1"
@@ -971,12 +1026,12 @@ Scheme
 			}
 		}
 
-		"CloseCaption_Normal"
+		"CloseCaption"
 		{
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"24"
+				"tall"			"14"
 				"antialias" 	"1"
 				"weight"		"500"
 				"range"			"0x0000 0x017F"
@@ -987,7 +1042,7 @@ Scheme
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"24"
+				"tall"			"14"
 				"antialias" 	"1"
 				"weight"		"500"
 				"italic"		"1"
@@ -999,7 +1054,7 @@ Scheme
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"24"
+				"tall"			"14"
 				"antialias" 	"1"
 				"weight"		"900"
 				"range"			"0x0000 0x017F"
@@ -1010,7 +1065,7 @@ Scheme
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"24"
+				"tall"			"14"
 				"antialias" 	"1"
 				"weight"		"900"
 				"italic"		"1"
@@ -1022,7 +1077,7 @@ Scheme
 			"1"
 			{
 				"name"			"Cerbetica"
-				"tall"			"16"
+				"tall"			"10"
 				"antialias" 	"1"
 				"weight"		"900"
 				"range"			"0x0000 0x017F"
@@ -1947,7 +2002,8 @@ Scheme
 			"1"
 			{
 				"name"			"Verdana"
-				"tall"			"7"
+				"tall"			"7" [!$POSIX]
+				"tall"			"8" [$POSIX]
 				"weight"		"0"
 				"additive"		"1"
 				"antialias" 	"1"
@@ -1958,7 +2014,8 @@ Scheme
 			"1"
 			{
 				"name"			"Verdana"
-				"tall"			"7"
+				"tall"			"7" [!$POSIX]
+				"tall"			"8" [$POSIX]
 				"weight"		"0"
 				"antialias" 	"1"
 			}
@@ -1968,7 +2025,8 @@ Scheme
 			"1"
 			{
 				"name"			"Verdana"
-				"tall"			"7"
+				"tall"			"7" [!$POSIX]
+				"tall"			"8" [$POSIX]
 				"weight"		"0"
 				"blur"			"3"
 				"additive"		"1"
@@ -2571,7 +2629,7 @@ Scheme
 		"2" "resource/tfd.ttf"
 		"3"
 		{
-			"font"	"resource/TF2.ttf"
+			"font"	"resource/tf2.ttf"
 			"name"	"TF2"
 			"russian"
 			{
@@ -2584,7 +2642,7 @@ Scheme
 		}
 		"4"
 		{
-			"font"	"resource/TF2Secondary.ttf"
+			"font"	"resource/tf2secondary.ttf"
 			"name"	"TF2 Secondary"
 			"russian"
 			{
@@ -2597,7 +2655,7 @@ Scheme
 		}
 		"5"
 		{
-			"font"	"resource/TF2Professor.ttf"
+			"font"	"resource/tf2professor.ttf"
 			"name"	"TF2 Professor"
 			"russian"
 			{
@@ -2610,7 +2668,7 @@ Scheme
 		}
 		"6"
 		{
-			"font"	"resource/TF2Build.ttf"
+			"font"	"resource/tf2build.ttf"
 			"name"	"TF2 Build"
 			"russian"
 			{
@@ -2688,13 +2746,21 @@ Scheme
 		}
 		"8"
 		{
-			"font" 	"resource/fonts/Cerbetica.ttf"
+			"font" 	"resource/fonts/cerbetica.ttf"
 			"name" 	"Cerbetica"
 		}
 		"9"
 		{
-			"font" 	"resource/fonts/Cerbetica-Bold.ttf"
+			"font" 	"resource/fonts/cerbetica-bold.ttf"
 			"name" 	"Cerbetica-Bold"
 		}
+		"10"		"resource/linux_fonts/dejavusans.ttf"
+		"11"		"resource/linux_fonts/dejavusans-bold.ttf"
+		"12"		"resource/linux_fonts/dejavusans-boldoblique.ttf"
+		"13"		"resource/linux_fonts/dejavusans-oblique.ttf"
+		"14"		"resource/linux_fonts/liberationsans-regular.ttf"
+		"15"		"resource/linux_fonts/liberationsans-bold.ttf"
+		"16"		"resource/linux_fonts/liberationmono-regular.ttf"
+		"17"		"resource/linux_fonts/firasans-regular.ttf"
 	}
 }

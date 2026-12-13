@@ -1,4 +1,4 @@
-"Resource/UI/MatchMakingDashboardSidePanel.res"
+"resource/ui/matchmakingdashboardsidepanel.res"
 {
 	"Shade"
 	{
@@ -91,7 +91,7 @@
 		"labelText"		">"
 		"ypos"			"0"
 		"zpos"			"10000"
-		"wide"			"15"
+		"wide"			"13"
 		"tall"			"f0"
 		"visible"		"1"
 		"proportionaltoparent"	"1"
@@ -101,8 +101,8 @@
 
 		"armedBgColor_override"		"Transparent"
 		"defaultBgColor_override"	"Transparent"
-		"defaultFgColor_override"	"White"
-		"armedFgColor_override"		"169 123 53 255"
+		"defaultFgColor_override"	"TanLight"
+		"armedFgColor_override"		"ColorCyan"
 
 		if_left
 		{
@@ -124,14 +124,13 @@
 		"visible"		"1"
 		"proportionaltoparent"	"1"
 		"command"		"nav_to"
-		"labelText"		"<"
 		"textAlignment"	"west"
 		"font"			"HudFontSmall"
 
 		"armedBgColor_override"		"Transparent"
 		"defaultBgColor_override"	"Transparent"
-		"defaultFgColor_override"	"White"
-		"armedFgColor_override"		"169 123 53 255"
+		"defaultFgColor_override"	"TanLight"
+		"armedFgColor_override"		"ColorCyan"
 
 		if_left
 		{
@@ -150,8 +149,8 @@
 		"wide"			"f0"
 		"tall"			"f-20"
 		"visible"		"1"
+		"proportionaltoparent"	"1"
 		"border"		"TeamMenuBorder"
 		"bgcolor_override"		"DarkerGrey"
-		"proportionaltoparent"	"1"
 	}
 }

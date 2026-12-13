@@ -1,4 +1,4 @@
-"Resource/UI/econ/QuestEditorPanel.res"
+"resource/ui/econ/questeditorpanel.res"
 {
 	"BGImage"
 	{
@@ -20,10 +20,10 @@
 	{
 		"ControlName"		"CItemModelPanel"
 		"fieldName"			"ItemName"
-		"xpos"				"100"
+		"xpos"				"0"
 		"ypos"				"6"
 		"zpos"				"5"
-		"wide"				"400"
+		"wide"				"f0"
 		"tall"				"60"
 		"visible"			"1"
 		"paintborder"		"0"
@@ -32,17 +32,12 @@
 		"text_center"		"0"
 		"paint_icon_hide"	"1"
 		"model_hide"		"1"
-		"text_forcesize"	"0"
+		"text_forcesize"	"4"
 		"name_only"			"1"
-		"proportionaltoparent"	"0"
+		"proportionaltoparent"	"1"
 		"bgcolor_override"		"Transparent"
 		"noitem_textcolor"		"TanDark"
 		"PaintBackgroundType"	"2"
-
-		"consume_mode"
-		{
-			"xpos"			"cs-1.1"
-		}
 		
 		"itemmodelpanel"
 		{
@@ -56,8 +51,8 @@
 	"ModelInspectionPanel"
 	{
 		"fieldName"		"ModelInspectionPanel"
-		"xpos"			"cs-0.7"
-		"ypos"			"20"
+		"xpos"			"cs-0.5"
+		"ypos"			"10"
 		"zpos"			"5"
 		"wide"			"o1.5"
 		"tall"			"p0.8"
@@ -71,6 +66,15 @@
 		"use_pedestal"			"1"
 		"use_particle"			"1"
 		"fov"					"75"
+
+		"consume_mode"
+		{
+			"xpos"			"20"
+			"wide"			"o1.5"
+			"tall"			"p0.5"
+			"fov"					"60"
+			"proportionaltoparent"	"0"
+		}
 
 		"model"
 		{
@@ -123,7 +127,7 @@
 	{
 		"ControlName"		"CNavigationPanel"
 		"fieldName"			"TeamNavPanel"
-		"xpos"				"cs1.4"
+		"xpos"				"cs-0.5"
 		"ypos"				"c-135"
 		"zpos"				"100"
 		"wide"				"60"
@@ -142,8 +146,8 @@
 
 		"consume_mode"
 		{
-			"xpos"			"cs-0.5"
-			"ypos"			"r140"
+			"xpos"			"cs-0.47"
+			"ypos"			"r105"
 		}
 		
 		"ButtonSettings"
@@ -171,7 +175,7 @@
 			"paintborder"			"0"
 			"image_drawcolor"		"255 255 255 77"
 			"image_armedcolor"		"255 255 255 128"
-			"image_selectedcolor"	"White"
+			"image_selectedcolor"	"TanLight"
 			"stayselectedonclick"	"1"
 			"keyboardinputenabled"	"0"
 
@@ -223,10 +227,10 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"PaintkitPreviewContainer"
-		"xpos"			"cs0.3"
-		"ypos"			"p.2"
-		"wide"			"250"
-		"tall"			"200"
+		"xpos"			"cs-0.5"
+		"ypos"			"p.68"
+		"wide"			"400"
+		"tall"			"100"
 		"zpos"			"100"
 		"visible"		"1"
 		"bgcolor_override"	"DarkerGrey"
@@ -237,18 +241,19 @@
 
 		"fixed_item"
 		{
-			"tall"		"80"
-			"visible"	"1"
+			"tall"			"100"
+			"visible"		"1"
 		}
 		"fixed_paintkit"
 		{
-			"tall"		"60"
-			"visible"	"1"
+			"tall"			"125"
+			"visible"		"1"
 		}
 		"consume_mode"
 		{
-			"xpos"			"cs-0.5"
-			"ypos"			"r120"
+			"xpos"			"cs-0.31"
+			"ypos"			"r110"
+			"bgcolor_override"	"Transparent"
 		}
 
 		"DebugButton"
@@ -396,6 +401,12 @@
 				"visible"	"0"
 			}
 
+			"consume_mode"
+			{
+				"xpos"			"76"
+				"ypos"			"25"
+			}
+
 			"fgcolor_override"	"TanLight"
 			"bgcolor_override"	"Transparent"
 			"disabledFgColor_override" "TanDark"
@@ -426,7 +437,7 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor_override"	"White"
+			"fgcolor_override"	"TanLight"
 
 			"fixed_item"
 			{
@@ -435,6 +446,8 @@
 
 			"consume_mode"
 			{
+				"xpos"			"7"
+				"ypos"			"25"
 				"labelText"		"#TF_ItemPreview_RedeemItem"
 			}
 		}
@@ -444,7 +457,7 @@
 			"ControlName"	"Slider"
 			"fieldName"		"WearSlider"
 			"xpos"			"8"
-			"ypos"			"70"
+			"ypos"			"60"
 
 			"fixed_item"
 			{
@@ -494,7 +507,7 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor_override"	"White"
+			"fgcolor_override"	"TanLight"
 
 			"fixed_paintkit"
 			{
@@ -512,8 +525,8 @@
 			"ControlName"	"Button"
 			"fieldName"		"NewSeedButton"
 			"font"			"HudFontMediumSmall"
-			"xpos"			"8"
-			"ypos"			"125"
+			"xpos"			"c57"
+			"ypos"			"35"
 
 			"fixed_item"
 			{
@@ -522,11 +535,11 @@
 
 			"fixed_paintkit"
 			{
-				"ypos"		"30"
+				"ypos"		"55"
 			}
 
 			"zpos"			"10"
-			"wide"			"234"
+			"wide"			"130"
 			"tall"			"25"
 			"autoResize"	"0"
 			"visible"		"1"
@@ -536,15 +549,11 @@
 			"actionsignallevel" "2"
 			"use_proportional_insets" "1"
 			"textAlignment"	"center"
-			"dulltext"		"0"
-			"brighttext"	"0"
+			"proportionaltoparent"	"1"
 			"keyboardinputenabled"	"0"
+			"command"	"random_seed"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"command"	"random_seed"
-
-			"defaultFgColor_override"	"TanLight"
-			"armedFgColor_override"		"White"
 
 			"consume_mode"
 			{
@@ -556,8 +565,8 @@
 		{
 			"ControlName"	"TextEntry"
 			"fieldName"		"SeedTextEntry"
-			"xpos"			"8"
-			"ypos"			"95"
+			"xpos"			"255"
+			"ypos"			"10"
 
 			"fixed_item"
 			{
@@ -570,7 +579,7 @@
 			}
 
 			"zpos"			"10"
-			"wide"			"234"
+			"wide"			"115"
 			"tall"			"20"
 			"autoResize"	"0"
 			"visible"		"1"
@@ -579,8 +588,7 @@
 			"actionsignallevel" "2"
 			"default"		"1"
 			"NumericInputOnly"	"1"
-			"maxchars"		"18"
-			"textAlignment"	"center"
+			"maxchars"		"20"
 			"defaultFgColor_override"	"DarkGrey"
 			"defaultBgColor_override"	"TanLight"
 			"selectedFgColor_override"	"DarkGrey"
@@ -596,8 +604,9 @@
 		{
 			"ControlName"	"CExButton"
 			"fieldName"		"MarketButton"
-			"xpos"			"8"
-			"ypos"			"155"
+			"font"			"HudFontMediumSmall"
+			"xpos"			"c57"
+			"ypos"			"65"
 
 			"fixed_item"
 			{
@@ -606,28 +615,56 @@
 
 			"fixed_paintkit"
 			{
-				"ypos"		"30"
+				"ypos"		"90"
+			}
+
+			"consume_mode"
+			{
+				"xpos"		"c-193"
+				"ypos"		"r80"
+				"wide"		"234"
 			}
 
 			"zpos"			"100"
-			"wide"			"234"
+			"wide"			"130"
 			"tall"			"25"
+			"visible"		"1"
+			"enabled"		"1"
 			"labelText"		"#TF_ItemAd_ViewOnMarket"
-			"font"			"HudFontMediumSmall"
 			"textinsetx"	"0"
 			"textAlignment"	"center"
 			"proportionaltoparent"	"1"
 			"paintbackground"		"1"
 			"command"				"market"
 			"actionsignallevel" 	"2"
-			"RoundedCorners"		"0"
-
-			"defaultFgColor_override"	"TanLight"
-			"armedFgColor_override"		"White"
-
-			"sound_armed"		"ui/item_info_mouseover.wav"
+			"use_proportional_insets" "1"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
+		}
+	}
+	
+	"raysfox"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"raysfox"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"99"
+		"wide"			"30"
+		"tall"			"30"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay\thumbnails\raysfox\hmm"
+		"scaleImage"	"1"
+		"proportionaltoparent" "1"
+		
+		"pin_to_sibling"		"PaintkitPreviewContainer"
+		"pin_corner_to_sibling"	"PIN_BOTTOMRIGHT"
+		"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+		
+		"consume_mode"
+		{
+			"visible"		"0"
 		}
 	}
 }

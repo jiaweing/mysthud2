@@ -1,6 +1,6 @@
-#base "MatchMakingDashboardSidePanel.res"
+#base "matchmakingdashboardsidepanel.res"
 
-"Resource/UI/MatchMakingDashboardCasualCriteria.res"
+"resource/ui/matchmakingdashboardcasualcriteria.res"
 {
 	"CasualCriteria"
 	{
@@ -9,7 +9,7 @@
 		"ypos"					"10"
 		"zpos"					"1002"
 		"wide"					"270"
-		"tall"					"f70"
+		"tall"					"f10"
 		"visible"				"1"
 		"proportionaltoparent"	"1"
 	}
@@ -58,8 +58,8 @@
 		"enabled"		"1"
 		"mouseinputenabled"	"1"
 		"eatmouseinput"	"0"
-		"showtooltipswhenmousedisabled"	"1"
 		"proportionaltoparent" "1"
+		"showtooltipswhenmousedisabled"	"1"
 	}
 
 	"QueueButton"
@@ -67,8 +67,8 @@
 		"ControlName"	"CExButton"
 		"fieldName"		"QueueButton"
 		"xpos"			"cs-0.51"
-		"ypos"			"rs1-8"
-		"zpos"			"100"
+		"ypos"			"rs4-8"
+		"zpos"			"10000"
 		"wide"			"f20"
 		"tall"			"20"
 		"autoResize"	"0"
@@ -87,6 +87,8 @@
 		"keyboardinputenabled"	"0"
 		"actionsignallevel"	"1"
 		"allcaps"			"1"
+		"defaultBgColor_override"	"GreenSolid"
+		"armedBgColor_override"		"CreditsGreen"
 
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"

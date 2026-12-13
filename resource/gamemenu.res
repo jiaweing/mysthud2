@@ -72,44 +72,61 @@
 	}
 	"QuestLogButton"
 	{
-		"label"			"r"
+		"label"			"@"
 		"command"		"questlog"
 		"tooltip"		"#TF_QuestMap_Intro_Title"
 	}
 	"MOTD_ShowButtonPanel"
 	{
-		"label"			"w"
+		"label"			"r"
 		"command"		"motd_show"
-		"tooltip"		"#TF_OptionCategory_HUD"
+		"tooltip"		"#TF_MOTD_Title"
 	}
+
 	"HomeServerButton1"
 	{
 		"label"			"p"
 		"command"		"engine connect sg.hub.titan.tf:27015"
 		"tooltip"		"titan.tf SG - Hub"
 	}
+
 	"HomeServerButton2"
 	{
 		"label"			"p"
 		"command"		"engine connect sg.mvmx1000.titan.tf:27000"
 		"tooltip"		"titan.tf SG - MvM x1000"
 	}
+
 	"HomeServerButton3"
 	{
 		"label"			"p"
 		"command"		"engine connect sg.ma1.titan.tf:27000"
 		"tooltip"		"titan.tf SG - MA 1"
 	}
+
 	"HomeServerButton4"
 	{
 		"label"			"p"
 		"command"		"engine connect sg.ma2.titan.tf:27000"
 		"tooltip"		"titan.tf SG - MA 2"
 	}
+
 	"HomeServerButton5"
 	{
 		"label"			"p"
 		"command"		"engine connect sg.ma3.titan.tf:27000"
 		"tooltip"		"titan.tf SG - MA 3"
+	}
+	"ShowToolsButton"
+	{
+		"label"			"w"
+		"command"		"engine toggle cl_mainmenu_safemode"
+		"tooltip"		"#TF_OptionCategory_HUD"
+	}
+	"ReloadHUDButton"
+	{
+		"label"			"."
+		"command"		"engine record fix;stop;snd_restart;vgui_cache_res_files 0;hud_reloadscheme;vgui_cache_res_files 1"
+		"tooltip"		"Reload HUD"
 	}
 }

@@ -1,4 +1,4 @@
-#base "SourceSchemeBase.res"
+#base "sourceschemebase.res"
 
 Scheme
 {
@@ -18,6 +18,8 @@ Scheme
 		"HudBlack"					"0 0 0 200"
 		"HudTransparentBlack"		"0 0 0 100"
 		"Cyan"						"255 255 255 255"
+		"DarkCyan"					"53 152 169 255"
+		"DarkCyanDim"				"53 152 169 128"
 
 		// BASE COLORS
 		//---------------------------------------------
@@ -42,9 +44,8 @@ Scheme
 	    "TFMediumBrown"				"69 64 58 255"
 
 	    "QuickListBGDeselected"		"0 0 0 0"
-	    "QuickListBGSelected"		"169 123 53 255"
+	    "QuickListBGSelected"		"DarkCyanDim"
 
-	    "Blank"						"0 0 0 0"
 
 		"ControlBG"					"76 88 68 255"		// background color of controls
 		"ControlDarkBG"				"90 106 80 255"		// darker background color; used for background of scrollbars
@@ -65,15 +66,15 @@ Scheme
 		Button.TextColor				"White"
 		Button.BgColor					"Black"
 		Button.ArmedTextColor			"White"
-		Button.ArmedBgColor				"Yellow"
+		Button.ArmedBgColor				"DarkCyan"
 		Button.DepressedTextColor		"White"
-		Button.DepressedBgColor			"Yellow"
+		Button.DepressedBgColor			"DarkCyan"
 		Button.FocusBorderColor			"Blank"
 
 		CheckButton.TextColor			"DullWhite"
 		CheckButton.SelectedTextColor	"White"
 		CheckButton.BgColor				"Black"
-		CheckButton.HighlightFgColor	"Yellow"
+		CheckButton.HighlightFgColor	"DarkCyan"
 		CheckButton.ArmedBgColor		"Blank"
 		CheckButton.DepressedBgColor	"Blank"
 		CheckButton.Border1  			"Border.Dark"
@@ -97,7 +98,7 @@ Scheme
 		FrameGrip.Color1				"TFTanMedium"
 		FrameGrip.Color2				"White"
 		FrameTitleButton.FgColor		"White"
-		FrameTitleBar.Font				"UiBold"
+		FrameTitleBar.Font				"UiBold"		[!$OSX]
 		FrameTitleBar.TextColor			"Cyan"
 		FrameTitleBar.DisabledTextColor	"DullWhite"
 
@@ -111,11 +112,12 @@ Scheme
 
 		ListPanel.TextColor					"White"
 		ListPanel.BgColor					"HudBlack"
+		ListPanel.SelectedTextColor			"Black"
 		ListPanel.SelectedBgColor			"White"
 		ListPanel.SelectedOutOfFocusBgColor	"DullWhite"
 
-		MainMenu.TextColor					"DullWhite"
-		MainMenu.ArmedTextColor				"White"
+		MainMenu.TextColor					"DullWhite"	[!$OSX]
+		MainMenu.ArmedTextColor				"White"		[!$OSX]
 		MainMenu.Inset						"32"
 
 		Menu.TextInset						"6"
@@ -143,7 +145,9 @@ Scheme
 
 		TextEntry.TextColor					"White"
 		TextEntry.DisabledTextColor	        "DullWhite"
+		TextEntry.SelectedTextColor			"Black"
 		TextEntry.SelectedBgColor			"White"
+		TextEntry.OutOfFocusSelectedBgColor	"DullWhite"
 	}
 
 	Borders
@@ -214,9 +218,45 @@ Scheme
 
 	Fonts
 	{
+		"Trebuchet24"
+		{
+			"1"
+			{
+				"name"			"TF2 Build"
+				"tall"			"24"
+				"weight"		"900"
+				"antialias"		"1"
+				"dropshadow"	"1"
+			}
+		}
+		
+		"Trebuchet20"
+		{
+			"1"
+			{
+				"name"			"TF2 Build"
+				"tall"			"20"
+				"weight"		"900"
+				"antialias"		"1"
+				"dropshadow"	"1"
+			}
+		}
+		
+		"Trebuchet18"
+		{
+			"1"
+			{
+				"name"			"TF2 Build"
+				"tall"			"18"
+				"weight"		"900"
+				"antialias"		"1"
+				"dropshadow"	"1"
+			}
+		}
+		
 		"MainMenuFont"
 		{
-			"1"	[$WIN32]
+			"1"	[!$OSX]
 			{
 				"name"			"TF2 Build"
 				"tall"			"18"
@@ -238,12 +278,13 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"TF2 Build"
-				"tall"		"35"
-				"tall_disabled"	"40"
-				"weight"	"500"
-				"additive"	"0"
-				"antialias" "1"
+				"name"			"TF2 Build"
+				"tall"			"35"
+				"tall_lodef"	"40"
+				"weight"		"500"
+				"additive"		"0"
+				"antialias"		"1"
+				"dropshadow"	"1"
 			}
 		}
 
@@ -251,9 +292,10 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Verdana"
-				"tall"		"14"
-				"weight"	"500"
+				"name"			"Tahoma"
+				"tall"			"17"
+				"weight"		"500"
+				"antialias" 	"1"
 			}
 		}
 
@@ -304,7 +346,7 @@ Scheme
 			}
 		}
 
-		AchievementItemTitle	[$WIN32]
+		AchievementItemTitle	[!$OSX]
 		{
 			"1"
 			{
@@ -317,7 +359,7 @@ Scheme
 			}
 		}
 
-		AchievementItemTitleLarge	[$WIN32]
+		AchievementItemTitleLarge	[!$OSX]
 		{
 			"1"
 			{
@@ -330,7 +372,7 @@ Scheme
 			}
 		}
 
-		AchievementItemDescription	[$WIN32]
+		AchievementItemDescription	[!$OSX]
 		{
 			"1"
 			{
@@ -422,7 +464,7 @@ Scheme
 	{
 		"6"
 		{
-			"font" "resource/TF2Build.ttf"
+			"font" "resource/tf2build.ttf"
 			"name" "TF2 Build"
 			"turkish"
 			{
@@ -481,5 +523,13 @@ Scheme
 				"range" "0x0000 0x0451"
 			}
 		}
+		"10"		"resource/linux_fonts/dejavusans.ttf"
+		"11"		"resource/linux_fonts/dejavusans-bold.ttf"
+		"12"		"resource/linux_fonts/dejavusans-boldoblique.ttf"
+		"13"		"resource/linux_fonts/dejavusans-oblique.ttf"
+		"14"		"resource/linux_fonts/liberationsans-regular.ttf"
+		"15"		"resource/linux_fonts/liberationsans-bold.ttf"
+		"16"		"resource/linux_fonts/liberationmono-regular.ttf"
+		"17"		"resource/linux_fonts/firasans-regular.ttf"
 	}
 }

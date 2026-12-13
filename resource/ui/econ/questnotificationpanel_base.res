@@ -1,4 +1,4 @@
-"Resource/UI/QuestNotificationPanel_base.res"
+"resource/ui/questnotificationpanel_base.res"
 {
 	"QuestNotificationPanel"
 	{
@@ -24,7 +24,7 @@
 			"visible"				"1"
 			"proportionaltoparent"	"1"
 			"border"				"NoBorder"	//QuestStatusBorder
-			"paintborder"			"2"
+			"paintborder"			"0"
 
 			"ItemName"
 			{
@@ -37,7 +37,7 @@
 				"tall"					"18"
 				"zpos"					"4"
 				"textinsetx"			"5"
-				"fgcolor_override"		"255 255 255 255"	//255 255 255 255
+				"fgcolor_override"		"255 255 255 255"	//235 226 202 255
 				"font"					"AchievementTracker_Name"
 				//"wrap"				"1"
 				"TextAlignment"			"east"

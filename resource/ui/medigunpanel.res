@@ -1,4 +1,4 @@
-"Resource/UI/MedigunPanel.res"
+"resource/ui/medigunpanel.res"
 {
 	"MedigunPanel"
 	{
@@ -34,9 +34,6 @@
 
 		"player-dead" {
 			//"visible"	"0"
-		}
-		"team-red"  {
-			"xpos"		"0"
 		}
 	}
 
@@ -99,11 +96,9 @@
 			"medigun-kritzkrieg" {
 				"image"		"replay/thumbnails/kritz"
 			}
-
 			"medigun-quickfix" {
 				"image"		"replay/thumbnails/quickfix"
 			}
-
 			"medigun-vaccinator" {
 				"ypos"		"0"
 				"wide"		"17"
@@ -122,7 +117,6 @@
 						"image" "../HUD/defense_buff_fire_red"
 					}
 				}
-
 				"team-blu"
 				{
 					"resist-bullet" {
@@ -137,7 +131,6 @@
 				}
 			}
 		}
-
 		"player-dead"
 		{
 			"wide"		"16"
@@ -148,7 +141,7 @@
 
 	"MedigunPanelChargeLabel"
     {
-        "ControlName"	"VariableLabel"
+        "ControlName"	"Label"
         "fieldName"		"MedigunPanelChargeLabel"
         "xpos"			"0"
         "ypos"			"0"
@@ -169,14 +162,13 @@
         "medigun-vaccinator" {
             "labelText"	"%charges%"
         }
-
         "player-dead" {
             "visible"	"0"
         }
     }
 	"MedigunPanelChargeLabelShadow"
 	{
-		"ControlName"	"VariableLabel"
+		"ControlName"	"Label"
 		"fieldName"		"MedigunPanelChargeLabelShadow"
 		"xpos"			"-1"
         "ypos"			"-2"
@@ -205,7 +197,7 @@
 
 	"MedigunPanelChargeMeter"
     {
-        "ControlName"		"ImageProgressBar"
+        "ControlName"		"ContinuousProgressBar"
         "fieldName"			"MedigunPanelChargeMeter"
         "font"				"Default"
         "xpos"				"49"
@@ -217,7 +209,7 @@
         "pinCorner"			"0"
         "visible"			"1"
         "enabled"			"1"
-        "textAlignment"		"Left"
+        "textAlignment"		"west"
         "dulltext"			"0"
         "brighttext"		"0"
 		"bgcolor_override"	"38 55 63 255"
@@ -228,7 +220,6 @@
         "medigun-vaccinator" {
             "visible"       "0"
         }
-
         "player-dead" {
             "visible"       "0"
         }
@@ -240,7 +231,7 @@
 
 	"MedigunPanelNameLabel"
 	{
-		"ControlName"	"VariableLabel"
+		"ControlName"	"Label"
 		"fieldName"		"MedigunPanelNameLabel"
 		"xpos"			"50"
 		"ypos"			"0"
@@ -263,19 +254,15 @@
 		"medigun-medigun" {
 			"labelText"	"#TF_Weapon_Medigun"
 		}
-
 		"medigun-kritzkrieg" {
 			"labelText"	"#TF_Unique_Achievement_Medigun1"
 		}
-
 		"medigun-quickfix" {
 			"labelText"	"#TF_Unique_MediGun_QuickFix"
 		}
-
 		"medigun-vaccinator" {
 			"labelText"	"#TF_Weapon_Medigun_Resist"
 		}
-
 		"player-dead" {
 			"visible"	"0"
 		}
@@ -283,7 +270,7 @@
 
 	"MedigunPanelNameLabelShadow"
 	{
-		"ControlName"	"VariableLabel"
+		"ControlName"	"Label"
 		"fieldName"		"MedigunPanelNameLabelShadow"
 		"xpos"			"-1"
 		"ypos"			"-1"
@@ -308,21 +295,17 @@
 		"pin_to_sibling_corner" "PIN_TOPLEFT"
 
 		"medigun-medigun" {
-			"labelText"	"TF_Weapon_Medigun"
+			"labelText"	"#TF_Weapon_Medigun"
 		}
-
 		"medigun-kritzkrieg" {
 			"labelText"	"#TF_Unique_Achievement_Medigun1"
 		}
-
 		"medigun-quickfix" {
 			"labelText"	"#TF_Unique_MediGun_QuickFix"
 		}
-
 		"medigun-vaccinator" {
 			"labelText"	"#TF_Weapon_Medigun_Resist"
 		}
-
 		"player-dead" {
 			"visible"	"0"
 		}

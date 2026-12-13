@@ -1,4 +1,4 @@
-"Resource/UI/NotificationToastContainer.res"
+"resource/ui/notificationtoastcontainer.res"
 {
 	"NotificationToastContainer"
 	{
@@ -32,7 +32,7 @@
 		"wrap"				"1"
 		"labelText"			""
 		"textAlignment"		"North"
-		"font"				"Cerbetica10"
+		"font"				"HudFontSmallest"
 		"textinsetx"		"2"
 		"textinsety"		"7"
 	}

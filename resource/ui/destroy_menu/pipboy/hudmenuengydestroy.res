@@ -1,6 +1,6 @@
-#base "../HudMenuEngyDestroy.res"
+#base "../hudmenuengydestroy.res"
 
-"Resource/UI/build_menu/HudMenuEngyDestroy.res"
+"resource/ui/build_menu/hudmenuengydestroy.res"
 {
 	"ItemBackground"
 	{
@@ -17,6 +17,23 @@
 		"image"				"pipboy_overlay"
 		"tileImage"			"1"
 		"drawcolor"			"192 192 192 255"
+	}
+
+	"BackgroundEngineer"
+	{
+		"ControlName"		"CTFImagePanel"
+		"fieldName"			"BackgroundEngineer"
+		"xpos"				"0"
+		"ypos"				"0"
+		"zpos"				"-1"
+		"wide"				"0"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"scaleImage"		"1"
+		"image"				"pipboy_engineer"
+		"tileImage"			"0"
+		"tileVertically"	"0"
 	}
 
 	"DestroyIcon"

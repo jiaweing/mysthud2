@@ -1,4 +1,4 @@
-"Resource/UI/ObjectiveStatusEscort.res"
+"resource/ui/objectivestatusescort.res"
 {
 	"ObjectiveStatusEscort"
 	{
@@ -125,7 +125,7 @@
 
 		"if_multiple_trains"
 		{
-			"ypos"			"115"
+			"ypos"			"114"
 			"zpos"			"6"
 			"tall"			"12"
 			"tall_minmode"			"8"
@@ -264,8 +264,8 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"RecedeTime"
-			"font"			"ControlPointTimer"
-			"xpos"			"18"
+			"font"			"ControlPointTimerSmaller"
+			"xpos"			"17"
 			"ypos"			"53"
 			"xpos_minmode"			"27"
 			"ypos_minmode"			"78"
@@ -408,7 +408,7 @@
 		{
 			"ControlName"	"ImagePanel"
 			"fieldName"		"Speed_Backwards"
-			"xpos"			"23"
+			"xpos"			"22"
 			"ypos"			"53"
 			"xpos_minmode"			"36"
 			"ypos_minmode"			"80"
@@ -426,7 +426,7 @@
 
 			"if_multiple_trains"
 			{
-				"xpos"		"23"
+				"xpos"		"22"
 			}
 
 			"if_multiple_trains_top"
@@ -451,8 +451,8 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"		"CapNumPlayers"
-			"font"			"ControlPointTimer"
-			"xpos"			"21"
+			"font"			"ControlPointTimerSmaller"
+			"xpos"			"23"
 			"ypos"			"52"
 			"xpos_minmode"			"32"
 			"ypos_minmode"			"79"
@@ -477,12 +477,12 @@
 
 			"if_multiple_trains_top"
 			{
-				"ypos"		"45"
+				"ypos"		"46"
 			}
 
 			"if_multiple_trains_bottom"
 			{
-				"ypos"		"82"
+				"ypos"		"83"
 			}
 		}
 
@@ -491,7 +491,7 @@
 			"ControlName"	"ImagePanel"
 			"fieldName"		"Blocked"
 			"xpos"			"22"
-			"ypos"			"53"
+			"ypos"			"52"
 			"xpos_minmode"			"35"
 			"ypos_minmode"			"79"
 			"zpos"			"2"
@@ -528,5 +528,14 @@
 			"fieldName"		"EscortTeardrop"
 			"xpos"			"9999"
 		}
+	}
+	
+	// Hide the "swoop" effect when capturing payload points.
+	"EscortHilightSwoop"
+	{
+		"ControlName"		"CControlPointIconSwoop"
+		"fieldName"			"EscortHilightSwoop"
+		"xpos"				"9999"
+		"alpha"				"0"
 	}
 }

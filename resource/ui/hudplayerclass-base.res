@@ -1,5 +1,49 @@
-"Resource/UI/HudPlayerClass.res"
+"resource/ui/hudplayerclass.res"
 {
+	//--------------------------------------------------------------
+	// HUD CROSSHAIR
+	//--------------------------------------------------------------
+	// Set visible to 1 to enable.
+	// Change xpos and ypos values if not perfectly centered.
+	// Change labelText to the corresponding crosshair in TF2Crosshairs.png.
+	//--------------------------------------------------------------
+	"CustomCrosshair"
+	{
+		"visible"			"0"
+		"enabled"			"1"
+		"labelText"			"<"
+		"controlName"		"CExLabel"
+		"fieldName"			"CustomCrosshair"
+		"zpos"				"0"
+		"xpos"				"cs-0.5"
+		"ypos"				"cs-0.5"
+		"wide"				"f0"
+		"tall"				"f0"
+		"font"				"Size:18 | Outline:OFF"
+		"textAlignment"		"center"
+		"fgcolor"			"Crosshair"
+	}
+	//--------------------------------------------------------------
+	// SPEEDOMETER
+	//--------------------------------------------------------------
+	// Set visible to 1 to enable.
+	//--------------------------------------------------------------
+	"Speedometer"
+	{
+		"visible"			"0"
+		"enabled"			"1"
+		"controlName"		"ImagePanel"
+		"fieldName"			"Speedometer"
+		"xpos"				"cs-0.5"
+		"ypos"				"c25"
+		"zpos"				"-100"
+		"wide"				"50"
+		"tall"				"12"
+		"image"				"replay/thumbnails/numbers"
+		"scaleImage"		"1"
+	}
+	//--------------------------------------------------------------
+	
 	// Player Class Data
 	"HudPlayerClass"
 	{
@@ -13,6 +57,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 	}
+	
 	"PlayerStatusClassImage"
 	{
 		"ControlName"	"CTFClassImage"
@@ -67,133 +112,35 @@
 
 	"classmodelpanel"
 	{
-		"ControlName"	"CTFPlayerModelPanel"
-		"fieldName"		"classmodelpanel"
-		"xpos"			"0"
-		"ypos"			"r150"
-		"zpos"			"3"
-		"wide"			"60"
-		"tall"			"150"
-		"autoResize"	"0"
-		"pinCorner"		"0"
-		"visible"		"1"
-		"enabled"		"1"
+		"ControlName"		"CTFPlayerModelPanel"
+		"fieldName"			"classmodelpanel"
+		"xpos"				"r210"
+		"ypos"				"r148"
+		"zpos"				"2"
+		"wide"				"75"
+		"tall"				"150"
+		"autoResize"		"0"
+		"pinCorner"			"0"
+		"visible"			"1"
+		"enabled"			"1"
+		"fov"				"27"
+		"allow_rot"			"1"
 		"render_texture"	"0"
-		"fov"			"12"
-		"allow_rot"		"1"
 
 		"model"
 		{
-			"force_pos"		"1"
-			"angles_x" 		"0"
-			"angles_y" 		"172"
-			"angles_z" 		"0"
-			"origin_x" 		"200"
-			"origin_y" 		"0"
-			"origin_z" 		"-60"
-			"frame_origin_x" "0"
-			"frame_origin_y" "0"
-			"frame_origin_z" "0"
-			"spotlight" 	"1"
-			"modelname"		""
-		}
-
-		"customclassdata"
-		{
-			"undefined"
-			{
-
-			}
-			"Scout"
-			{
-				"fov"			"25"
-				"angles_x"		"-17"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"105"
-				"origin_y"		"7"
-				"origin_z"		"-82"
-			}
-			"Sniper"
-			{
-				"fov"			"25"
-				"angles_x"		"-10"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"130"
-				"origin_y"		"-3"
-				"origin_z"		"-97"
-			}
-			"Soldier"
-			{
-				"fov"			"25"
-				"angles_x"		"-10"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"145"
-				"origin_y"		"-5"
-				"origin_z"		"-90"
-			}
-			"Demoman"
-			{
-				"fov"			"25"
-				"angles_x"		"-13"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"138"
-				"origin_y"		"-4"
-				"origin_z"		"-93"
-			}
-			"Medic"
-			{
-				"fov"			"20"
-				"angles_x"		"-5"
-				"angles_y"		"158"
-				"angles_z"		"0"
-				"origin_x"		"150"
-				"origin_y"		"-5"
-				"origin_z"		"-96"
-			}
-			"Heavy"
-			{
-				"fov"			"20"
-				"angles_x"		"-5"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"200"
-				"origin_y"		"-7"
-				"origin_z"		"-102"
-			}
-			"Pyro"
-			{
-				"fov"			"20"
-				"angles_x"		"-5"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"190"
-				"origin_y"		"-13"
-				"origin_z"		"-90"
-			}
-			"Spy"
-			{
-				"fov"			"20"
-				"angles_x"		"-5"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"160"
-				"origin_y"		"0"
-				"origin_z"		"-95"
-			}
-			"Engineer"
-			{
-				"fov"			"20"
-				"angles_x"		"-10"
-				"angles_y"		"150"
-				"angles_z"		"0"
-				"origin_x"		"140"
-				"origin_y"		"-2"
-				"origin_z"		"-82"
-			}
+			"force_pos"			"1"
+			"angles_x"			"-13"
+			"angles_y"			"150"
+			"angles_z"			"0"
+			"origin_x"			"138"
+			"origin_y"			"-4"
+			"origin_z"			"-93"
+			"frame_origin_x"	"0"
+			"frame_origin_y"	"0"
+			"frame_origin_z"	"0"
+			"spotlight"			"1"
+			"modelname"			""
 		}
 	}
 

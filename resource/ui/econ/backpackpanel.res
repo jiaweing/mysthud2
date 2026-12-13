@@ -1,4 +1,4 @@
-"Resource/UI/FullLoadoutPanel.res"
+"resource/ui/fullloadoutpanel.res"
 {
 	"backpack_panel"
 	{
@@ -66,6 +66,7 @@
 				"font"					"HudFontSmallest"
 				"sound_depressed"		"UI/buttonclick.wav"
 				"sound_released"		"UI/buttonclickrelease.wav"
+				"button_activation_type"	"2"
 			}
 
 			"New"
@@ -161,7 +162,7 @@
 		"labelText"			">>"
 		"textAlignment"		"west"
 		"xpos"				"c-290"
-		"ypos"				"12"
+		"ypos"				"15"
 		"zpos"				"1"
 		"wide"				"20"
 		"tall"				"16"
@@ -283,6 +284,7 @@
 	{
 		"ControlName"		"TextEntry"
 		"fieldName"			"NameFilterTextEntry"
+		"font"				"HudFontSmallest"
 		"xpos"				"c155"
 		"ypos"				"17"
 		"wide"				"130"
@@ -298,7 +300,6 @@
 		"fgcolor_override"	"DarkerGrey"
 		"bgcolor_override"	"TanLight"
 		"paintbackgroundtype" "2"
-		"font"				"HudFontSmallest"
 	}
 
 	"SortByComboBox"
@@ -392,6 +393,7 @@
 		{
 			"use_item_rendertarget" "0"
 			"allow_rot"				"0"
+			"inventory_image_type"	"1"
 		}
 	}
 
@@ -415,12 +417,7 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"Command"		"prevpage"
-		
-		"paintbackground"			"0"
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override"		"ColorCyan"
-		"depressedFgColor_override" "TanLight"
-		"selectedFgColor_override" 	"ColorCyan"
+		"paintbackground"	"0"
 		
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
@@ -465,13 +462,8 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"Command"		"nextpage"
-		
-		"paintbackground"			"0"
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override"		"ColorCyan"
-		"depressedFgColor_override" "TanLight"
-		"selectedFgColor_override" 	"ColorCyan"
-		
+		"paintbackground"	"0"
+
 		"sound_depressed"			"UI/buttonclick.wav"
 		"sound_released"			"UI/buttonclickrelease.wav"
 	}
@@ -490,12 +482,12 @@
 		"visible"		"0"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		"labelText"		">"
-		"font"			"HudFontMedium"
+		"labelText"		"&D"
+		"font"			"MenuArrows"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"Command"		""
+		"Command"		"nextpage"
 		"paintbackground"	"0"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -515,12 +507,12 @@
 		"visible"		"0"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		"labelText"		"<"
-		"font"			"HudFontMedium"
+		"labelText"		"&A"
+		"font"			"MenuArrows"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"Command"		""
+		"Command"		"prevpage"
 		"paintbackground"	"0"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"

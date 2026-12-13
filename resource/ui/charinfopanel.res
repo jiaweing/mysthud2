@@ -1,4 +1,4 @@
-"Resource/UI/CharInfoPanel.res"
+"resource/ui/charinfopanel.res"
 {
 	"character_info"
 	{
@@ -155,7 +155,7 @@
 		"ypos"				"437"
 		"zpos"				"2"
 		"wide"				"100"
-		"tall"				"20"
+		"tall"				"25"
 		"autoResize"		"0"
 		"pinCorner"			"3"
 		"visible"			"1"
