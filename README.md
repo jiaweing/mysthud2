@@ -6,7 +6,6 @@
   <a href="https://www.teamfortress.com/"><img src="https://img.shields.io/badge/Team%20Fortress%202-HUD-b8383b?style=flat-square" alt="Team Fortress 2 HUD"></a>
   <a href="https://github.com/raysfire/rayshud"><img src="https://img.shields.io/badge/based%20on-rayshud-5885a2?style=flat-square" alt="Based on rayshud"></a>
   <a href="https://github.com/jiaweing/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/jiaweing/mysthud2?style=flat-square&label=updated" alt="Last update"></a>
-  <a href="https://github.com/jiaweing/mysthud2/stargazers"><img src="https://img.shields.io/github/stars/jiaweing/mysthud2?style=flat-square" alt="Stars"></a>
 </p>
 
 <p align="center">
