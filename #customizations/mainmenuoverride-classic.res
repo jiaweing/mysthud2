@@ -183,34 +183,4 @@
 	{
 		"visible"		"1"
 	}
-
-	"HomeServerButton1"
-	{
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"HomeServerButton2"
-	{
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"HomeServerButton3"
-	{
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"HomeServerButton4"
-	{
-		"visible"		"0"
-		"enabled"		"0"
-	}
-
-	"HomeServerButton5"
-	{
-		"visible"		"0"
-		"enabled"		"0"
-	}
 }
