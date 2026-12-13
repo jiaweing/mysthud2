@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>mysthud</title>
+  <defs>
+    <linearGradient id="m-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20262f"/>
+      <stop offset="1" stop-color="#0b0e12"/>
+    </linearGradient>
+    <radialGradient id="m-glow" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#fff" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0 0) scale(1.0)">
+    <rect width="512" height="512" rx="116" fill="url(#m-tile)"/>
+    <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="3"/>
+    <rect width="512" height="512" rx="116" fill="url(#m-glow)"/>
+    <g transform="translate(0 -43)" fill="none" stroke-width="46">
+      <path d="M150 362V250a53 53 0 0 1 106 0V362M256 250a53 53 0 0 1 106 0V362" stroke="#000" stroke-opacity=".55" transform="translate(7 7)"/>
+      <path d="M150 362V250a53 53 0 0 1 106 0V362M256 250a53 53 0 0 1 106 0V362" stroke="#fff"/>
+    </g>
+    <rect x="127" y="360" width="119" height="16" rx="8" fill="#5885A2"/>
+    <rect x="266" y="360" width="119" height="16" rx="8" fill="#B8383B"/>
+  </g>
+</svg>

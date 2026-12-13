@@ -1,95 +1,109 @@
 <p align="center">
-  <img src=".github/banner.png" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
+  <img src=".github/banner.svg" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/jiaweing/mysthud2/archive/master.zip"><img src="https://img.shields.io/badge/Download-mysthud-ffffff?style=for-the-badge&labelColor=161a20&color=f5f7fa" alt="Download mysthud"></a>
 </p>
 
 <p align="center">
   <a href="https://www.teamfortress.com/"><img src="https://img.shields.io/badge/Team%20Fortress%202-HUD-b8383b?style=flat-square" alt="Team Fortress 2 HUD"></a>
   <a href="https://github.com/raysfire/rayshud"><img src="https://img.shields.io/badge/based%20on-rayshud-5885a2?style=flat-square" alt="Based on rayshud"></a>
-  <a href="https://github.com/jiaweing/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/jiaweing/mysthud2?style=flat-square&label=updated" alt="Last update"></a>
+  <a href="https://github.com/jiaweing/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/jiaweing/mysthud2?style=flat-square&label=updated&color=2b3139" alt="Last update"></a>
 </p>
 
 <p align="center">
+  <a href="#features">Features</a> ·
   <a href="#install">Install</a> ·
   <a href="#options">Options</a> ·
   <a href="#colours">Colours</a> ·
-  <a href="#what-differs-from-rayshud">What differs from rayshud</a> ·
   <a href="#credits">Credits</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/jiaweing/mysthud2/archive/master.zip"><img src="https://img.shields.io/badge/Download-mysthud-2ea44f?style=for-the-badge" alt="Download mysthud"></a>
-</p>
+<br>
 
-mysthud is a HUD for Team Fortress 2. It is myst's edit of [rayshud](https://github.com/raysfire/rayshud): the same layout, with a white theme instead of cyan, clean white HUD elements, and a few parts I liked better from other HUDs.
+mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://github.com/raysfire/rayshud). It keeps rayshud's layout, swaps its cyan for white, and adds the best parts of other HUDs.
 
-I like rayshud, so most of it is left alone. I only changed the parts that looked off to me.
+## Features
+
+- **White theme.** rayshud's cyan becomes white, and HUD elements use pure white instead of TF2's dull white.
+- **Drop-in options.** Switch an option on by moving one file. HUD files are never overwritten, so updates keep your setup.
+- **Boss health and match timer.** Boss health bar and match timer gradient from ToonHUD.
+- **Mann vs. Machine.** Cash box above the ammo with missed money under it, and a bigger, shadowed balance drawn above other HUD parts. A Done button behind the end of game screen gets you out of a black screen (the fix budhud uses).
+- **Countdown.** The casual and competitive countdown number and its shadow move together.
+- **Scoreboard.** Header and info window from the original mysthud.
+- **Menu music.** Rock versions of four TF2 menu themes. Delete the `gamestartup` files in `sound/ui` for the stock music.
 
 ## Install
 
-1. [Download the HUD](https://github.com/jiaweing/mysthud2/archive/master.zip). You get `mysthud2-master.zip`.
-2. Open your TF2 `custom` folder.
+1. [Download the HUD](https://github.com/jiaweing/mysthud2/archive/master.zip) (`mysthud2-master.zip`).
+2. Extract it into your TF2 `custom` folder.
 
    | System | Folder |
    |---|---|
    | Windows | `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom` |
    | Linux | `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom` |
 
-3. Remove any other HUD from that folder. TF2 can only use one HUD at a time.
-4. Extract the .zip into the `custom` folder. It should look like this.
+3. Restart your game.
 
-   ```
-   tf
-   └── custom
-       └── mysthud2-master
-           ├── #customizations
-           ├── cfg
-           ├── materials
-           ├── resource
-           ├── scripts
-           ├── sound
-           └── info.vdf
-   ```
+> [!IMPORTANT]
+> TF2 loads one HUD at a time. Remove any other HUD from `custom` first.
 
-5. Restart your game.
+<details>
+<summary><b>Folder layout</b></summary>
+
+```
+tf
+└── custom
+    └── mysthud2-master
+        ├── #customizations
+        ├── cfg
+        ├── materials
+        ├── resource
+        ├── scripts
+        ├── sound
+        └── info.vdf
+```
+
+</details>
 
 <details>
 <summary><b>Update</b></summary>
 
-1. Keep a copy of your `#customizations/_enabled` folder if you changed it.
-2. Delete the HUD folder from `tf/custom`.
-3. Download the HUD again and install it as above.
-4. Put your `_enabled` folder back, then restart your game.
+1. Copy your `#customizations/_enabled` folder somewhere safe.
+2. Delete the HUD folder from `tf/custom` and install the new download.
+3. Put your `_enabled` folder back and restart your game.
 
 </details>
 
 <details>
 <summary><b>Uninstall</b></summary>
 
-1. Delete the HUD folder from `tf/custom`.
-2. Restart your game.
+Delete the HUD folder from `tf/custom` and restart your game.
 
 </details>
 
 ## Options
 
-Options are small files in the `#customizations` folder. Move a file into `#customizations/_enabled` to switch it on, and move it back out to switch it off. Then restart your game. You never have to overwrite a HUD file.
+Options live in `#customizations`. Move a file into `#customizations/_enabled` to turn it on, move it out to turn it off, then restart your game.
 
 | Option | What it does | Default |
 |---|---|:---:|
-| `classselection-center` | Class selection menu in the middle of the screen | on |
-| `teammenu-center` | Team selection menu in the middle of the screen | on |
-| `hudplayerclass-left` | 3D player model in the bottom left corner | on |
-| `hudplayerclass-alternate` | 3D player model in rayshud's alternate spot | off |
-| `hudplayerhealth-cross` | Team coloured cross next to the health number | off |
-| `hudplayerhealth-broesel` | Health as a broesel style cross | off |
-| `huddamageaccount-overhealth` | Last damage number above your health | off |
-| `scoreboard-minimal` | Smaller scoreboard, good for 6v6 or Prolander | off |
-| `mainmenuoverride-classic` | rayshud's classic main menu | off |
-| `*-alternate` (three files) | rayshud's alternate game mode picker, enable all three together | off |
+| `classselection-center` | Class selection menu in the middle of the screen | ✓ |
+| `teammenu-center` | Team selection menu in the middle of the screen | ✓ |
+| `hudplayerclass-left` | 3D player model in the bottom left corner | ✓ |
+| `hudplayerclass-alternate` | 3D player model in rayshud's alternate spot | |
+| `hudplayerhealth-cross` | Team coloured cross next to the health number | |
+| `hudplayerhealth-broesel` | Health as a broesel style cross | |
+| `huddamageaccount-overhealth` | Last damage number above your health | |
+| `scoreboard-minimal` | Smaller scoreboard for 6v6 and Prolander | |
+| `mainmenuoverride-classic` | rayshud's classic main menu | |
+| `*-alternate` (three files) | rayshud's alternate game mode picker | |
 
-Use only one of the two health options at a time. The full list, and how to write your own option, is in [`#customizations/readme.txt`](%23customizations/readme.txt).
+> [!NOTE]
+> Use one health style at a time, and enable the three `*-alternate` picker files together. To write your own option, see [`#customizations/readme.txt`](%23customizations/readme.txt).
 
-The old streamer mode is gone, because rayshud removed the files it was built on.
+Streamer mode was removed, because rayshud dropped the files it was built on.
 
 ## Colours
 
@@ -97,49 +111,41 @@ The old streamer mode is gone, because rayshud removed the files it was built on
   <img src=".github/colors.png" alt="mysthud colours: white health, green when overhealed, pink when hurt, white clip with blue reserve ammo, cyan damage numbers" width="100%">
 </p>
 
-The picture shows the HUD's own font and colours. It is not an in-game screenshot.
-
-Every colour is one line in [`resource/scheme/clientscheme_colors.res`](resource/scheme/clientscheme_colors.res), written as `red green blue alpha` from 0 to 255. Change the numbers, save, and restart your game.
+Each colour is one line in [`resource/scheme/clientscheme_colors.res`](resource/scheme/clientscheme_colors.res), written as `red green blue alpha` (0 to 255). Edit, save, restart.
 
 | Name in the file | Used for | Value |
 |---|---|---|
-| `Health Normal` | Health number | `255 255 255 255` |
+| `Health Normal` | Health | `255 255 255 255` |
 | `Health Buff` | Health when overhealed | `48 255 48 255` |
 | `Health Hurt` | Health when low | `255 166 166 255` |
 | `Ammo In Clip` | Ammo in the clip | `255 255 255 255` |
 | `Ammo In Reserve` | Ammo in reserve | `0 191 255 255` |
 | `Damage Numbers` | Damage you deal | `72 255 255 255` |
 
-## What differs from rayshud
+<details>
+<summary><b>For maintainers</b></summary>
 
-- **White theme.** rayshud's cyan is white here, and HUD elements use pure white instead of TF2's dull white.
-- **Options as drop-in files.** You switch them on by moving one file, not by overwriting HUD files.
-- **Boss health bar and match timer gradient** from ToonHUD.
-- **Mann vs. Machine.** The cash box sits above the ammo with the missed money right under it. The balance is bigger, has a shadow and is drawn above other HUD parts. If the game ever leaves you on a black end of game screen, a Done button behind it gets you out (the same fix budhud uses).
-- **Casual and competitive countdown.** The number and its shadow move together.
-- **Scoreboard header and info window** from the older mysthud.
-- **Main menu music.** Rock versions of four TF2 menu themes. Delete the `gamestartup` files in `sound/ui` to get the stock music back.
-
-## For maintainers
-
-rayshud is the upstream of this HUD. To pull its newest version, run this.
+rayshud is the upstream. To pull its newest version:
 
 ```
 tools/update-from-rayshud.sh
 ```
 
-The script merges rayshud, carries its changes into the `*-base.res` files, and rebuilds the options with `tools/customizations.py` (Python 3.10 or newer). It stops before the commit, so the result can be checked in game first. The folders under `resource/ui/#customizations` are rayshud's own copy-over variants. They stay in the repo only as the source for the options.
+It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
+
+The logo and banner are SVGs in `.github`, drawn with Cerbetica, the HUD's own font.
+
+</details>
 
 ## Credits
 
-**HUDs**
+- [rayshud](https://github.com/raysfire/rayshud) by raysfire, maintained by CriticalFlaw, the base HUD
+- [ToonHUD](http://toonhud.com/) for the boss health bar and match timer gradient
+- budhud, flawhud and m0rehud as references for fixes
+- [Friedrich Habetler Music](https://www.youtube.com/channel/UCxNHoPzGagd7YxvWavZj8Ag) for the rock menu themes
+- [Mr. Light](https://www.youtube.com/watch?v=bhZ8JV2C79A) for the main menu background
 
-- [rayshud](https://github.com/raysfire/rayshud) by raysfire, maintained by CriticalFlaw (the original HUD)
-- [ToonHUD](http://toonhud.com/) (boss health bar, match timer gradient)
-- budhud, flawhud and m0rehud (reference for fixes)
-- and a few other HUDs
-
-**Others**
-
-- [Friedrich Habetler Music](https://www.youtube.com/channel/UCxNHoPzGagd7YxvWavZj8Ag) (main menu themes, rock version)
-- [Mr. Light](https://www.youtube.com/watch?v=bhZ8JV2C79A) (main menu background)
+<p align="center">
+  <br>
+  <img src=".github/logo.svg" alt="mysthud logo" width="48">
+</p>
