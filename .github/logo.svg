@@ -6,18 +6,12 @@
       <rect x="124" y="214" width="320" height="104" rx="52"/>
       <circle cx="78" cy="352" r="50"/>
       <path d="M168 230C178 184 202 148 240 122" fill="none" stroke="#000" stroke-width="13" stroke-linecap="round"/>
-      <path d="M227 333h26v21h21v26h-21v21h-26v-21h-21v-26h21z"/>
     </mask>
   </defs>
   <rect width="512" height="512" rx="116" fill="#000"/>
-  <g fill="#fff" color="#fff" transform="translate(241 271) rotate(-8) scale(.88) translate(-242 -269)">
-    <g mask="url(#cut)">
-      <path d="M380 226V214Q400 214 400 192C394 118 352 62 288 62C176 62 70 132 50 262C46 290 48 320 56 350H100C110 300 140 256 190 226Z"/>
-      <circle cx="240" cy="354" r="60"/>
-    </g>
+  <g fill="#fff" transform="translate(256 260) rotate(-8) scale(0.92) translate(-238 -225)">
+    <path mask="url(#cut)" d="M380 226V214Q400 214 400 192C394 118 352 62 288 62C176 62 70 132 50 262C46 290 48 320 56 350H100C110 300 140 256 190 226Z"/>
     <rect x="138" y="228" width="292" height="76" rx="38"/>
     <circle cx="78" cy="352" r="36"/>
-    <path d="M262 408C292 446 340 452 388 444" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
-    <rect x="368" y="420" width="72" height="40" rx="20" transform="rotate(-8 404 440)"/>
   </g>
 </svg>
