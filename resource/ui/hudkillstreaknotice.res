@@ -1,34 +1,5 @@
-"resource/ui/hudkillstreaknotice.res"
-{
-	"Background"
-	{
-		"ControlName"	"EditablePanel"
-		"fieldName"		"Background"
-		"xpos"			"c-250"
-		"ypos"			"110"
-		"zpos"			"0"
-		"wide"			"500"
-		"tall"			"50"
-		"autoResize"	"0"
-		"visible"		"1"
-		"enabled"		"1"
-		"bgcolor_override"		"TransparentBlack"
-		"PaintBackgroundType"	"2"
-	}
-
-	"SplashLabel"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"		"SplashLabel"
-		"xpos"			"c-250"
-		"ypos"			"70"
-		"zpos"			"2"
-		"wide"			"500"
-		"tall"			"50"
-		"autoResize"	"0"
-		"fgcolor"		"TanLight"
-		"font_override"	"ScoreboardSmall"
-		"labelText"		""
-		"textAlignment" "center"
-	}
-}
+// mysthud: this file only chains the pieces together, the layout itself is in
+// hudkillstreaknotice-base.res. Packs and options that are switched on win over it.
+// See #customizations/readme.txt. Written by tools/customizations.py.
+#base "../../#customizations/streamermode/hudkillstreaknotice.res"
+#base "hudkillstreaknotice-base.res"

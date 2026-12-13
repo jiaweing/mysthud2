@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Builds mysthud's drop-in options.  Usage:  python tools/customizations.py
+"""Builds mysthud's drop-in options.  Usage:  python tools/customizations.py [--list]
 
 How the options work
-  resource/ui/X.res        a tiny file that only chains "#base" lines (written by this script)
-  resource/ui/X-base.res   the real layout (rayshud's file plus mysthud's own changes)
+  <dir>/X.res              a tiny file that only chains "#base" lines (written by this script)
+  <dir>/X-base.res         the real layout (rayshud's file plus mysthud's own changes)
   #customizations/*.res    options that are available but switched off
   #customizations/_enabled options that are switched on (move a file in or out to toggle it)
+  #customizations/_<pack>  a pack of files that is off; renamed to <pack> it is on
+
+--list prints every chained file (path without .res), one per line, for update-from-rayshud.sh.
 
 The game merges the "#base" files in order: the first file that sets a key wins, and later
 files only fill in what is still missing.  A "#base" file that does not exist is skipped,
@@ -30,19 +33,69 @@ RAYSHUD = os.path.join(UI, "#customizations")
 OPTIONS = os.path.join(ROOT, "#customizations")
 ENABLED = os.path.join(OPTIONS, "_enabled")
 
-# file in resource/ui -> its options, strongest first
+# file the game reads (path from the HUD folder, without .res) -> its options, strongest first
 WRAPPED = {
-    "classselection": ["center"],
-    "teammenu": ["center"],
-    "hudplayerclass": ["alternate", "left"],
-    "hudplayerhealth": ["broesel", "cross"],
-    "huddamageaccount": ["overhealth"],
-    "scoreboard": ["minimal"],
-    "mainmenuoverride": ["classic"],
-    "mainmenuplaylistentry": ["alternate"],
-    "matchmakingdashboardplaylist": ["alternate"],
-    "matchmakingplaylist": ["alternate"],
+    "resource/ui/classselection": ["center"],
+    "resource/ui/teammenu": ["center"],
+    "resource/ui/hudplayerclass": ["alternate", "left"],
+    "resource/ui/hudplayerhealth": ["broesel", "cross"],
+    "resource/ui/huddamageaccount": ["overhealth"],
+    "resource/ui/scoreboard": ["minimal"],
+    "resource/ui/mainmenuoverride": ["classic"],
+    "resource/ui/mainmenuplaylistentry": ["alternate"],
+    "resource/ui/matchmakingdashboardplaylist": ["alternate"],
+    "resource/ui/matchmakingplaylist": ["alternate"],
 }
+
+# Packs switch many files at once: the folder #customizations/_<pack> is off, renamed to
+# #customizations/<pack> it is on. Each file in it is named after the file it changes and
+# wins over every option. Packs are mysthud's own files, written by hand.
+PACKS = {
+    "streamermode": [
+        "resource/ui/basechat",
+        "resource/ui/dashboardpartymember",
+        "resource/ui/disguisestatuspanel",
+        "resource/ui/freezepanel_basic",
+        "resource/ui/hudarenawinpanel",
+        "resource/ui/hudinspectpanel",
+        "resource/ui/hudkillstreaknotice",
+        "resource/ui/hudmatchstatus",
+        "resource/ui/hudmatchsummary",
+        "resource/ui/hudplayerclass",
+        "resource/ui/hudtournament",
+        "resource/ui/matchmakingtooltip",
+        "resource/ui/mvmscoreboard",
+        "resource/ui/pvprankpanel",
+        "resource/ui/scoreboard",
+        "resource/ui/spectator",
+        "resource/ui/targetid",
+        "resource/ui/votehud",
+        "resource/ui/winpanel",
+        "scripts/hudlayout",
+    ],
+}
+
+
+def name_of(target):
+    return target.rsplit("/", 1)[-1]
+
+
+def targets():
+    """Every chained file, in a stable order."""
+    out = list(WRAPPED)
+    for files in PACKS.values():
+        out += [t for t in files if t not in out]
+    return out
+
+
+def pack_dir(pack):
+    """A pack's folder as it is now: on (<pack>) or off (_<pack>)."""
+    on = os.path.join(OPTIONS, pack)
+    return on if os.path.isdir(on) else os.path.join(OPTIONS, "_" + pack)
+
+
+def base_file(target):
+    return os.path.join(ROOT, *target.split("/")) + "-base.res"
 
 # options that come from rayshud: (file, option) -> (rayshud folder, what it does)
 FROM_RAYSHUD = {
@@ -218,27 +271,31 @@ def option_path(target, option):
     return on if os.path.exists(on) else os.path.join(OPTIONS, name)
 
 
-def build_wrapper(target, options):
+def build_wrapper(target):
+    name = name_of(target)
+    up = "../" * target.count("/")
     lines = [
         "// mysthud: this file only chains the pieces together, the layout itself is in",
-        f"// {target}-base.res. Options moved into #customizations/_enabled win over it.",
+        f"// {name}-base.res. Packs and options that are switched on win over it.",
         "// See #customizations/readme.txt. Written by tools/customizations.py.",
     ]
-    lines += [f'#base "../../#customizations/_enabled/{target}-{o}.res"' for o in options]
-    lines.append(f'#base "{target}-base.res"')
-    write(os.path.join(UI, target + ".res"), "\n".join(lines) + "\n")
+    lines += [f'#base "{up}#customizations/{p}/{name}.res"' for p, files in PACKS.items() if target in files]
+    lines += [f'#base "{up}#customizations/_enabled/{name}-{o}.res"' for o in WRAPPED.get(target, [])]
+    lines.append(f'#base "{name}-base.res"')
+    write(os.path.join(ROOT, *target.split("/")) + ".res", "\n".join(lines) + "\n")
 
 
 def build_option(target, option, problems):
-    folder, about = FROM_RAYSHUD[(target, option)]
-    base = load(os.path.join(UI, target + "-base.res"))
-    want = load(os.path.join(RAYSHUD, folder, target + ".res"))
+    name = name_of(target)
+    folder, about = FROM_RAYSHUD[(name, option)]
+    base = load(base_file(target))
+    want = load(os.path.join(RAYSHUD, folder, name + ".res"))
     notes = []
     over = delta(base, want, "", notes)
     # weaker options of the same file must not leak into this one
     for other in WRAPPED[target]:
-        if other != option and (target, other) not in FROM_RAYSHUD:
-            p = option_path(target, other)
+        if other != option and (name, other) not in FROM_RAYSHUD:
+            p = option_path(name, other)
             if os.path.exists(p) and os.path.getsize(p):
                 cover(over, load(p), want)
     root = N(want.key, None, None, over)
@@ -246,35 +303,45 @@ def build_option(target, option, problems):
     wanted = flat(want)
     wrong = sorted(k for k in wanted if merged.get(k) != wanted[k])
     if wrong:
-        problems.append(f"{target}-{option}: {len(wrong)} keys do not match rayshud's file, e.g. {wrong[:3]}")
+        problems.append(f"{name}-{option}: {len(wrong)} keys do not match rayshud's file, e.g. {wrong[:3]}")
     head = [
         f"// mysthud option: {about}",
         f'// Built by tools/customizations.py from rayshud\'s "{folder}" variant, as the keys that',
-        f"// differ from {target}-base.res. Do not edit by hand: it is rebuilt on every update.",
+        f"// differ from {name}-base.res. Do not edit by hand: it is rebuilt on every update.",
         "// To switch it on, move this file into #customizations/_enabled (and back out to switch it off).",
     ]
-    out = option_path(target, option)
+    out = option_path(name, option)
     write(out, "\n".join(head) + f'\n"{root.key}"\n{{\n' + "\n".join(dump(over)) + "\n}\n")
     state = "ON " if os.path.dirname(out) == ENABLED else "off"
-    print(f"  [{state}] {target}-{option}.res  {len(flat(root))} keys" + (f"  ({len(notes)} notes)" if notes else ""))
+    print(f"  [{state}] {name}-{option}.res  {len(flat(root))} keys" + (f"  ({len(notes)} notes)" if notes else ""))
     for n in notes[:6]:
         print("         " + n)
 
 
 def main():
+    if "--list" in sys.argv[1:]:
+        print("\n".join(targets()))
+        return 0
     problems = []
-    for target, options in WRAPPED.items():
-        if not os.path.exists(os.path.join(UI, target + "-base.res")):
+    for target in targets():
+        name = name_of(target)
+        if not os.path.exists(base_file(target)):
             problems.append(f"{target}-base.res is missing")
             continue
-        build_wrapper(target, options)
-        for option in options:
-            if (target, option) in FROM_RAYSHUD:
+        build_wrapper(target)
+        for option in WRAPPED.get(target, []):
+            if (name, option) in FROM_RAYSHUD:
                 build_option(target, option, problems)
             else:
-                p = option_path(target, option)
+                p = option_path(name, option)
                 state = "ON " if os.path.dirname(p) == ENABLED and os.path.exists(p) else "off"
-                print(f"  [{state}] {target}-{option}.res  (mysthud's own, kept as is)" + ("" if os.path.exists(p) else "  MISSING"))
+                print(f"  [{state}] {name}-{option}.res  (mysthud's own, kept as is)" + ("" if os.path.exists(p) else "  MISSING"))
+    for pack, files in PACKS.items():
+        where = pack_dir(pack)
+        state = "ON " if os.path.basename(where) == pack else "off"
+        missing = [t for t in files if not os.path.exists(os.path.join(where, name_of(t) + ".res"))]
+        print(f"  [{state}] pack {pack}: {len(files) - len(missing)} files")
+        problems += [f"pack {pack}: {name_of(t)}.res is missing" for t in missing]
     for p in problems:
         print("PROBLEM: " + p)
     return 1 if problems else 0

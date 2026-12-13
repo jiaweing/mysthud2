@@ -30,6 +30,16 @@ matchmakingplaylist-alternate.res
 
 Do not enable hudplayerhealth-cross.res and hudplayerhealth-broesel.res together.
 
+Streamer mode
+-------------
+Hides player names, avatars and chat, so you can stream or record without showing who is
+in the match: crosshair names, disguise name, killer name, kill feed names, scoreboard,
+spectator, voice chat, vote caller, win panels, match summary, party and rank panels.
+
+To switch it ON : rename the folder "_streamermode" to "streamermode".
+To switch it OFF: rename it back to "_streamermode".
+Then restart the game. Streamer mode wins over every other option.
+
 How it works
 ------------
 Each file that has options is split in two inside resource/ui:
@@ -37,7 +47,8 @@ Each file that has options is split in two inside resource/ui:
   hudplayerclass.res        only a list of "#base" lines
   hudplayerclass-base.res   the real layout
 
-The list names the option files in "_enabled" first and the real layout last. The game takes
+The list names the streamer mode file first, then the option files in "_enabled", and
+the real layout last. The game takes
 every setting from the first file that has it, and skips files that are not there. So an
 option file only needs the few settings it changes.
 
@@ -47,3 +58,6 @@ resource/ui file.
 
 The option files in this folder are written by tools/customizations.py from rayshud's own
 variants (resource/ui/#customizations). Do not edit those by hand: run the script again.
+After any change, run tools/check.py: it finds missing files, wrong upper or lower case in
+file names (which only breaks on Linux and Steam Deck) and option settings that point at a
+control the layout does not have.

@@ -28,6 +28,7 @@ mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://git
 
 - **White theme.** rayshud's cyan becomes white, and HUD elements use pure white instead of TF2's dull white.
 - **Drop-in options.** Switch an option on by moving one file. HUD files are never overwritten, so updates keep your setup.
+- **Streamer mode.** Hides names, avatars and chat. Turn it on by renaming one folder.
 - **Boss health and match timer.** Boss health bar and match timer gradient from ToonHUD.
 - **Mann vs. Machine.** Cash box above the ammo with missed money under it, and a bigger, shadowed balance drawn above other HUD parts. A Done button behind the end of game screen gets you out of a black screen (the fix budhud uses).
 - **Countdown.** The casual and competitive countdown number and its shadow move together.
@@ -103,7 +104,9 @@ Options live in `#customizations`. Move a file into `#customizations/_enabled` t
 > [!NOTE]
 > Use one health style at a time, and enable the three `*-alternate` picker files together. To write your own option, see [`#customizations/readme.txt`](%23customizations/readme.txt).
 
-Streamer mode was removed, because rayshud dropped the files it was built on.
+### Streamer mode
+
+Hides player names, avatars and chat so you can stream or record without showing who is in the match. Rename the folder `#customizations/_streamermode` to `streamermode` to turn it on, rename it back to turn it off. It wins over every other option.
 
 ## Colours
 
@@ -131,7 +134,7 @@ rayshud is the upstream. To pull its newest version:
 tools/update-from-rayshud.sh
 ```
 
-It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
+It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. Then `tools/check.py` checks every file the way the game reads it: missing files, wrong upper or lower case in a file name (that only breaks on Linux and Steam Deck), and options that change a control the layout does not have. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
 
 The logo and banner are SVGs in `.github`, drawn with Cerbetica, the HUD's own font.
 

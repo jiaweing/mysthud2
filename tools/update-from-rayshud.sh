@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
 # Pulls the newest rayshud into mysthud.   Usage:  tools/update-from-rayshud.sh [remote] [branch]
 #
-# mysthud keeps a few of rayshud's files under another name (resource/ui/X-base.res, with a
-# small "#base" chain file at resource/ui/X.res, see #customizations/readme.txt). Git cannot
-# follow that on its own, so this script merges rayshud's changes to X.res into X-base.res,
-# keeps the chain file, and then rebuilds the drop-in options.
+# mysthud keeps some of rayshud's files under another name (X-base.res, with a small "#base"
+# chain file at X.res, see #customizations/readme.txt). Git cannot follow that on its own, so
+# this script merges rayshud's changes to X.res into X-base.res, keeps the chain file, and then
+# rebuilds the drop-in options. The list of chained files comes from tools/customizations.py.
 # It stops before the commit, so the result can be looked at first.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
 remote="${1:-upstream}"
 branch="${2:-master}"
-wrapped="classselection teammenu hudplayerclass hudplayerhealth huddamageaccount scoreboard
-mainmenuoverride mainmenuplaylistentry matchmakingdashboardplaylist matchmakingplaylist"
+if command -v python3 >/dev/null 2>&1; then py=python3; else py=python; fi
+chained="$("$py" tools/customizations.py --list)"
 
 if ! git remote get-url "$remote" >/dev/null 2>&1; then
 	git remote add "$remote" https://github.com/raysfire/rayshud.git
@@ -35,9 +35,9 @@ git merge --no-commit --no-ff "$theirs" || true
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 todo=""
-for name in $wrapped; do
-	file="resource/ui/$name.res"
-	base="resource/ui/$name-base.res"
+for t in $chained; do
+	file="$t.res"
+	base="$t-base.res"
 	if ! git cat-file -e "$theirs:$file" 2>/dev/null; then
 		echo "NOTE: rayshud no longer has $file, check $base by hand."
 		todo="$todo $base"
@@ -61,10 +61,10 @@ done
 # mysthud has its own README.md, rayshud's lives in .github and would hide it on GitHub
 git rm -q --ignore-unmatch .github/README.md 2>/dev/null || true
 
-if command -v python3 >/dev/null 2>&1; then py=python3; else py=python; fi
 if [ -z "$todo" ]; then
 	"$py" tools/customizations.py
-	git add "#customizations" resource/ui
+	"$py" tools/check.py || echo "Fix the problems above before the commit."
+	git add "#customizations" resource/ui scripts
 else
 	echo "After fixing the files above, run: $py tools/customizations.py"
 fi
