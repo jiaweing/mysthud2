@@ -136,7 +136,7 @@ tools/update-from-rayshud.sh
 
 It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. Then `tools/check.py` checks every file the way the game reads it: missing files, wrong upper or lower case in a file name (that only breaks on Linux and Steam Deck), and options that change a control the layout does not have. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
 
-The logo and banner are SVGs in `.github`, drawn with Cerbetica, the HUD's own font.
+The logo and banner are SVGs in `.github`. The logo is Myst's Santa hat and headset, with the health cross on the ear cup. The banner wordmark is set in Cerbetica, the HUD's own font.
 
 </details>
 

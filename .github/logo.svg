@@ -1,24 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>mysthud</title>
   <defs>
-    <linearGradient id="m-tile" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#20262f"/>
-      <stop offset="1" stop-color="#0b0e12"/>
-    </linearGradient>
-    <radialGradient id="m-glow" cx=".5" cy=".42" r=".55">
-      <stop offset="0" stop-color="#fff" stop-opacity=".13"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </radialGradient>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <rect x="124" y="214" width="320" height="104" rx="52"/>
+      <circle cx="78" cy="352" r="50"/>
+      <path d="M168 230C178 184 202 148 240 122" fill="none" stroke="#000" stroke-width="13" stroke-linecap="round"/>
+      <path d="M227 333h26v21h21v26h-21v21h-26v-21h-21v-26h21z"/>
+    </mask>
   </defs>
-  <g transform="translate(0 0) scale(1.0)">
-    <rect width="512" height="512" rx="116" fill="url(#m-tile)"/>
-    <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="3"/>
-    <rect width="512" height="512" rx="116" fill="url(#m-glow)"/>
-    <g transform="translate(0 -43)" fill="none" stroke-width="46">
-      <path d="M150 362V250a53 53 0 0 1 106 0V362M256 250a53 53 0 0 1 106 0V362" stroke="#000" stroke-opacity=".55" transform="translate(7 7)"/>
-      <path d="M150 362V250a53 53 0 0 1 106 0V362M256 250a53 53 0 0 1 106 0V362" stroke="#fff"/>
+  <rect width="512" height="512" rx="116" fill="#000"/>
+  <g fill="#fff" color="#fff" transform="translate(241 271) rotate(-8) scale(.88) translate(-242 -269)">
+    <g mask="url(#cut)">
+      <path d="M380 226V214Q400 214 400 192C394 118 352 62 288 62C176 62 70 132 50 262C46 290 48 320 56 350H100C110 300 140 256 190 226Z"/>
+      <circle cx="240" cy="354" r="60"/>
     </g>
-    <rect x="127" y="360" width="119" height="16" rx="8" fill="#5885A2"/>
-    <rect x="266" y="360" width="119" height="16" rx="8" fill="#B8383B"/>
+    <rect x="138" y="228" width="292" height="76" rx="38"/>
+    <circle cx="78" cy="352" r="36"/>
+    <path d="M262 408C292 446 340 452 388 444" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+    <rect x="368" y="420" width="72" height="40" rx="20" transform="rotate(-8 404 440)"/>
   </g>
 </svg>
