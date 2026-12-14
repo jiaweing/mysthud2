@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/titantf/mysthud2/compare/v1.0.0...v1.0.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* show the MvM boss health bar under the wave bar ([f231a86](https://github.com/titantf/mysthud2/commit/f231a8635168984f9377e79b5b81dd9313bd00ed))
+
 ## 1.0.0 (2026-12-14)
 
 
