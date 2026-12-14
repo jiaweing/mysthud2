@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/titantf/mysthud2/compare/v1.0.1...v1.0.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* add drop shadows to the MvM credits, missed and other in-wave text ([e25414d](https://github.com/titantf/mysthud2/commit/e25414daec353e5fb34ab051180e85c3f331bafb))
+
 ## [1.0.1](https://github.com/titantf/mysthud2/compare/v1.0.0...v1.0.1) (2026-12-14)
 
 
