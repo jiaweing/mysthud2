@@ -30,8 +30,8 @@
 	{
 		"ControlName"		"CMvMBossStatusPanel"
 		"fieldName"			"BossStatusPanel"
-		"xpos"				"r110"
-		"ypos"				"r150"
+		"xpos"				"c-79"
+		"ypos"				"67"
 		"zpos"				"0"
 		"wide"				"200"
 		"tall"				"100"
