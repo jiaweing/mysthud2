@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiaweing/mysthud2/archive/master.zip"><img src="https://img.shields.io/badge/Download-mysthud-ffffff?style=for-the-badge&labelColor=161a20&color=f5f7fa" alt="Download mysthud"></a>
+  <a href="https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-ffffff?style=for-the-badge&labelColor=161a20&color=f5f7fa" alt="Download mysthud"></a>
 </p>
 
 <p align="center">
   <a href="https://www.teamfortress.com/"><img src="https://img.shields.io/badge/Team%20Fortress%202-HUD-b8383b?style=flat-square" alt="Team Fortress 2 HUD"></a>
   <a href="https://github.com/raysfire/rayshud"><img src="https://img.shields.io/badge/based%20on-rayshud-5885a2?style=flat-square" alt="Based on rayshud"></a>
-  <a href="https://github.com/jiaweing/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/jiaweing/mysthud2?style=flat-square&label=updated&color=2b3139" alt="Last update"></a>
+  <a href="https://github.com/jiaweing/mysthud2/releases/latest"><img src="https://img.shields.io/github/v/release/jiaweing/mysthud2?style=flat-square&label=version&color=2b3139" alt="Latest version"></a>
+  <a href="https://github.com/jiaweing/mysthud2/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/jiaweing/mysthud2/ci.yml?branch=master&style=flat-square&label=checks&color=2b3139" alt="Checks"></a>
 </p>
 
 <p align="center">
@@ -37,8 +38,8 @@ mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://git
 
 ## Install
 
-1. [Download the HUD](https://github.com/jiaweing/mysthud2/archive/master.zip) (`mysthud2-master.zip`).
-2. Extract it into your TF2 `custom` folder.
+1. Download [`mysthud.zip`](https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/jiaweing/mysthud2/releases/latest).
+2. Make a folder named `mysthud` in your TF2 `custom` folder and extract the zip into it.
 
    | System | Folder |
    |---|---|
@@ -50,20 +51,23 @@ mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://git
 > [!IMPORTANT]
 > TF2 loads one HUD at a time. Remove any other HUD from `custom` first.
 
+The version you have is in the bottom right corner of the main menu and in `version.txt`. Each [release](https://github.com/jiaweing/mysthud2/releases) lists what changed and the SHA256 of its zip.
+
 <details>
 <summary><b>Folder layout</b></summary>
 
 ```
 tf
 └── custom
-    └── mysthud2-master
+    └── mysthud
         ├── #customizations
         ├── cfg
         ├── materials
         ├── resource
         ├── scripts
         ├── sound
-        └── info.vdf
+        ├── info.vdf
+        └── version.txt
 ```
 
 </details>
@@ -72,7 +76,7 @@ tf
 <summary><b>Update</b></summary>
 
 1. Copy your `#customizations/_enabled` folder somewhere safe.
-2. Delete the HUD folder from `tf/custom` and install the new download.
+2. Delete the `mysthud` folder from `tf/custom` and install the latest release.
 3. Put your `_enabled` folder back and restart your game.
 
 </details>
@@ -80,7 +84,7 @@ tf
 <details>
 <summary><b>Uninstall</b></summary>
 
-Delete the HUD folder from `tf/custom` and restart your game.
+Delete the `mysthud` folder from `tf/custom` and restart your game.
 
 </details>
 
@@ -134,7 +138,9 @@ rayshud is the upstream. To pull its newest version:
 tools/update-from-rayshud.sh
 ```
 
-It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. Then `tools/check.py` checks every file the way the game reads it: missing files, wrong upper or lower case in a file name (that only breaks on Linux and Steam Deck), and options that change a control the layout does not have. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
+It merges rayshud, carries its changes into the `*-base.res` files and rebuilds the options with `tools/customizations.py` (Python 3.10+). It stops before the commit, so the result can be checked in game first. Then `tools/check.py` checks every file the way the game reads it: missing files, wrong upper or lower case in a file name (that only breaks on Linux and Steam Deck), options that change a control the layout does not have, fonts, file layout and the version number. The folders under `resource/ui/#customizations` are rayshud's own variants, kept only as the source for the options.
+
+Releases come from the commit messages on `master`. Every push runs `tools/check.py` and builds the zip with `tools/build.py`. A commit named `fix: ...` raises the last number of the version, `feat: ...` the middle one, `feat!: ...` the first. [release-please](https://github.com/googleapis/release-please) keeps a pull request open with the next version and its changelog. Merging it tags `vX.Y.Z` and publishes the release with `mysthud.zip` and its SHA256. Screenshots in `.github/screenshots` are added to the release notes.
 
 The logo and banner are SVGs in `.github`. The logo is Myst's Santa hat. The banner wordmark is set in Cerbetica, the HUD's own font.
 
