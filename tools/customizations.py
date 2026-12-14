@@ -7,6 +7,7 @@ How the options work
   #customizations/*.res    options that are available but switched off
   #customizations/_enabled options that are switched on (move a file in or out to toggle it)
   #customizations/_<pack>  a pack of files that is off; renamed to <pack> it is on
+  <dir>/X-<piece>.res      a small piece of mysthud's own that is always on (the version label)
 
 --list prints every chained file (path without .res), one per line, for update-from-rayshud.sh.
 
@@ -76,8 +77,19 @@ PACKS = {
 }
 
 
+# mysthud's own pieces that are always on and win over packs and options. Written by hand,
+# next to the file they change: <file>-<piece>.res.
+ALWAYS = {
+    "resource/ui/mainmenuoverride": ["version"],
+}
+
+
 def name_of(target):
     return target.rsplit("/", 1)[-1]
+
+
+def always_path(target, piece):
+    return os.path.join(ROOT, *target.split("/")) + f"-{piece}.res"
 
 
 def targets():
@@ -279,6 +291,7 @@ def build_wrapper(target):
         f"// {name}-base.res. Packs and options that are switched on win over it.",
         "// See #customizations/readme.txt. Written by tools/customizations.py.",
     ]
+    lines += [f'#base "{name}-{piece}.res"' for piece in ALWAYS.get(target, [])]
     lines += [f'#base "{up}#customizations/{p}/{name}.res"' for p, files in PACKS.items() if target in files]
     lines += [f'#base "{up}#customizations/_enabled/{name}-{o}.res"' for o in WRAPPED.get(target, [])]
     lines.append(f'#base "{name}-base.res"')
@@ -336,6 +349,8 @@ def main():
                 p = option_path(name, option)
                 state = "ON " if os.path.dirname(p) == ENABLED and os.path.exists(p) else "off"
                 print(f"  [{state}] {name}-{option}.res  (mysthud's own, kept as is)" + ("" if os.path.exists(p) else "  MISSING"))
+    for target, pieces in ALWAYS.items():
+        problems += [f"{target}-{piece}.res is missing" for piece in pieces if not os.path.exists(always_path(target, piece))]
     for pack, files in PACKS.items():
         where = pack_dir(pack)
         state = "ON " if os.path.basename(where) == pack else "off"
