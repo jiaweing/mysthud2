@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiaweing/mysthud2/master/.github/banner.svg" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
+  <img src="https://raw.githubusercontent.com/titantf/mysthud2/master/.github/banner.svg" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
 </p>
 
 <p align="center">
   <a href="https://www.teamfortress.com/"><img src="https://img.shields.io/badge/Team%20Fortress%202-HUD-b8383b?style=flat-square" alt="Team Fortress 2 HUD"></a>
   <a href="https://github.com/raysfire/rayshud"><img src="https://img.shields.io/badge/based%20on-rayshud-5885a2?style=flat-square" alt="Based on rayshud"></a>
-  <a href="https://github.com/jiaweing/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/jiaweing/mysthud2?style=flat-square&label=updated" alt="Last update"></a>
+  <a href="https://github.com/titantf/mysthud2/commits/master"><img src="https://img.shields.io/github/last-commit/titantf/mysthud2?style=flat-square&label=updated" alt="Last update"></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-2ea44f?style=for-the-badge" alt="Download mysthud"></a>
+  <a href="https://github.com/titantf/mysthud2/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-2ea44f?style=for-the-badge" alt="Download mysthud"></a>
 </p>
 
 mysthud is a HUD for Team Fortress 2. It is myst's edit of [rayshud](https://github.com/raysfire/rayshud): the same layout, with a white theme instead of cyan, clean white HUD elements, and a few parts I liked better from other HUDs.
@@ -26,7 +26,7 @@ I like rayshud, so most of it is left alone. I only changed the parts that looke
 
 ## Install
 
-1. Download [`mysthud.zip`](https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/jiaweing/mysthud2/releases/latest).
+1. Download [`mysthud.zip`](https://github.com/titantf/mysthud2/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/titantf/mysthud2/releases/latest).
 2. Open your TF2 `custom` folder.
 
    | System | Folder |
@@ -85,17 +85,17 @@ Options are small files in the `#customizations` folder. Move a file into `#cust
 | `scoreboard-minimal` | Smaller scoreboard, good for 6v6 or Prolander | off |
 | `mainmenuoverride-classic` | rayshud's classic main menu | off |
 
-Use only one of the two health options at a time. The same list is in [`#customizations/readme.txt`](https://github.com/jiaweing/mysthud2/blob/master/%23customizations/readme.txt).
+Use only one of the two health options at a time. The same list is in [`#customizations/readme.txt`](https://github.com/titantf/mysthud2/blob/master/%23customizations/readme.txt).
 
 ## Colours
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiaweing/mysthud2/master/.github/colors.png" alt="mysthud colours: white health, green when overhealed, pink when hurt, white clip with blue reserve ammo, cyan damage numbers" width="100%">
+  <img src="https://raw.githubusercontent.com/titantf/mysthud2/master/.github/colors.png" alt="mysthud colours: white health, green when overhealed, pink when hurt, white clip with blue reserve ammo, cyan damage numbers" width="100%">
 </p>
 
 The picture shows the HUD's own font and colours. It is not an in-game screenshot.
 
-Every colour is one line in [`resource/scheme/clientscheme_colors.res`](https://github.com/jiaweing/mysthud2/blob/master/resource/scheme/clientscheme_colors.res), written as `red green blue alpha` from 0 to 255. Change the numbers, save, and restart your game.
+Every colour is one line in [`resource/scheme/clientscheme_colors.res`](https://github.com/titantf/mysthud2/blob/master/resource/scheme/clientscheme_colors.res), written as `red green blue alpha` from 0 to 255. Change the numbers, save, and restart your game.
 
 | Name in the file | Used for | Value |
 |---|---|---|
