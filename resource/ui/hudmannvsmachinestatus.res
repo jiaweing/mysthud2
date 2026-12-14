@@ -9,6 +9,7 @@
 		"zpos"				"0"
 		"wide"				"f0"
 		"tall"				"67"
+		"width_spacer"		"0"
 		"visible"			"1"
 		"enabled"			"1"
 	}

@@ -430,7 +430,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		"fillcolor"		"250 234 201 255"
+		"fillcolor"		"255 255 255 255"
 		"PaintBackgroundType"	"0"
 	}
 

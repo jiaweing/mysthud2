@@ -95,8 +95,8 @@ Scheme
 		"RedSolid"								"205 50 50 255"
 		"Blue"									"70 130 180 150"
 		"BlueSolid"								"70 130 180 255"
-		"Yellow"								"251 235 202 255"
-		"TransparentYellow"						"251 235 202 140"
+		"Yellow"								"255 255 255 255"
+		"TransparentYellow"						"255 255 255 140"
 		"BrightYellow"							"251 235 0 255"
 		"GreenSolid"							"76 107 34 255"
 
@@ -113,7 +113,7 @@ Scheme
 		"HUDRedTeamSolid"						"180 92 77 255"
 		"HUDDeathWarning"						"255 0 0 255"
 		"HudWhite"								"199 207 255 225"
-		"HudOffWhite"							"200 187 161 255"
+		"HudOffWhite"							"255 255 255 255"
 		"HudBlack"								"16 16 16 230"
 		"ProgressBarBlue"						"91 122 142 255"
 		"CreditsGreen"							"125 225 30 255"
@@ -133,7 +133,7 @@ Scheme
 		"HudProgressBarActiveLow"				"240 30 30 255"
 		"HudProgressBarInActiveLow"				"240 30 30 99"
 
-		"HudTimerProgressActive"				"251 235 202 255"
+		"HudTimerProgressActive"				"255 255 255 255"
 		"HudTimerProgressInActive"				"52 48 45 255"
 		"HudTimerProgressWarning"				"240 30 30 255"
 
@@ -150,18 +150,18 @@ Scheme
 		// Building HUD Specific
 		"LowHealthRed"							"255 0 0 255"
 		"ProgressOffWhite"						"199 207 255 225"
-		"ProgressBackground"					"250 234 201 51"
+		"ProgressBackground"					"255 255 255 51"
 		"HealthBgGrey"							"199 207 255 225"
 
 		"LabelDark"								"48 43 42 255"
 		"LabelTransparent"						"109 96 80 180"
 
-		"BuildMenuActive"						"248 231 198 255"
+		"BuildMenuActive"						"255 255 255 255"
 
 		"DisguiseMenuIconRed"					"192 56 63 255"
 		"DisguiseMenuIconBlue"					"92 128 166 255"
 
-		"ProgressOffWhiteTransparent"			"251 235 202 128"
+		"ProgressOffWhiteTransparent"			"255 255 255 128"
  		"MatchmakingDialogTitleColor"			"200 184 151 255"
  		"MatchmakingMenuItemBackground"			"46 43 42 255"
  		"MatchmakingMenuItemBackgroundActive"	"150 71 0 255"

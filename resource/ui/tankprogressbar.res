@@ -29,6 +29,7 @@
 		"scaleImage"			"1"
 	}
 
+	// Plain white fill. "white" is the game's own solid white image.
 	"ProgressBar"
 	{
 		"ControlName"			"ScalableImagePanel"
@@ -40,10 +41,10 @@
 		"tall"					"8"
 		"visible"				"1"
 		"enabled"				"1"
-		"image"					"../HUD/tournament_panel_tan"
+		"image"					"white"
 
-		"src_corner_height"		"22"
-		"src_corner_width"		"22"
+		"src_corner_height"		"0"
+		"src_corner_width"		"0"
 		"draw_corner_width"		"0"
 		"draw_corner_height"	"0"
 	}
@@ -60,15 +61,15 @@
 		"tall"					"8"
 		"visible"				"0"
 		"enabled"				"0"
-		"image"					"../HUD/tournament_panel_tan"
+		"image"					"white"
 
-		"src_corner_height"		"22"
-		"src_corner_width"		"22"
+		"src_corner_height"		"0"
+		"src_corner_width"		"0"
 		"draw_corner_width"		"0"
 		"draw_corner_height"	"0"
 	}
 
-	// Plain dark strip behind the bar, shows how much health is gone.
+	// Plain dark strip behind the bar, shows how much is gone.
 	"ProgressBarBG2"
 	{
 		"ControlName"			"ImagePanel"

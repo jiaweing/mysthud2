@@ -755,12 +755,12 @@
 			"unicode"			"0"
 
 			"fgcolor_override"	"TanLight"
-			"bgcolor_override"	"251 235 202 0"
+			"bgcolor_override"	"255 255 255 0"
 			"disabledFgColor_override" "117 107 94 0"
-			"disabledBgColor_override" "251 235 202 0"
+			"disabledBgColor_override" "255 255 255 0"
 			"selectionColor_override" "Transparent"
 			"selectionTextColor_override" "TanLight"
-			"defaultSelectionBG2Color_override" "251 235 202 255"
+			"defaultSelectionBG2Color_override" "255 255 255 255"
 		}
 
 		"KickAllBotsButton"

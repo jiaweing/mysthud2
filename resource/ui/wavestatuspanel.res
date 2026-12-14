@@ -101,6 +101,7 @@
 		}
 	}
 
+	// Plain white fill. "white" is the game's own solid white image.
 	"ProgressBar"
 	{
 		"ControlName"			"ScalableImagePanel"
@@ -112,30 +113,48 @@
 		"tall"					"8"
 		"visible"				"1"
 		"enabled"				"1"
-		"image"					"../HUD/tournament_panel_tan"
+		"image"					"white"
 
-		"src_corner_height"		"15"
-		"src_corner_width"		"15"
-		"draw_corner_width"		"5"
-		"draw_corner_height" 	"5"
+		"src_corner_height"		"0"
+		"src_corner_width"		"0"
+		"draw_corner_width"		"0"
+		"draw_corner_height"	"0"
 	}
 
+	// The game resizes this panel with the bar, so it stays in the file, hidden.
 	"ProgressBarBG"
 	{
 		"ControlName"			"ScalableImagePanel"
 		"fieldName"				"ProgressBarBG"
-		"xpos"					"c-48"
-		"ypos"					"5"
-		"zpos"					"0"
-		"wide"					"150"
-		"tall"					"15"
+		"xpos"					"c-44"
+		"ypos"					"8"
+		"zpos"					"1"
+		"wide"					"142"
+		"tall"					"8"
+		"visible"				"0"
+		"enabled"				"0"
+		"image"					"white"
+
+		"src_corner_height"		"0"
+		"src_corner_width"		"0"
+		"draw_corner_width"		"0"
+		"draw_corner_height"	"0"
+	}
+
+	// Plain dark strip behind the bar, shows how much is gone.
+	"ProgressBarBG2"
+	{
+		"ControlName"			"ImagePanel"
+		"fieldName"				"ProgressBarBG2"
+		"xpos"					"c-44"
+		"ypos"					"8"
+		"zpos"					"2"
+		"wide"					"142"
+		"tall"					"8"
+		"autoResize"			"0"
+		"pinCorner"				"0"
 		"visible"				"1"
 		"enabled"				"1"
-		"image"					"../HUD/tournament_panel_black"
-
-		"src_corner_height"		"22"
-		"src_corner_width"		"22"
-		"draw_corner_width"		"5"
-		"draw_corner_height" 	"5"
+		"fillcolor"				"0 0 0 200"
 	}
 }

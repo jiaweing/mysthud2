@@ -818,7 +818,7 @@
 		"proportionaltoparent"	"1"
 		"paintbackground"			"1"
 
-		"defaultFgColor_override" "235 226 202 255"
+		"defaultFgColor_override" "255 255 255 255"
 		"armedFgColor_override" "LightRed"
 		"depressedFgColor_override" "200 100 80 255"
 	}
@@ -910,7 +910,7 @@
 				"proportionaltoparent"	"1"
 				"paintbackground"			"0"
 
-				"defaultFgColor_override" "235 226 202 255"
+				"defaultFgColor_override" "255 255 255 255"
 				"armedFgColor_override" "LightRed"
 				"depressedFgColor_override" "200 100 80 255"
 			}
@@ -1228,7 +1228,7 @@
 			"armedFgColor_override" "200 80 60 255"
 			"depressedFgColor_override" "46 43 42 255"
 
-			"image_drawcolor"	"235 226 202 255"
+			"image_drawcolor"	"255 255 255 255"
 			"image_armedcolor"	"255 255 255 255"
 			"SubImage"
 			{
@@ -1386,7 +1386,7 @@
 			"armedFgColor_override" "200 80 60 255"
 			"depressedFgColor_override" "46 43 42 255"
 
-			"image_drawcolor"	"235 226 202 255"
+			"image_drawcolor"	"255 255 255 255"
 			"image_armedcolor"	"255 255 255 255"
 			"SubImage"
 			{
@@ -1583,7 +1583,7 @@
 			"armedFgColor_override" "200 80 60 255"
 			"depressedFgColor_override" "46 43 42 255"
 
-			"image_drawcolor"	"235 226 202 255"
+			"image_drawcolor"	"255 255 255 255"
 			"image_armedcolor"	"255 255 255 255"
 			"SubImage"
 			{
@@ -1741,7 +1741,7 @@
 			"armedFgColor_override" "200 80 60 255"
 			"depressedFgColor_override" "46 43 42 255"
 
-			"image_drawcolor"	"235 226 202 255"
+			"image_drawcolor"	"255 255 255 255"
 			"image_armedcolor"	"255 255 255 255"
 			"SubImage"
 			{
