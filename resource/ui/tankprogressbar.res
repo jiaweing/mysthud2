@@ -40,7 +40,7 @@
 		"tall"					"8"
 		"visible"				"1"
 		"enabled"				"1"
-		"image"					"../HUD/tournament_panel_blu"
+		"image"					"../HUD/tournament_panel_tan"
 
 		"src_corner_height"		"22"
 		"src_corner_width"		"22"
@@ -48,22 +48,40 @@
 		"draw_corner_height"	"0"
 	}
 
+	// The game resizes this panel with the bar, so it stays in the file, hidden.
 	"ProgressBarBG"
 	{
 		"ControlName"			"ScalableImagePanel"
 		"fieldName"				"ProgressBarBG"
-		"xpos"					"26"
-		"ypos"					"2"
+		"xpos"					"30"
+		"ypos"					"5"
 		"zpos"					"1"
-		"wide"					"150"
-		"tall"					"15"
-		"visible"				"1"
-		"enabled"				"1"
-		"image"					"../HUD/tournament_panel_black"
+		"wide"					"142"
+		"tall"					"8"
+		"visible"				"0"
+		"enabled"				"0"
+		"image"					"../HUD/tournament_panel_tan"
 
 		"src_corner_height"		"22"
 		"src_corner_width"		"22"
-		"draw_corner_width"		"5"
-		"draw_corner_height"	"5"
+		"draw_corner_width"		"0"
+		"draw_corner_height"	"0"
+	}
+
+	// Plain dark strip behind the bar, shows how much health is gone.
+	"ProgressBarBG2"
+	{
+		"ControlName"			"ImagePanel"
+		"fieldName"				"ProgressBarBG2"
+		"xpos"					"30"
+		"ypos"					"5"
+		"zpos"					"2"
+		"wide"					"142"
+		"tall"					"8"
+		"autoResize"			"0"
+		"pinCorner"				"0"
+		"visible"				"1"
+		"enabled"				"1"
+		"fillcolor"				"0 0 0 200"
 	}
 }
