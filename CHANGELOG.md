@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/titantf/mysthud2/compare/v1.0.2...v1.0.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* pure white instead of off-white on the MvM bars and leftover text ([f47df9a](https://github.com/titantf/mysthud2/commit/f47df9aa822d529dbc583eb99449c3b89b871cdf))
+* restore the plain rayshud look for the MvM boss bar ([512e4ea](https://github.com/titantf/mysthud2/commit/512e4eae2b04b958e2f5ad33ba2d85f4e97e0db0))
+
 ## [1.0.2](https://github.com/titantf/mysthud2/compare/v1.0.1...v1.0.2) (2026-12-14)
 
 
