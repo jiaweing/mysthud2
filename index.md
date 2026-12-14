@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiaweing/mysthud2/master/.github/banner.png" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
+  <img src="https://raw.githubusercontent.com/jiaweing/mysthud2/master/.github/banner.svg" alt="mysthud, a clean white rayshud edit for Team Fortress 2" width="100%">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiaweing/mysthud2/archive/master.zip"><img src="https://img.shields.io/badge/Download-mysthud-2ea44f?style=for-the-badge" alt="Download mysthud"></a>
+  <a href="https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-2ea44f?style=for-the-badge" alt="Download mysthud"></a>
 </p>
 
 mysthud is a HUD for Team Fortress 2. It is myst's edit of [rayshud](https://github.com/raysfire/rayshud): the same layout, with a white theme instead of cyan, clean white HUD elements, and a few parts I liked better from other HUDs.
@@ -26,7 +26,7 @@ I like rayshud, so most of it is left alone. I only changed the parts that looke
 
 ## Install
 
-1. [Download the HUD](https://github.com/jiaweing/mysthud2/archive/master.zip). You get `mysthud2-master.zip`.
+1. Download [`mysthud.zip`](https://github.com/jiaweing/mysthud2/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/jiaweing/mysthud2/releases/latest).
 2. Open your TF2 `custom` folder.
 
    | System | Folder |
@@ -35,18 +35,20 @@ I like rayshud, so most of it is left alone. I only changed the parts that looke
    | Linux | `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom` |
 
 3. Remove any other HUD from that folder. TF2 can only use one HUD at a time.
-4. Extract the .zip into the `custom` folder. It should look like this.
+4. Make a folder named `mysthud` in the `custom` folder and extract the .zip into it. It should look like this.
 
    ```
    tf
    └── custom
-       └── mysthud2-master
+       └── mysthud
            ├── #customizations
+           ├── cfg
            ├── materials
            ├── resource
            ├── scripts
            ├── sound
-           └── info.vdf
+           ├── info.vdf
+           └── version.txt
    ```
 
 5. Restart your game.
@@ -83,7 +85,7 @@ Options are small files in the `#customizations` folder. Move a file into `#cust
 | `scoreboard-minimal` | Smaller scoreboard, good for 6v6 or Prolander | off |
 | `mainmenuoverride-classic` | rayshud's classic main menu | off |
 
-Use only one of the two health options at a time. The same list is in [`#customizations/_enabled/readme.txt`](https://github.com/jiaweing/mysthud2/blob/master/%23customizations/_enabled/readme.txt).
+Use only one of the two health options at a time. The same list is in [`#customizations/readme.txt`](https://github.com/jiaweing/mysthud2/blob/master/%23customizations/readme.txt).
 
 ## Colours
 
