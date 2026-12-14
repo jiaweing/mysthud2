@@ -3,11 +3,13 @@ name: CI
 # Every push to master: check the HUD and build mysthud.zip. Commits named "fix: ..." or
 # "feat: ..." make release-please open a pull request with the next version and its
 # changelog. Merging that pull request tags vX.Y.Z and publishes the release with the zip.
+# Pull requests have no run of their own: GitHub holds a run for release-please's pull
+# request until someone approves it. The merge to master is checked before anything is
+# tagged, because the release job needs the check job.
 
 on:
   push:
     branches: [master]
-  pull_request:
   workflow_dispatch:
     inputs:
       tag:
@@ -67,7 +69,6 @@ jobs:
   release:
     name: Release
     needs: check
-    if: github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     # one at a time, so two pushes in a row cannot both publish the same release
