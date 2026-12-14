@@ -1,3 +1,4 @@
 sound/sound.cache
 __pycache__/
 *.pyc
+dist/

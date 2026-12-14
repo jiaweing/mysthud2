@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "simple",
+  "initial-version": "1.0.0",
+  "bootstrap-sha": "43b4735bedbaf07db7f2767fe6aeb982fc82cc47",
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "package-name": "mysthud",
+      "extra-files": [
+        "info.vdf",
+        "resource/ui/mainmenuoverride-version.res"
+      ]
+    }
+  }
+}

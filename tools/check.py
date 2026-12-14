@@ -10,6 +10,10 @@
     may be missing: the game skips a "#base" file that is not there
   - every control a hand-written pack or option changes exists in the layout it
     changes, so a typo or a control renamed upstream does not fail silently
+  - fonts: every font file is readable and loaded under its real name (tools/fontcheck.py)
+  - layout: only HUD files, in the folders the game reads, with names that work on
+    Windows, Linux and Steam Deck (tools/layoutcheck.py)
+  - version: version.txt, info.vdf and the main menu label show the same number
 
 Exit code 1 when something is wrong.  Needs Python 3.10 or newer.
 """
@@ -21,6 +25,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import fontcheck  # noqa: E402
+import layoutcheck  # noqa: E402
 import vdf  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
@@ -35,18 +41,24 @@ def rel(path: str) -> str:
     return os.path.relpath(path, ROOT).replace(os.sep, "/")
 
 
+COLLISIONS: list[tuple[str, str]] = []  # paths that differ only in upper and lower case
+
+
 def all_files() -> dict[str, str]:
     """lower-case path -> real path, for every file in the HUD"""
     out = {}
     for d, dirs, files in os.walk(ROOT):
-        dirs[:] = [x for x in dirs if not x.startswith(".") and x not in ("tools", "__pycache__")]
-        for f in files:
+        dirs[:] = sorted(x for x in dirs if not x.startswith(".") and x not in ("tools", "dist", "__pycache__"))
+        for f in sorted(files):
             r = rel(os.path.join(d, f))
+            if r.lower() in out:
+                COLLISIONS.append((out[r.lower()], r))
             out[r.lower()] = r
     return out
 
 
 FILES = all_files()
+PARSED: dict[str, list] = {}
 
 
 def exists(path: str, where: str, optional: bool = False, stock_ok: bool = True) -> bool:
@@ -64,13 +76,16 @@ def exists(path: str, where: str, optional: bool = False, stock_ok: bool = True)
 
 
 def read(path: str) -> list:
-    with open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace") as fh:
-        text = fh.read()
-    try:
-        return vdf.parse(text)
-    except vdf.VdfError as e:
-        problems.append(f"{path}: does not parse ({e})")
-        return []
+    """Parsed entries of a VDF file. A file that does not parse is reported once."""
+    if path not in PARSED:
+        with open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace") as fh:
+            text = fh.read()
+        try:
+            PARSED[path] = vdf.parse(text)
+        except vdf.VdfError as e:
+            problems.append(f"{path}: does not parse ({e})")
+            PARSED[path] = []
+    return PARSED[path]
 
 
 def walk(nodes):
@@ -161,6 +176,9 @@ def check_hand_written() -> None:
         for o in options:
             if (c.name_of(t), o) not in c.FROM_RAYSHUD:
                 jobs.append((c.option_path(c.name_of(t), o), t))
+    for t, pieces in c.ALWAYS.items():
+        for piece in pieces:
+            jobs.append((c.always_path(t, piece), t))
     for file, target in jobs:
         if not os.path.exists(file):
             continue
@@ -185,6 +203,9 @@ def main() -> int:
             check_hudanimations(path)
         elif low.endswith(".vmt"):
             check_vmt(path)
+    fontcheck.check(ROOT, FILES, read, problems)
+    layoutcheck.check_layout(FILES, COLLISIONS, problems)
+    layoutcheck.check_version(ROOT, FILES, read, problems)
     for p in problems:
         print("PROBLEM: " + p)
     print(f"{len(FILES)} files checked, {len(problems)} problems")

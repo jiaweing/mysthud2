@@ -1,0 +1,130 @@
+name: CI
+
+# Every push to master: check the HUD and build mysthud.zip. Commits named "fix: ..." or
+# "feat: ..." make release-please open a pull request with the next version and its
+# changelog. Merging that pull request tags vX.Y.Z and publishes the release with the zip.
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release to build and upload the zip for again, for example v1.0.0
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check and build the zip
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+          persist-credentials: false
+
+      - name: Check HUD files, fonts, layout and version
+        run: python3 tools/check.py
+
+      - name: Check the options are the ones tools/customizations.py builds
+        run: |
+          python3 tools/customizations.py
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            git diff
+            echo "::error::Run tools/customizations.py and commit the result."
+            exit 1
+          fi
+
+      - name: Build mysthud.zip and check it unpacked
+        run: python3 tools/build.py
+
+      - name: Summary
+        run: |
+          {
+            echo "### mysthud $(cat version.txt)"
+            echo
+            echo '```'
+            cat dist/mysthud.zip.sha256
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mysthud
+          path: |
+            dist/mysthud.zip
+            dist/mysthud.zip.sha256
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: Release
+    needs: check
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # one at a time, so two pushes in a row cannot both publish the same release
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Update the release pull request, or tag and publish a merged one
+        id: please
+        if: github.event_name == 'push'
+        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
+        with:
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      - name: Pick the release to upload to
+        id: pick
+        env:
+          TAG: ${{ steps.please.outputs.tag_name || inputs.tag }}
+        run: |
+          if [ -n "$TAG" ] && ! [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::$TAG is not a release tag like v1.0.0"
+            exit 1
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      # The zip is built from the tag itself, not taken from the job above: the release
+      # always holds exactly the files of its tag.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.pick.outputs.tag != ''
+        with:
+          ref: ${{ steps.pick.outputs.tag }}
+          persist-credentials: false
+
+      - name: Build the zip and add it, its SHA256, the install steps and the screenshots to the release
+        if: steps.pick.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.pick.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if [ "v$(cat version.txt)" != "$TAG" ]; then
+            echo "::error::The tag is $TAG, version.txt at that tag says $(cat version.txt)"
+            exit 1
+          fi
+          python3 tools/build.py
+          (cd dist && sha256sum --check mysthud.zip.sha256)
+          gh release upload "$TAG" dist/mysthud.zip dist/mysthud.zip.sha256 --clobber
+          python3 tools/release_notes.py "$TAG" > notes.md
+          gh release edit "$TAG" --notes-file notes.md
+          {
+            echo "### Released $TAG"
+            echo
+            echo "https://github.com/$GH_REPO/releases/tag/$TAG"
+          } >> "$GITHUB_STEP_SUMMARY"
