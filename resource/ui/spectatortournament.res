@@ -307,6 +307,7 @@
 		if_mvm
 		{
 			"ypos"		"90"
+			"font"		"HudFontMediumShadow"
 		}
 	}
 
@@ -329,6 +330,7 @@
 		if_mvm
 		{
 			"visible"	"1"
+			"font"		"HudFontSmallBoldShadow"
 		}
 	}
 

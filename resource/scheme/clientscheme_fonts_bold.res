@@ -127,6 +127,17 @@ Scheme
 				"antialias"		"1"
 			}
 		}
+		"Cerbetica14Shadow"
+		{
+			"1"
+			{
+				"name"			"Cerbetica-Bold"
+				"tall"			"14"
+				"additive"		"0"
+				"antialias"		"1"
+				"dropshadow"	"1"
+			}
+		}
 		"Cerbetica12"
 		{
 			"1"
@@ -531,6 +542,18 @@ Scheme
 				"weight"		"500"
 				"additive"		"0"
 				"antialias"		"1"
+			}
+		}
+		"HudFontMediumShadow"
+		{
+			"1"
+			{
+				"name"			"Cerbetica-Bold"
+				"tall"			"24"
+				"weight"		"500"
+				"additive"		"0"
+				"antialias"		"1"
+				"dropshadow"	"1"
 			}
 		}
 		"HudFontMediumSecondary"

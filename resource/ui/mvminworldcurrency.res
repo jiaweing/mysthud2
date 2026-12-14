@@ -33,6 +33,25 @@
 		"labelText"			"#TF_PVE_Missed"
 	}
 
+	"CurrencyLabelShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"			"CurrencyLabelShadow"
+		"font"				"HudFontSmall"
+		"fgcolor"			"Black"
+		"xpos"				"-1"
+		"ypos"				"-1"
+		"zpos"				"2"
+		"wide"				"50"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"textAlignment"		"west"
+		"allcaps"			"0"
+		"labelText"			"#TF_PVE_Missed"
+		"pin_to_sibling"	"CurrencyLabel"
+	}
+
 	"CurrencyGood"
 	{
 		"ControlName"		"CExLabel"
@@ -59,6 +78,25 @@
 		"xpos"				"0"
 		"ypos"				"0"
 		"zpos"				"4"
+		"wide"				"106"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"textAlignment"		"east"
+		"labelText"			"%currency%"
+	}
+
+	// One shadow for both amounts: the game shows CurrencyGood or CurrencyBad,
+	// never both, and they share the same spot and text.
+	"CurrencyShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"			"CurrencyShadow"
+		"font"				"MvMCash"
+		"fgcolor"			"Black"
+		"xpos"				"1"
+		"ypos"				"1"
+		"zpos"				"2"
 		"wide"				"106"
 		"tall"				"20"
 		"visible"			"1"

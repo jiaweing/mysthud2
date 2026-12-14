@@ -70,4 +70,23 @@
 		"fgcolor"		"TanLight"
 		"labelText"		"#TF_PVE_Currency"
 	}
+
+	"CurrencyLabelShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"			"CurrencyLabelShadow"
+		"font"				"HudFontSmall"
+		"fgcolor"			"Black"
+		"xpos"				"-1"
+		"ypos"				"-1"
+		"zpos"				"2"
+		"wide"				"50"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"textAlignment"		"west"
+		"allcaps"			"0"
+		"labelText"			"#TF_PVE_Currency"
+		"pin_to_sibling"	"CurrencyLabel"
+	}
 }

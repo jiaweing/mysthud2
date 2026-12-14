@@ -68,6 +68,25 @@
 		"labelText"			"#TF_Spell_Athletic"
 	}
 
+	"CanteenLabelShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"			"CanteenLabelShadow"
+		"font"				"HudFontSmall"
+		"fgcolor"			"Black"
+		"xpos"				"-1"
+		"ypos"				"-1"
+		"zpos"				"2"
+		"wide"				"60"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"textAlignment"		"west"
+		"allcaps"			"0"
+		"labelText"			"#TF_Spell_Athletic"
+		"pin_to_sibling"	"CanteenLabel"
+	}
+
 	"ItemEffectMeter"
 	{
 		"ControlName"		"ContinuousProgressBar"
@@ -105,5 +124,23 @@
 		"dulltext"			"0"
 		"brighttext"		"0"
 		"font"				"Cerbetica18"
+	}
+
+	"ItemEffectMeterCountShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"			"ItemEffectMeterCountShadow"
+		"xpos"				"-1"
+		"ypos"				"-1"
+		"zpos"				"1"
+		"wide"				"40"
+		"tall"				"20"
+		"visible"			"1"
+		"enabled"			"1"
+		"labelText"			"%progresscount%"
+		"textAlignment"		"east"
+		"font"				"Cerbetica18"
+		"fgcolor"			"Black"
+		"pin_to_sibling"	"ItemEffectMeterCount"
 	}
 }

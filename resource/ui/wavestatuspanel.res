@@ -83,7 +83,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"SupportLabel"
-		"font"					"Cerbetica14"
+		"font"					"Cerbetica14Shadow"
 		"fgcolor"				"TanLight"
 		"xpos"					"55"
 		"ypos"					"6"
