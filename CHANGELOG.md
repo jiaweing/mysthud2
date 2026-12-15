@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/titantf/mysthud2/compare/v1.0.3...v1.0.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* hide the empty home server slot on the main menu ([#22](https://github.com/titantf/mysthud2/issues/22)) ([d2a1755](https://github.com/titantf/mysthud2/commit/d2a1755de9db7050d07f9aa5349938e5ba2c6cab))
+* shadows on MvM squad player names and respawn timers ([#21](https://github.com/titantf/mysthud2/issues/21)) ([0710f2a](https://github.com/titantf/mysthud2/commit/0710f2a884ae6d6cd64645b87f10b516bb0a8a57))
+
 ## [1.0.3](https://github.com/titantf/mysthud2/compare/v1.0.2...v1.0.3) (2026-12-14)
 
 
