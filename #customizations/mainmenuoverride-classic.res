@@ -68,6 +68,11 @@
 		}
 	}
 
+	"HomeServerButton"
+	{
+		"visible"		"1"
+	}
+
 	"Notifications_Panel"
 	{
 		"xpos"		"r250"
