@@ -1,6 +1,6 @@
 #base "textwindowcustomserver.res"
 
-"resource/ui/textwindowcustomserver.res"
+"resource/ui/textwindowcustomserver_sc.res"
 {
 	"OkIntroHintIcon"
 	{
@@ -10,7 +10,7 @@
 		"ypos"			"0"
 		"zpos"			"7"
 		"wide"			"25"
-		"tall"			"40"
+		"tall"			"30"
 		"autoResize"	"0"
 		"pinCorner"		"2"
 		"visible"		"1"
