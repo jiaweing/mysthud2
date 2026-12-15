@@ -650,7 +650,8 @@
 		"zpos"			"1"
 		"wide"			"20"
 		"tall"			"20"
-		"visible"		"1"
+		"visible"		"0"
+		"enabled"		"0"
 
 		"pin_to_sibling"			"QuestLogButton"
 		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
