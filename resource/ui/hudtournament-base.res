@@ -112,6 +112,23 @@
 				"textAlignment"	"center"
 			}
 
+			"playernameshadow"
+			{
+				"ControlName"	"CExLabel"
+				"fieldName"		"playernameshadow"
+				"font"			"FontStorePrice"
+				"fgcolor"		"Black"
+				"xpos"			"-1"
+				"ypos"			"-1"
+				"zpos"			"4"
+				"wide"			"48"
+				"tall"			"10"
+				"visible"		"1"
+				"labelText"		"%playername%"
+				"textAlignment"	"center"
+				"pin_to_sibling"	"playername"
+			}
+
 			"classimage"
 			{
 				"ControlName"	"CTFClassImage"
@@ -265,6 +282,23 @@
 				"labelText"		"%respawntime%"
 				"textAlignment"	"west"
 				//"fgcolor"		"TanLight"
+			}
+
+			"respawntimeshadow"
+			{
+				"ControlName"	"CExLabel"
+				"fieldName"		"respawntimeshadow"
+				"font"			"DefaultSmall"
+				"fgcolor"		"Black"
+				"xpos"			"-1"
+				"ypos"			"-1"
+				"zpos"			"4"
+				"wide"			"23"
+				"tall"			"10"
+				"visible"		"1"
+				"labelText"		"%respawntime%"
+				"textAlignment"	"west"
+				"pin_to_sibling"	"respawntime"
 			}
 
 			"chargeamount"
