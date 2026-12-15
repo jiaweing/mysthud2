@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/titantf/mysthud2/compare/v1.0.4...v1.0.5) (2026-12-15)
+
+
+### Bug Fixes
+
+* open the big server MOTD at full size ([6b7909e](https://github.com/titantf/mysthud2/commit/6b7909e448155821bd7cf464a74aaf776ab88544)), closes [#24](https://github.com/titantf/mysthud2/issues/24)
+
 ## [1.0.4](https://github.com/titantf/mysthud2/compare/v1.0.3...v1.0.4) (2026-12-15)
 
 
