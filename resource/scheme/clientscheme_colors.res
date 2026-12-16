@@ -162,11 +162,11 @@ Scheme
 		"DisguiseMenuIconBlue"					"92 128 166 255"
 
 		"ProgressOffWhiteTransparent"			"255 255 255 128"
- 		"MatchmakingDialogTitleColor"			"200 184 151 255"
+ 		"MatchmakingDialogTitleColor"			"255 255 255 255"
  		"MatchmakingMenuItemBackground"			"46 43 42 255"
  		"MatchmakingMenuItemBackgroundActive"	"150 71 0 255"
-		"MatchmakingMenuItemTitleColor"			"200 184 151 255"
-		"MatchmakingMenuItemDescriptionColor"	"200 184 151 255"
+		"MatchmakingMenuItemTitleColor"			"255 255 255 255"
+		"MatchmakingMenuItemDescriptionColor"	"255 255 255 255"
 
 		"HTMLBackground"						"95 92 101 255"
 

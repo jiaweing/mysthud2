@@ -1,4 +1,4 @@
-#base "QuestItemTrackerPanel_Base.res"
+#base "questitemtrackerpanel_base.res"
 
 "Resource/UI/HudAchievementTrackerItem.res"
 {	
