@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/titantf/mysthud2/compare/v1.0.5...v1.0.6) (2026-12-16)
+
+
+### Bug Fixes
+
+* bring back the MystHUD window on the map info and intro screens ([109b70a](https://github.com/titantf/mysthud2/commit/109b70a728d02c8b9091a555fb3882f5e280ceec)), closes [#26](https://github.com/titantf/mysthud2/issues/26)
+
 ## [1.0.5](https://github.com/titantf/mysthud2/compare/v1.0.4...v1.0.5) (2026-12-15)
 
 
