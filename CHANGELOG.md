@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/titantf/mysthud2/compare/v1.0.6...v1.0.7) (2026-12-16)
+
+
+### Bug Fixes
+
+* white text on stock screens MystHUD did not restyle ([fcc1d29](https://github.com/titantf/mysthud2/commit/fcc1d2906e87c69820836e1174058ce58a2a28ce)), closes [#17](https://github.com/titantf/mysthud2/issues/17)
+
 ## [1.0.6](https://github.com/titantf/mysthud2/compare/v1.0.5...v1.0.6) (2026-12-16)
 
 
