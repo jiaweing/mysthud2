@@ -4,6 +4,6 @@
 {
 	"VersionLabel"
 	{
-		"labelText"	"v1.0.7" // x-release-please-version
+		"labelText"	"v1.0.8" // x-release-please-version
 	}
 }
