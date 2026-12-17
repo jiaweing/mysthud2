@@ -222,7 +222,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"
-		"labelText"		"mysthud2"
+		"labelText"		"mysthud"
 		"font"			"HudFontMediumSmallBold"
 		"textAlignment"	"west"
 		"textinsetx"	"0"
