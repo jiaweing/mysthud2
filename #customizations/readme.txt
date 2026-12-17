@@ -58,7 +58,7 @@ resource/ui file.
 
 The option files in this folder are written by tools/customizations.py from rayshud's own
 variants. The tools and those variants are in the HUD's repository, not in the release zip:
-https://github.com/jiaweing/mysthud2
+https://github.com/titantf/mysthud
 Do not edit the written files by hand: run the script again. After any change, run
 tools/check.py: it finds missing files, wrong upper or lower case in file names (which only
 breaks on Linux and Steam Deck) and option settings that point at a control the layout does

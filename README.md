@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/titantf/mysthud2/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-ffffff?style=for-the-badge&labelColor=161a20&color=f5f7fa" alt="Download mysthud"></a>
+  <a href="https://github.com/titantf/mysthud/releases/latest/download/mysthud.zip"><img src="https://img.shields.io/badge/Download-mysthud-ffffff?style=for-the-badge&labelColor=161a20&color=f5f7fa" alt="Download mysthud"></a>
 </p>
 
 <p align="center">
   <a href="https://www.teamfortress.com/"><img src="https://img.shields.io/badge/Team%20Fortress%202-HUD-b8383b?style=flat-square" alt="Team Fortress 2 HUD"></a>
   <a href="https://github.com/raysfire/rayshud"><img src="https://img.shields.io/badge/based%20on-rayshud-5885a2?style=flat-square" alt="Based on rayshud"></a>
-  <a href="https://github.com/titantf/mysthud2/releases/latest"><img src="https://img.shields.io/github/v/release/titantf/mysthud2?style=flat-square&label=version&color=2b3139" alt="Latest version"></a>
-  <a href="https://github.com/titantf/mysthud2/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/titantf/mysthud2/ci.yml?branch=master&style=flat-square&label=checks&color=2b3139" alt="Checks"></a>
+  <a href="https://github.com/titantf/mysthud/releases/latest"><img src="https://img.shields.io/github/v/release/titantf/mysthud?style=flat-square&label=version&color=2b3139" alt="Latest version"></a>
+  <a href="https://github.com/titantf/mysthud/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/titantf/mysthud/ci.yml?branch=master&style=flat-square&label=checks&color=2b3139" alt="Checks"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://git
 
 ## Install
 
-1. Download [`mysthud.zip`](https://github.com/titantf/mysthud2/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/titantf/mysthud2/releases/latest).
+1. Download [`mysthud.zip`](https://github.com/titantf/mysthud/releases/latest/download/mysthud.zip) from the [latest release](https://github.com/titantf/mysthud/releases/latest).
 2. Make a folder named `mysthud` in your TF2 `custom` folder and extract the zip into it.
 
    | System | Folder |
@@ -51,7 +51,7 @@ mysthud is a clean white HUD for Team Fortress 2, built on [rayshud](https://git
 > [!IMPORTANT]
 > TF2 loads one HUD at a time. Remove any other HUD from `custom` first.
 
-The version you have is in the bottom right corner of the main menu and in `version.txt`. Each [release](https://github.com/titantf/mysthud2/releases) lists what changed and the SHA256 of its zip.
+The version you have is in the bottom right corner of the main menu and in `version.txt`. Each [release](https://github.com/titantf/mysthud/releases) lists what changed and the SHA256 of its zip.
 
 <details>
 <summary><b>Folder layout</b></summary>
