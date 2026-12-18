@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/titantf/mysthud/compare/v1.0.7...v1.0.8) (2026-12-17)
+
+
+### Bug Fixes
+
+* show mysthud as the HUD name on the main menu ([ab1998b](https://github.com/titantf/mysthud/commit/ab1998b1f5cc0b3abc0d3bdb9418f1d1d7314b67)), closes [#32](https://github.com/titantf/mysthud/issues/32)
+
 ## [1.0.7](https://github.com/titantf/mysthud/compare/v1.0.6...v1.0.7) (2026-12-16)
 
 
