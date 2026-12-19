@@ -218,15 +218,27 @@ Scheme
 
 	Fonts
 	{
+		// Center screen text (center print). Stock TF2 font and size, as before the rayshud merge (mysthud#34).
 		"Trebuchet24"
 		{
 			"1"
 			{
-				"name"			"TF2 Build"
+				"name"			"Trebuchet MS"
 				"tall"			"24"
 				"weight"		"900"
+				"range"			"0x0000 0x007F"
 				"antialias"		"1"
-				"dropshadow"	"1"
+				"additive"		"1"
+				"yres"			"480 1199"
+			}
+			"2"
+			{
+				"name"			"Trebuchet MS"
+				"tall"			"16"
+				"weight"		"900"
+				"range"			"0x0000 0x007F"
+				"antialias"		"1"
+				"additive"		"1"
 			}
 		}
 		
