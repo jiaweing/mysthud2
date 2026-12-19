@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/titantf/mysthud/compare/v1.0.8...v1.0.9) (2026-12-19)
+
+
+### Bug Fixes
+
+* center screen text back to the classic TF2 font and size ([8b5bb53](https://github.com/titantf/mysthud/commit/8b5bb53ee147739b6441330e0fa496d4b93dd6a2)), closes [#34](https://github.com/titantf/mysthud/issues/34)
+
 ## [1.0.8](https://github.com/titantf/mysthud/compare/v1.0.7...v1.0.8) (2026-12-17)
 
 
